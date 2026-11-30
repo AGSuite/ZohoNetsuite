@@ -10,7 +10,11 @@ import SanityCdnImage from '@/app/components/SanityCdnImage';
 
 export default function ZohoBlogClient({ post, featuredImageUrl, mins }: any) {
 
-    const useFullBannerRatio = post?.slug?.current === 'zoho-marketing-automation-features-benefits';
+    const fullBannerSlugs = new Set([
+        'zoho-marketing-automation-features-benefits',
+        'zoho-analytics-for-business-actionable-insights',
+    ]);
+    const useFullBannerRatio = fullBannerSlugs.has(post?.slug?.current);
 
     const sanitizedBody = React.useMemo(() => {
         if (!Array.isArray(post?.body)) return post?.body;

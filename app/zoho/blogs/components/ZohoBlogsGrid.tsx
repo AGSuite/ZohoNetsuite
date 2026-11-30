@@ -1,7 +1,6 @@
 'use client'
 
 import React, { useState, useMemo } from 'react'
-import Image from 'next/image'
 import Link from 'next/link'
 import { Search, Calendar, User, ArrowRight, ChevronRight, BookOpen, Filter, Star } from 'lucide-react'
 import ZohoSanityImage from '../../components/ZohoSanityImage'
@@ -23,13 +22,23 @@ interface ZohoBlogsGridProps {
     blogs: Blog[]
 }
 
+const FULL_BANNER_SLUGS = new Set([
+    'zoho-marketing-automation-features-benefits',
+    'zoho-analytics-for-business-actionable-insights',
+])
+
+function shouldShowFullBanner(blog: Blog) {
+    return FULL_BANNER_SLUGS.has(blog.slug.current)
+}
+
 function FeaturedPost({ blog }: { blog: Blog }) {
+    const showFullBanner = shouldShowFullBanner(blog)
     return (
         <Link href={`/zoho/blogs/${blog.slug.current}`} className="group block h-full">
             <div className="relative h-full rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-md transition-all duration-300 group-hover:-translate-y-0.5">
-                <div className="relative h-72 w-full overflow-hidden bg-gray-100">
+                <div className={`relative w-full overflow-hidden bg-[#f7f1eb] ${showFullBanner ? 'aspect-[16/9]' : 'h-72'}`}>
                     {blog.mainImage ? (
-                        <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="object-cover transition-transform duration-700 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 60vw" />
+                        <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="transition-transform duration-700 group-hover:scale-[1.02]" sizes="(max-width: 768px) 100vw, 60vw" style={{ objectFit: showFullBanner ? 'contain' : 'cover' }} />
                     ) : (
                         <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100"><BookOpen className="w-16 h-16 text-blue-300" /></div>
                     )}
@@ -53,11 +62,12 @@ function FeaturedPost({ blog }: { blog: Blog }) {
 }
 
 function EditorPickCard({ blog }: { blog: Blog }) {
+    const showFullBanner = shouldShowFullBanner(blog)
     return (
         <Link href={`/zoho/blogs/${blog.slug.current}`} className="group flex gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100">
             <div className="relative w-20 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-gray-100">
                 {blog.mainImage ? (
-                    <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="object-cover transition-transform duration-500 group-hover:scale-110" sizes="80px" />
+                    <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="transition-transform duration-500 group-hover:scale-105" sizes="80px" style={{ objectFit: showFullBanner ? 'contain' : 'cover' }} />
                 ) : (
                     <div className="w-full h-full flex items-center justify-center bg-blue-50"><BookOpen className="w-5 h-5 text-blue-300" /></div>
                 )}
@@ -74,13 +84,14 @@ function EditorPickCard({ blog }: { blog: Blog }) {
 }
 
 function BlogCard({ blog }: { blog: Blog; index?: number }) {
+    const showFullBanner = shouldShowFullBanner(blog)
     return (
         <div className="group">
             <Link href={`/zoho/blogs/${blog.slug.current}`} className="block h-full">
                 <div className="flex flex-col h-full rounded-xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-xl transition-all duration-300 group-hover:-translate-y-0.5">
                     <div className="relative h-48 w-full overflow-hidden bg-gray-50 flex-shrink-0">
                         {blog.mainImage ? (
-                            <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 33vw" />
+                            <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="transition-transform duration-500 group-hover:scale-[1.02]" sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: showFullBanner ? 'contain' : 'cover' }} />
                         ) : (
                             <div className="w-full h-full flex items-center justify-center bg-gray-50"><BookOpen className="w-10 h-10 text-gray-300" /></div>
                         )}

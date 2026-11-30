@@ -3,22 +3,33 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, CircleCheckBig } from "lucide-react";
+import { ArrowRight, ChevronRight, CircleCheckBig } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
 
 import { FAQ } from "@/app/components/home/FAQ";
 import FooterContactForm from "@/app/components/shared/FooterContactForm";
-import type { OdooAdditionalApp } from "./odooAdditionalAppsData";
+import { odooAdditionalApps, type OdooAdditionalApp } from "./odooAdditionalAppsData";
 import { getOdooAdditionalAppProfile } from "./odooAdditionalAppProfiles";
 import { getOdooAppTheme } from "./odooAppThemes";
 
 const links = [
   { label: "Overview", href: "#overview" },
   { label: "Features", href: "#features" },
+  { label: "Workflow", href: "#workflow" },
   { label: "Business Value", href: "#business-value" },
+  { label: "Services", href: "#services" },
   { label: "Compatibility", href: "#compatibility" },
   { label: "Implementation", href: "#implementation" },
   { label: "FAQ", href: "#faq" },
+];
+
+const deliveryServices = [
+  { title: "Process discovery", description: "Map the current process, owners, approvals, exceptions, controls, and reporting expectations before configuration begins." },
+  { title: "Application configuration", description: "Configure standard Odoo capabilities, roles, access, notifications, stages, and automation around the approved process." },
+  { title: "Data preparation", description: "Clean, map, validate, import, and reconcile the records required for a reliable operational starting point." },
+  { title: "Integration", description: "Connect the application with the Odoo modules and approved external systems that support the end-to-end workflow." },
+  { title: "Testing and training", description: "Validate normal and exception scenarios, then prepare administrators and users with role-based guidance." },
+  { title: "Go-live and support", description: "Plan cutover, resolve early issues through hypercare, and manage improvements through a controlled support process." },
 ];
 
 const businessValueByCategory: Record<string, Array<{ title: string; description: string }>> = {
@@ -79,7 +90,9 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
   const businessValues = businessValueByCategory[app.category];
   const appThemeStyle = { "--app-primary": appTheme.primary, "--app-secondary": appTheme.secondary } as CSSProperties;
   const logo = `/images/odoo-apps/all/${app.slug}.svg`;
-  const verdict = `${app.description} It is designed for ${app.bestFor.charAt(0).toLowerCase()}${app.bestFor.slice(1)} AGSuite implements the app as an official Odoo Partner, covering process design, configuration, access, data preparation, integration, testing, training, and go-live support. The final scope depends on your Odoo edition, version, hosting model, localization, and connected applications.`;
+  const audience = `${app.bestFor.charAt(0).toLowerCase()}${app.bestFor.slice(1)}`;
+  const verdict = `${app.description} It is designed for ${audience}`;
+  const relatedApps = odooAdditionalApps.filter((candidate) => candidate.category === app.category && candidate.slug !== app.slug).slice(0, 3);
   const faqs = [
     { q: `What is ${app.name}?`, a: `${app.name} is an Odoo ${app.category.toLowerCase()} application. ${app.description} It shares users, permissions, contacts, activities, and related business data with authorized Odoo applications.` },
     { q: `Who should use ${app.name}?`, a: app.bestFor },
@@ -138,9 +151,19 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
         <div className="absolute inset-0 -z-10 opacity-45 [background-image:linear-gradient(rgba(113,75,103,0.065)_1px,transparent_1px),linear-gradient(90deg,rgba(113,75,103,0.065)_1px,transparent_1px)] [background-size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_94%)]" />
         <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-14">
           <motion.div initial={{ opacity: 0, x: -28 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.65 }}>
+            <div className="mb-7 flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-500">
+              <Link href="/odoo" className="transition hover:text-[var(--app-primary)]">Odoo</Link>
+              <ChevronRight className="h-4 w-4" />
+              <Link href="/odoo/apps" className="transition hover:text-[var(--app-primary)]">Business Apps</Link>
+              <ChevronRight className="h-4 w-4" />
+              <span className="text-[var(--app-primary)]">{app.name}</span>
+            </div>
             <h1 className="max-w-2xl bg-gradient-to-r from-black via-slate-800 to-[var(--app-primary)] bg-clip-text text-[clamp(1.5rem,3.4vw,2.8rem)] font-medium leading-[1.2] tracking-[-0.045em] text-transparent">{app.name} Implementation and Configuration</h1>
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">{verdict}</p>
-            <Link href="#contact-form" className="group mt-8 inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[var(--app-primary)] via-[var(--app-secondary)] to-slate-950 px-7 py-4 font-bold text-white shadow-xl shadow-black/20 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-black/30">Talk to an Odoo expert <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" /></Link>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link href="#contact-form" className="group inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[var(--app-primary)] via-[var(--app-secondary)] to-slate-950 px-7 py-4 font-bold text-white shadow-xl shadow-black/20 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-black/30">Talk to an Odoo expert <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" /></Link>
+              <Link href="#features" className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-4 font-bold text-slate-800 transition hover:border-[var(--app-primary)] hover:text-[var(--app-primary)]">Explore capabilities</Link>
+            </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, scale: 0.95, y: 24 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="relative mx-auto flex aspect-[16/10] w-full max-w-[650px] items-center justify-center">
             <div className="absolute inset-[5%] rounded-[42%_58%_54%_46%/45%_42%_58%_55%] bg-gradient-to-br from-[var(--app-primary)] via-[var(--app-secondary)] to-slate-950 shadow-[0_30px_80px_rgba(71,38,64,0.28)]" />
@@ -153,7 +176,22 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
 
       <nav aria-label={`${app.name} page sections`} style={{ backgroundImage: `linear-gradient(90deg, #080b12, ${appTheme.primary}f2, ${appTheme.secondary}e8)` }} className="sticky top-20 z-40 border-b border-white/10 shadow-lg shadow-black/20 backdrop-blur-xl"><div className="mx-auto flex max-w-7xl items-center gap-1 overflow-x-auto px-4 py-3 [scrollbar-width:none] lg:justify-center">{links.map((link) => { const active = activeSection === link.href.slice(1); return <Link key={link.href} href={link.href} className={`whitespace-nowrap rounded-lg px-4 py-2 text-sm font-bold transition sm:text-base ${active ? "bg-white text-[var(--app-primary)] shadow-md shadow-black/15" : "text-white/75 hover:bg-white/10 hover:text-white"}`}>{link.label}</Link>; })}</div></nav>
 
-      <section id="overview" className="scroll-mt-40 px-6 py-20 sm:py-24"><div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]"><div><p className="text-sm font-black uppercase tracking-[0.2em] text-[var(--app-primary)]">Odoo {app.category}</p><h2 className="mt-4 text-[clamp(1.8rem,3.8vw,3rem)] font-medium leading-tight tracking-[-0.04em]">What does {app.name} do?</h2></div><div><p className="text-xl leading-9 text-slate-700">{app.description}</p><div className="mt-7 rounded-2xl bg-[#f8f5f8] p-6"><h3 className="font-extrabold text-[var(--app-primary)]">Best fit</h3><p className="mt-2 leading-7 text-slate-600">{app.bestFor}</p></div></div></div></section>
+      <section id="overview" className="scroll-mt-40 px-6 py-20 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+          <div><p className="text-sm font-black uppercase tracking-[0.2em] text-[var(--app-primary)]">Odoo {app.category}</p><h2 className="mt-4 text-[clamp(1.8rem,3.8vw,3rem)] font-medium leading-tight tracking-[-0.04em]">What does {app.name} do?</h2></div>
+          <div>
+            <div className="space-y-5 text-lg leading-8 text-slate-700">
+              <p>{app.description}</p>
+              <p>{app.name} brings {app.features.map((feature) => feature.title.toLowerCase()).join(", ")} into a connected Odoo workflow. Teams can work from shared records, apply agreed responsibilities, and pass accurate information to the applications that act next.</p>
+              <p>AGSuite aligns the setup with your operating model, user access, data quality, reporting needs, and integration landscape. Standard Odoo capabilities are prioritized before any justified customization is introduced.</p>
+            </div>
+            <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-2xl bg-[#f8f5f8] p-6"><h3 className="font-extrabold text-[var(--app-primary)]">Best fit</h3><p className="mt-2 leading-7 text-slate-600">{app.bestFor}</p></div>
+              <div className="rounded-2xl bg-[#f8f5f8] p-6"><h3 className="font-extrabold text-[var(--app-primary)]">Connected environment</h3><p className="mt-2 leading-7 text-slate-600">{profile.integrations}</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section id="features" className="relative scroll-mt-40 overflow-hidden bg-[#f8f5f8] px-6 py-20 sm:py-24">
         <div className="pointer-events-none absolute -right-24 top-8 h-64 w-64 rounded-full bg-[var(--app-primary)]/10 blur-3xl" />
@@ -178,6 +216,30 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
                 </div>
               </motion.article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="workflow" className="scroll-mt-40 bg-slate-950 px-6 py-20 text-white sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="max-w-4xl">
+            <p className="text-sm font-black uppercase tracking-[0.2em] text-violet-300">Connected workflow</p>
+            <h2 className="mt-4 text-[clamp(1.8rem,3.8vw,3rem)] font-medium leading-tight tracking-[-0.04em]">How teams use {app.name} day to day</h2>
+            <p className="mt-5 text-lg leading-8 text-white/65">A practical rollout connects each capability to clear ownership, reliable data, tested exceptions, and the next step in the wider business process.</p>
+          </div>
+          <ol className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            {app.features.map((feature, index) => (
+              <li key={feature.title} className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.06] p-6">
+                {index < app.features.length - 1 && <ArrowRight aria-hidden="true" className="absolute right-5 top-6 hidden h-5 w-5 text-violet-300/70 xl:block" />}
+                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white font-black text-[var(--app-primary)]">{index + 1}</span>
+                <h3 className="mt-6 text-xl font-extrabold">{feature.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-white/65">{feature.description}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-8 grid gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:grid-cols-2 md:p-8">
+            <div><h3 className="font-extrabold text-violet-200">Required foundation</h3><p className="mt-2 text-sm leading-7 text-white/65">{profile.dependencies}</p></div>
+            <div><h3 className="font-extrabold text-violet-200">Data to prepare</h3><p className="mt-2 text-sm leading-7 text-white/65">{profile.dataRequirements}</p></div>
           </div>
         </div>
       </section>
@@ -224,6 +286,25 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
         </div>
       </section>
 
+      <section id="services" className="scroll-mt-40 bg-[#f8f5f8] px-6 py-20 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-4xl text-center">
+            <p className="text-sm font-black uppercase tracking-[0.2em] text-[var(--app-primary)]">AGSuite delivery scope</p>
+            <h2 className="mt-4 text-[clamp(1.8rem,3.8vw,3rem)] font-medium leading-tight tracking-[-0.04em]">Services for a dependable {app.name} rollout</h2>
+            <p className="mt-5 text-lg leading-8 text-slate-600">Support can cover the complete application lifecycle or the specific workstream your internal team needs.</p>
+          </div>
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {deliveryServices.map((service, index) => (
+              <article key={service.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[var(--app-primary)] hover:shadow-xl">
+                <span className="text-xs font-black tracking-[0.18em] text-[var(--app-primary)]">{String(index + 1).padStart(2, "0")}</span>
+                <h3 className="mt-4 text-xl font-extrabold">{service.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">{service.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="compatibility" className="scroll-mt-40 px-6 py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
@@ -244,6 +325,27 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
           </div>
         </div>
       </section>
+
+      {relatedApps.length > 0 && (
+        <section className="border-t border-slate-100 px-6 py-20 sm:py-24">
+          <div className="mx-auto max-w-7xl">
+            <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+              <div><p className="text-sm font-black uppercase tracking-[0.2em] text-[var(--app-primary)]">Related Odoo applications</p><h2 className="mt-3 text-3xl font-medium tracking-[-0.04em]">Build a connected {app.category.toLowerCase()} workflow</h2></div>
+              <Link href="/odoo/apps" className="inline-flex items-center gap-2 font-bold text-[var(--app-primary)]">View all Odoo apps <ArrowRight className="h-4 w-4" /></Link>
+            </div>
+            <div className="mt-10 grid gap-5 md:grid-cols-3">
+              {relatedApps.map((related) => (
+                <Link key={related.slug} href={`/odoo/apps/${related.slug}`} className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[var(--app-primary)] hover:shadow-xl">
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-[var(--app-primary)]">{related.category}</p>
+                  <h3 className="mt-4 text-xl font-extrabold">{related.name}</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-600">{related.description}</p>
+                  <span className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[var(--app-primary)]">Explore app <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" /></span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section id="implementation" className="relative scroll-mt-40 overflow-hidden bg-[#160e15] px-6 py-20 text-white sm:py-24">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,rgba(113,75,103,0.68),transparent_32%),radial-gradient(circle_at_8%_92%,rgba(124,58,237,0.22),transparent_30%)]" />
