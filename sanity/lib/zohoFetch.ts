@@ -2,7 +2,9 @@ import { zohoClient } from "./zohoClient";
 import { POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from "./queries";
 import { zohoProjectId, zohoDataset } from "../env";
 
-const ZOHO_BLOG_REVALIDATE_SECONDS = 60;
+const ZOHO_BLOG_REVALIDATE_SECONDS = 3600;
+const SITEMAP_REVALIDATE_SECONDS = 86400;
+const ZOHO_POSTS_TAG = "zoho-posts";
 
 export async function getZohoPosts() {
   if (!zohoProjectId || !zohoDataset) {
@@ -12,8 +14,12 @@ export async function getZohoPosts() {
     POSTS_QUERY,
     {},
     {
-      // Refresh shortly after publishing without requesting Sanity for every visitor.
-      next: { revalidate: ZOHO_BLOG_REVALIDATE_SECONDS },
+      // The publish webhook invalidates this tag immediately. The hourly value is
+      // a safe fallback if the webhook is unavailable.
+      next: {
+        revalidate: ZOHO_BLOG_REVALIDATE_SECONDS,
+        tags: [ZOHO_POSTS_TAG],
+      },
     },
   );
 }
@@ -26,7 +32,10 @@ export async function getZohoPostsForSitemap() {
     SITEMAP_POSTS_QUERY,
     {},
     {
-      next: { revalidate: ZOHO_BLOG_REVALIDATE_SECONDS },
+      next: {
+        revalidate: SITEMAP_REVALIDATE_SECONDS,
+        tags: [ZOHO_POSTS_TAG],
+      },
     },
   );
 }
@@ -39,7 +48,10 @@ export async function getZohoPostBySlug(slug: string) {
     POST_BY_SLUG_QUERY,
     { slug },
     {
-      next: { revalidate: ZOHO_BLOG_REVALIDATE_SECONDS },
+      next: {
+        revalidate: ZOHO_BLOG_REVALIDATE_SECONDS,
+        tags: [ZOHO_POSTS_TAG, `zoho-post:${slug}`],
+      },
     },
   );
 }

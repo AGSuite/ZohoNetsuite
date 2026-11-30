@@ -7,6 +7,10 @@ import { odooAdditionalApps } from "./odoo/components/apps/odooAdditionalAppsDat
 import { odooIndustries } from "./odoo/components/industries/odooIndustryData";
 import { odooServices } from "./odoo/components/services/odooServiceData";
 
+// Cache the sitemap for one day. Real publishing events can invalidate it
+// through the secure Sanity revalidation endpoint.
+export const revalidate = 86400;
+
 const ODOO_CORE_APP_SLUGS = [
   "accounting",
   "crm",
@@ -59,7 +63,6 @@ interface SitemapPost {
 function createBlogSitemapEntries(
   posts: unknown,
   basePath: string,
-  fallbackDate: Date,
 ): MetadataRoute.Sitemap {
   if (!Array.isArray(posts)) return [];
 
@@ -70,7 +73,7 @@ function createBlogSitemapEntries(
     const postDate = post._updatedAt || post.publishedAt || post._createdAt;
     return [{
       url: `${SITE_URL}${basePath}/${slug}`,
-      lastModified: postDate ? new Date(postDate) : fallbackDate,
+      ...(postDate ? { lastModified: new Date(postDate) } : {}),
       changeFrequency: "weekly" as const,
       priority: 0.7,
     }];
@@ -78,85 +81,70 @@ function createBlogSitemapEntries(
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const now = new Date();
-
   // 1. Core & High-Priority Static Pages
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
-      lastModified: now,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
       url: `${SITE_URL}/netsuite`,
-      lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/zoho`,
-      lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/odoo`,
-      lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/best-cloud-based-erp-software`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/best-cloud-based-crm`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/digital-transformation`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/netsuite-calculator`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/free-consultation`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/privacy-policy`,
-      lastModified: now,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/cookie-policy`,
-      lastModified: now,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/terms-conditions`,
-      lastModified: now,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/terms-of-services-of-agsuite-india-localization-for-netsuite`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.4,
     },
@@ -178,7 +166,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/netsuite/next-ai",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -203,7 +190,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/zoho/service/service",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -224,7 +210,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/odoo/blogs",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
@@ -233,7 +218,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const netsuitePages: MetadataRoute.Sitemap = Object.keys(NETSUITE_PAGES).map(
     (path) => ({
       url: `${SITE_URL}${path}`,
-      lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })
@@ -253,7 +237,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/netsuite/solutions/addons/connectors/shopify",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -262,7 +245,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const zohoPages: MetadataRoute.Sitemap = Object.keys(ZOHO_PAGES).map(
     (path) => ({
       url: `${SITE_URL}${path}`,
-      lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })
@@ -277,7 +259,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/zoho/integration-services",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -286,7 +267,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const industryPages: MetadataRoute.Sitemap = Object.keys(INDUSTRY_PAGES).map(
     (path) => ({
       url: `${SITE_URL}${path}`,
-      lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })
@@ -300,7 +280,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/odoo/apps",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -310,21 +289,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...odooAdditionalApps.map((app) => app.slug),
   ].map((slug) => ({
     url: `${SITE_URL}/odoo/apps/${slug}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
   const odooServicePages: MetadataRoute.Sitemap = odooServices.map((service) => ({
     url: `${SITE_URL}/odoo/services/${service.slug}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
   const odooIndustryPages: MetadataRoute.Sitemap = odooIndustries.map((industry) => ({
     url: `${SITE_URL}/odoo/industries/${industry.slug}`,
-    lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -332,7 +308,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Same-domain clean PDF URLs backed by Vercel Blob rewrites.
   const zohoCaseStudyDocuments: MetadataRoute.Sitemap = ZOHO_CASE_STUDY_DOCUMENT_PATHS.map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     changeFrequency: "yearly" as const,
     priority: 0.6,
   }));
@@ -348,7 +323,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let dynamicNetsuiteBlogs: MetadataRoute.Sitemap = [];
   try {
     const nsPosts = await getPostsForSitemap();
-    dynamicNetsuiteBlogs = createBlogSitemapEntries(nsPosts, "/netsuite/blogs", now);
+    dynamicNetsuiteBlogs = createBlogSitemapEntries(nsPosts, "/netsuite/blogs");
   } catch (err) {
     console.error("Error fetching NetSuite blog posts for sitemap:", err);
   }
@@ -357,7 +332,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let dynamicZohoBlogs: MetadataRoute.Sitemap = [];
   try {
     const zohoPosts = await getZohoPostsForSitemap();
-    dynamicZohoBlogs = createBlogSitemapEntries(zohoPosts, "/zoho/blogs", now);
+    dynamicZohoBlogs = createBlogSitemapEntries(zohoPosts, "/zoho/blogs");
   } catch (err) {
     console.error("Error fetching Zoho blog posts for sitemap:", err);
   }
@@ -366,7 +341,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let dynamicOdooBlogs: MetadataRoute.Sitemap = [];
   try {
     const odooPosts = await getOdooPostsForSitemap();
-    dynamicOdooBlogs = createBlogSitemapEntries(odooPosts, "/odoo/blogs", now);
+    dynamicOdooBlogs = createBlogSitemapEntries(odooPosts, "/odoo/blogs");
   } catch (err) {
     console.error("Error fetching Odoo blog posts for sitemap:", err);
   }

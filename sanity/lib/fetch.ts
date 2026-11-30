@@ -16,7 +16,7 @@ export async function getPostsForSitemap() {
         return []
     }
     return client.fetch(SITEMAP_POSTS_QUERY, {}, {
-        next: { revalidate: 3600 }
+        next: { revalidate: 86400 }
     })
 }
 

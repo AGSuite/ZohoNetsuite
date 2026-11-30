@@ -14,7 +14,7 @@ export async function getOdooPostsForSitemap() {
     if (!odooClient || !odooProjectId || !odooDataset) return []
 
     return odooClient.fetch(SITEMAP_POSTS_QUERY, {}, {
-        next: { revalidate: 3600 },
+        next: { revalidate: 86400 },
     })
 }
 

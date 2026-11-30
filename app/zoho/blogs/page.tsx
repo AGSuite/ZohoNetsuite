@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import { getZohoPosts } from "../../../sanity/lib/zohoFetch";
 import ZohoBlogsGrid from "./components/ZohoBlogsGrid";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Zoho Blogs & Insights | AGSuite Technologies",
