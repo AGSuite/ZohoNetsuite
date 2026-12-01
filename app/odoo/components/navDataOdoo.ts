@@ -71,8 +71,8 @@ const sectionLink = {
   apps: "/odoo/apps",
   services: "/odoo#services",
   industries: "/odoo#industries",
-  insights: "/odoo#approach",
-  contact: "/odoo#contact",
+  insights: "/odoo/case-studies",
+  contact: "/odoo/request-quote",
 };
 
 const odooAppLink = (label: string, logoSlug: string, routeSlug = logoSlug): OdooNavLink => ({
@@ -288,10 +288,10 @@ export const navItemsOdoo: OdooNavSection[] = [
     bannerDescription: "Tell us what you want your business systems to do better.",
     viewAllHref: sectionLink.contact,
     children: [
-      { label: "Request Quote", href: sectionLink.contact, description: "Get a project estimate aligned with your requirements.", icon: FileText },
-      { label: "Free Consultation", href: sectionLink.contact, description: "Discuss your goals with an Odoo specialist.", icon: HeartHandshake },
-      { label: "Odoo Support", href: sectionLink.contact, description: "Get functional and technical help for your platform.", icon: LifeBuoy },
-      { label: "Careers", href: sectionLink.contact, description: "Build your career with the AGSuite team.", icon: BriefcaseBusiness },
+      { label: "Request Quote", href: "/odoo/request-quote", description: "Get a project estimate aligned with your requirements.", icon: FileText },
+      { label: "Free Consultation", href: "/odoo/free-consultation", description: "Discuss your goals with an Odoo specialist.", icon: HeartHandshake },
+      { label: "Odoo Support", href: "/odoo/support", description: "Get functional and technical help for your platform.", icon: LifeBuoy },
+      { label: "Careers", href: "/odoo/careers", description: "Build your career with the AGSuite team.", icon: BriefcaseBusiness },
     ],
     featured: {
       eyebrow: "Let’s build together",

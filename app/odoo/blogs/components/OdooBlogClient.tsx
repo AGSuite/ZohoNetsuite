@@ -135,7 +135,7 @@ export default function OdooBlogClient({ post, featuredImageUrl, mins }: any) {
             link: ({ value, children }: any) => {
                 let href = value?.href || ''
                 if (href.includes('agsuitetech.com/contact') || href === '/contact' || href === '/contact/' || href === 'contact' || href === 'contact/') {
-                    href = '/odoo#contact'
+                    href = '/odoo/free-consultation'
                 }
                 const isInternal = href.startsWith('/') || href.startsWith('#')
                 return (
@@ -273,7 +273,7 @@ export default function OdooBlogClient({ post, featuredImageUrl, mins }: any) {
 
                                 <div className="shrink-0 flex items-center">
                                     <Link
-                                        href="/odoo#contact"
+                                        href="/odoo/free-consultation"
                                         className="inline-flex items-center justify-center gap-2.5 bg-slate-950/90 hover:bg-black text-white font-bold text-sm px-8 py-3.5 rounded-xl transition-all border border-white/20 shadow-xl hover:border-white/40 hover:-translate-y-0.5 active:scale-95"
                                     >
                                         Contact Us <ArrowRight className="w-4 h-4 text-violet-400" />

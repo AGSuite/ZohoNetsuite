@@ -111,7 +111,7 @@ export default function OdooNavbar() {
 
           <div className="group relative hidden lg:block">
             <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-[#714b67] to-violet-600 opacity-50 blur-md transition duration-500 group-hover:opacity-90" />
-            <Link href="/odoo#contact" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
+            <Link href="/odoo/request-quote" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
               Request Demo <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -197,7 +197,7 @@ export default function OdooNavbar() {
               );
             })}
 
-            <Link href="/odoo#contact" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
+            <Link href="/odoo/request-quote" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
               Request an Odoo Demo <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
