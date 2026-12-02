@@ -2,12 +2,19 @@ import { client } from './client'
 import { POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from './queries'
 import { projectId, dataset } from '../env'
 
+const NETSUITE_BLOG_REVALIDATE_SECONDS = 86400
+const SITEMAP_REVALIDATE_SECONDS = 86400
+const NETSUITE_POSTS_TAG = 'netsuite-posts'
+
 export async function getPosts() {
     if (!projectId || !dataset) {
         return []
     }
     return client.fetch(POSTS_QUERY, {}, {
-        next: { revalidate: 3600 }
+        next: {
+            revalidate: NETSUITE_BLOG_REVALIDATE_SECONDS,
+            tags: [NETSUITE_POSTS_TAG],
+        }
     })
 }
 
@@ -16,7 +23,10 @@ export async function getPostsForSitemap() {
         return []
     }
     return client.fetch(SITEMAP_POSTS_QUERY, {}, {
-        next: { revalidate: 86400 }
+        next: {
+            revalidate: SITEMAP_REVALIDATE_SECONDS,
+            tags: [NETSUITE_POSTS_TAG],
+        }
     })
 }
 
@@ -25,6 +35,9 @@ export async function getPostBySlug(slug: string) {
         return null
     }
     return client.fetch(POST_BY_SLUG_QUERY, { slug }, {
-        next: { revalidate: 3600 }
+        next: {
+            revalidate: NETSUITE_BLOG_REVALIDATE_SECONDS,
+            tags: [NETSUITE_POSTS_TAG, `netsuite-post:${slug}`],
+        }
     })
 }

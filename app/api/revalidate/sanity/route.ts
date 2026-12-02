@@ -1,12 +1,38 @@
 import { revalidatePath, revalidateTag } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 
-const ZOHO_POSTS_TAG = "zoho-posts";
 const VALID_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
+const SANITY_SOURCES = {
+  zoho: {
+    tag: "zoho-posts",
+    blogPath: "/zoho/blogs",
+    paths: ["/zoho", "/zoho/insights", "/zoho/blogs"],
+  },
+  netsuite: {
+    tag: "netsuite-posts",
+    blogPath: "/netsuite/blogs",
+    paths: ["/netsuite", "/netsuite/insights", "/netsuite/blogs"],
+  },
+  odoo: {
+    tag: "odoo-posts",
+    blogPath: "/odoo/blogs",
+    paths: ["/odoo", "/odoo/blogs"],
+  },
+} as const;
+
+type SanitySource = keyof typeof SANITY_SOURCES;
+
 type SanityWebhookBody = {
+  source?: string;
   slug?: string | { current?: string };
 };
+
+function getSource(body: SanityWebhookBody): SanitySource {
+  return body.source && body.source in SANITY_SOURCES
+    ? (body.source as SanitySource)
+    : "zoho";
+}
 
 function getSlug(body: SanityWebhookBody): string | undefined {
   const slug = typeof body.slug === "string" ? body.slug : body.slug?.current;
@@ -38,17 +64,22 @@ export async function POST(request: NextRequest) {
   }
 
   const slug = getSlug(body);
+  const source = getSource(body);
+  const config = SANITY_SOURCES[source];
 
-  // Expire Sanity data immediately, then refresh only routes that consume it.
-  revalidateTag(ZOHO_POSTS_TAG, { expire: 0 });
-  revalidatePath("/zoho", "page");
-  revalidatePath("/zoho/insights", "page");
-  revalidatePath("/zoho/blogs", "page");
+  // Expire the selected CMS data immediately, then refresh only the routes
+  // that consume it. A missing source remains backward-compatible with the
+  // existing Zoho webhook.
+  revalidateTag(config.tag, { expire: 0 });
+  for (const path of config.paths) {
+    revalidatePath(path, "page");
+  }
   revalidatePath("/sitemap.xml", "page");
 
   if (slug) {
-    revalidatePath(`/zoho/blogs/${slug}`, "page");
+    revalidateTag(`${source}-post:${slug}`, { expire: 0 });
+    revalidatePath(`${config.blogPath}/${slug}`, "page");
   }
 
-  return NextResponse.json({ revalidated: true, slug: slug ?? null });
+  return NextResponse.json({ revalidated: true, source, slug: slug ?? null });
 }

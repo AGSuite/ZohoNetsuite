@@ -4,7 +4,6 @@
 export const SITE_URL = "https://www.agsuitetech.com";
 export const SITE_NAME = "AGSuite Technologies";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/og/og-default.jpg`;
-export const LAST_MODIFIED = new Date().toISOString();
 
 // ─── Company / Local Business info ───────────────────────────────────────────
 export const COMPANY = {
@@ -51,7 +50,7 @@ export function buildMetadata({
   noIndex = false,
   category = "Technology",
   publishedTime,
-  modifiedTime = LAST_MODIFIED,
+  modifiedTime,
   canonicalUrl,
   ogType = "website",
   ogSiteName,
@@ -251,7 +250,7 @@ export function buildWebPageSchema({
   path,
   breadcrumbs,
   datePublished = "2024-01-01",
-  dateModified = LAST_MODIFIED,
+  dateModified = datePublished,
   url,
 }: {
   title: string;
