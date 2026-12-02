@@ -22,27 +22,11 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-
-// ------ DATA ------
-const jobs = [
-  { title: "Zoho Functional Consultant", type: "full-time", location: "remote", locationName: "Remote", experience: "3-5 Years", description: "Lead end-to-end Zoho implementations, gather client requirements, and architect scalable cloud solutions for enterprise businesses." },
-  { title: "Zoho Developer", type: "full-time", location: "pune", locationName: "Pune", experience: "2-4 Years", description: "Develop custom applications on Zoho Creator, write complex Deluge scripts, and build seamless integrations via REST APIs." },
-  { title: "Zoho Sales Executive", type: "full-time", location: "pune", locationName: "Pune", experience: "1-3 Years", description: "Drive Zoho solution sales, build strong client relationships, manage the complete sales cycle, and identify new business opportunities globally." },
-];
-
-const locations = [
-  { value: 'all', label: 'All Locations' },
-  { value: 'pune', label: 'Pune, Maharashtra' },
-  { value: 'udaipur', label: 'Udaipur, Rajasthan' },
-  { value: 'usa', label: 'USA' },
-  { value: 'uk', label: 'UK' },
-  { value: 'remote', label: 'Remote' },
-];
-
-const jobTypes = [
-  { value: 'all', label: 'All Job Types' },
-  { value: 'full-time', label: 'Full-Time' },
-];
+import {
+  careerLocations as locations,
+  careerTypes as jobTypes,
+  zohoCareerOpenings as jobs,
+} from "@/app/data/careerOpenings";
 
 function Counter({ value }: { value: number }) {
   const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.1 });
@@ -357,7 +341,9 @@ export default function ZohoCareersPage() {
               <div className="grid sm:grid-cols-2 gap-6 mb-12">
                 <div className="relative group">
                   <Filter className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 w-4 h-4 group-focus-within:text-blue-500 transition-colors" />
+                  <label htmlFor="zoho-career-type" className="sr-only">Filter openings by job type</label>
                   <select
+                    id="zoho-career-type"
                     value={type}
                     onChange={(e) => setType(e.target.value)}
                     className="w-full pl-12 pr-10 py-4 bg-white border border-gray-100 rounded-3xl appearance-none focus:ring-4 focus:ring-blue-100 focus:border-blue-500 outline-none transition-all font-medium text-gray-700 cursor-pointer shadow-sm shadow-blue-900/5"
@@ -372,7 +358,9 @@ export default function ZohoCareersPage() {
                 </div>
                 <div className="relative group">
                   <MapPin className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 w-4 h-4 group-focus-within:text-blue-500 transition-colors" />
+                  <label htmlFor="zoho-career-location" className="sr-only">Filter openings by location</label>
                   <select
+                    id="zoho-career-location"
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
                     className="w-full pl-12 pr-10 py-4 bg-white border border-gray-100 rounded-3xl appearance-none focus:ring-4 focus:ring-blue-100 focus:border-blue-500 outline-none transition-all font-medium text-gray-700 cursor-pointer shadow-sm shadow-blue-900/5"
@@ -387,87 +375,141 @@ export default function ZohoCareersPage() {
                 </div>
               </div>
 
+              {/* Quick filters keep the dropdowns available while making the two
+                  primary opening types immediately accessible. */}
+              <div className="grid sm:grid-cols-2 gap-4 -mt-6 mb-12" aria-label="Quick opening filters">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setType('full-time');
+                    setLocation('all');
+                  }}
+                  aria-pressed={type === 'full-time'}
+                  className={`group text-left rounded-3xl border p-5 transition-all duration-300 ${type === 'full-time' ? 'border-blue-400 bg-blue-50 shadow-lg shadow-blue-900/10 ring-2 ring-blue-100' : 'border-blue-100 bg-white hover:border-blue-300 hover:bg-blue-50/60 hover:shadow-md'}`}
+                >
+                  <div className="flex items-center gap-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#0a1f5c] to-blue-600 text-white shadow-md">
+                      <Briefcase size={21} />
+                    </span>
+                    <span>
+                      <span className="block text-base font-bold text-[#0a1f5c]">Zoho Jobs</span>
+                      <span className="mt-0.5 block text-xs font-medium text-gray-500">View {jobs.filter((job) => job.type === 'full-time').length} full-time openings</span>
+                    </span>
+                  </div>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setType('internship');
+                    setLocation('pune');
+                  }}
+                  aria-pressed={type === 'internship'}
+                  className={`group text-left rounded-3xl border p-5 transition-all duration-300 ${type === 'internship' ? 'border-orange-400 bg-orange-50 shadow-lg shadow-orange-900/10 ring-2 ring-orange-100' : 'border-orange-100 bg-gradient-to-br from-orange-50/70 to-red-50/50 hover:border-orange-300 hover:shadow-md'}`}
+                >
+                  <div className="flex items-center gap-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-orange-500 to-red-500 text-white shadow-md">
+                      <Rocket size={21} />
+                    </span>
+                    <span>
+                      <span className="block text-base font-bold text-orange-950">Internship Opportunities</span>
+                      <span className="mt-0.5 block text-xs font-medium text-orange-800/70">View {jobs.filter((job) => job.type === 'internship').length} internships in Pune</span>
+                    </span>
+                  </div>
+                </button>
+              </div>
+
               {/* Job Cards */}
               <div className="space-y-6">
                 <AnimatePresence mode="popLayout">
                   {filteredJobs.length > 0 ? (
                     filteredJobs.map((job, idx) => (
-                      <motion.div
-                        key={job.title}
-                        layout
-                        initial={{ opacity: 0, scale: 0.98 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.95 }}
-                        transition={{ duration: 0.3, delay: idx * 0.05 }}
-                        className="group relative z-10 hover:z-50 bg-gradient-to-br from-white via-blue-50/60 to-indigo-50/40 p-6 sm:p-8 rounded-[2rem] border border-white/90 shadow-[0_8px_32px_rgba(0,13,46,0.10)] hover:shadow-[0_16px_48px_rgba(0,13,46,0.18)] hover:border-blue-200 transition-all duration-300 flex flex-col sm:flex-row sm:items-center justify-between gap-8"
-                      >
-                        <div className="flex items-center gap-6 relative z-10">
-                          <div
-                            className="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 text-blue-300 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg"
-                            style={{ background: "linear-gradient(135deg, #0a1f5c, #1d4ed8)" }}
-                          >
-                            <Briefcase size={24} />
-                          </div>
-                          <div>
-                            <h3 className="text-lg font-bold text-[#0a1f5c] group-hover:text-blue-700 transition-colors tracking-tight uppercase leading-tight">
-                              {job.title}
-                            </h3>
-                            <div className="flex items-center gap-5 mt-2 text-sm font-semibold">
-                              <span className="flex items-center gap-1.5 text-[#0a1f5c]">
-                                <MapPin size={14} className="text-blue-500" /> {job.locationName}
-                              </span>
-                              <span className="w-1.5 h-1.5 rounded-full bg-blue-300" />
-                              <span className="capitalize text-[#0a1f5c] font-bold">{job.type.replace('-', ' ')}</span>
+                      <React.Fragment key={job.title}>
+                        <motion.div
+                          layout
+                          initial={{ opacity: 0, scale: 0.98 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          exit={{ opacity: 0, scale: 0.95 }}
+                          transition={{ duration: 0.3, delay: idx * 0.05 }}
+                        className={`group relative z-10 hover:z-50 p-6 sm:p-8 rounded-[2rem] border shadow-[0_8px_32px_rgba(0,13,46,0.10)] transition-all duration-300 flex flex-col sm:flex-row sm:items-center justify-between gap-8 ${job.type === 'internship' ? 'bg-gradient-to-br from-orange-50 via-white to-red-50/70 border-orange-100 hover:border-orange-300 hover:shadow-[0_16px_48px_rgba(194,65,12,0.16)]' : 'bg-gradient-to-br from-white via-blue-50/60 to-indigo-50/40 border-white/90 hover:shadow-[0_16px_48px_rgba(0,13,46,0.18)] hover:border-blue-200'}`}
+                        >
+                          <div className="flex items-center gap-6 relative z-10">
+                            <div
+                              className="w-14 h-14 rounded-2xl flex items-center justify-center shrink-0 text-blue-300 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg"
+                            style={{ background: job.type === 'internship' ? "linear-gradient(135deg, #f97316, #dc2626)" : "linear-gradient(135deg, #0a1f5c, #1d4ed8)" }}
+                            >
+                              <Briefcase size={24} />
+                            </div>
+                            <div>
+                              <h3 className="text-lg font-bold text-[#0a1f5c] group-hover:text-blue-700 transition-colors tracking-tight uppercase leading-tight">
+                                {job.title}
+                              </h3>
+                              <div className="flex items-center gap-5 mt-2 text-sm font-semibold">
+                                <span className="flex items-center gap-1.5 text-[#0a1f5c]">
+                                  <MapPin size={14} className="text-blue-500" /> {job.locationName}
+                                </span>
+                                <span className="w-1.5 h-1.5 rounded-full bg-blue-300" />
+                                <span className="capitalize text-[#0a1f5c] font-bold">{job.type.replace('-', ' ')}</span>
+                              </div>
+                              {job.type === 'internship' && (
+                                <div className="mt-2">
+                                  <p className="text-sm text-gray-600 leading-relaxed">Eligibility: {job.experience}</p>
+                                  <div className="mt-2 flex flex-wrap gap-1.5 text-[11px] font-semibold">
+                                    {job.duration && <span className="rounded-lg border border-orange-200 bg-white/80 px-2 py-1 text-orange-800">Duration: {job.duration}</span>}
+                                    {job.opportunity && <span className="rounded-lg border border-red-200 bg-white/80 px-2 py-1 text-red-800">{job.opportunity}</span>}
+                                  </div>
+                                </div>
+                              )}
                             </div>
                           </div>
-                        </div>
 
-                        {/* Hover Tooltip Card */}
-                        <div className="absolute z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 shadow-2xl left-0 top-full mt-2 w-full translate-y-4 group-hover:translate-y-0">
-                          <div className="bg-white rounded-3xl border border-blue-100 p-6 relative overflow-hidden shadow-2xl ring-1 ring-black/5">
-                            <div className="absolute top-0 right-0 w-24 h-24 bg-blue-500/10 rounded-full blur-2xl pointer-events-none" />
-                            <div className="absolute -top-2 left-10 w-4 h-4 bg-white border-t border-l border-blue-100 rotate-45" />
-                            <h4 className="text-[#0a1f5c] font-bold text-xl mb-3 pr-4 tracking-tight">{job.title}</h4>
-                            <div className="flex flex-wrap items-center gap-2 mb-4">
-                              <span className="px-3 py-1.5 bg-blue-50 text-blue-700 text-xs font-bold rounded-xl border border-blue-100">Exp: {job.experience}</span>
-                              <span className="px-3 py-1.5 bg-indigo-50 text-indigo-700 text-xs font-bold rounded-xl border border-indigo-100 capitalize">{job.type.replace('-', ' ')}</span>
-                              <span className="px-3 py-1.5 bg-orange-50 text-orange-700 text-xs font-bold rounded-xl border border-orange-100">{job.locationName}</span>
+                          {/* Hover Tooltip Card */}
+                          <div className={`absolute z-50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 shadow-2xl left-0 top-full mt-2 w-full translate-y-4 group-hover:translate-y-0 ${idx === filteredJobs.length - 1 ? 'lg:left-full lg:top-0 lg:ml-3 lg:mt-0 lg:w-[420px] lg:translate-x-4 lg:translate-y-0 lg:group-hover:translate-x-0' : ''}`}>
+                            <div className="bg-white rounded-3xl border border-blue-100 p-6 relative overflow-hidden shadow-2xl ring-1 ring-black/5">
+                              <div className="absolute top-0 right-0 w-24 h-24 bg-blue-500/10 rounded-full blur-2xl pointer-events-none" />
+                              <div className="absolute -top-2 left-10 w-4 h-4 bg-white border-t border-l border-blue-100 rotate-45" />
+                              <h4 className="text-[#0a1f5c] font-bold text-xl mb-3 pr-4 tracking-tight">{job.title}</h4>
+                              <div className="flex flex-wrap items-center gap-2 mb-4">
+                                <span className="px-3 py-1.5 bg-blue-50 text-blue-700 text-xs font-bold rounded-xl border border-blue-100">{job.type === 'internship' ? 'Eligibility' : 'Exp'}: {job.experience}</span>
+                                <span className="px-3 py-1.5 bg-indigo-50 text-indigo-700 text-xs font-bold rounded-xl border border-indigo-100 capitalize">{job.type.replace('-', ' ')}</span>
+                                <span className="px-3 py-1.5 bg-orange-50 text-orange-700 text-xs font-bold rounded-xl border border-orange-100">{job.locationName}</span>
+                                {job.duration && <span className="px-3 py-1.5 bg-green-50 text-green-700 text-xs font-bold rounded-xl border border-green-100">{job.duration}</span>}
+                              </div>
+                              <p className="text-gray-600 text-sm leading-relaxed mb-6 font-medium">
+                                {job.description}
+                              </p>
+                              <button
+                                  onClick={() => {
+                                    document.getElementById('open-positions')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                    setHighlightForm(true);
+                                    setTimeout(() => setHighlightForm(false), 2000);
+                                  }}
+                                  className="w-full py-3.5 rounded-2xl text-white font-bold text-sm shadow-xl shadow-blue-500/30 flex items-center justify-center gap-2 hover:bg-blue-600 transition-all hover:scale-[1.02]"
+                                  style={{ background: "linear-gradient(135deg, #0a1f5c, #1d4ed8)" }}
+                                >
+                                  Apply For This Role <ArrowRight size={16} />
+                                </button>
                             </div>
-                            <p className="text-gray-600 text-sm leading-relaxed mb-6 font-medium">
-                              {job.description}
-                            </p>
-                            <button
+                          </div>
+
+                          <button
                               onClick={() => {
-                                document.getElementById('apply-form')?.scrollIntoView({ behavior: 'smooth' });
+                                document.getElementById('open-positions')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                                 setHighlightForm(true);
                                 setTimeout(() => setHighlightForm(false), 2000);
                               }}
-                              className="w-full py-3.5 rounded-2xl text-white font-bold text-sm shadow-xl shadow-blue-500/30 flex items-center justify-center gap-2 hover:bg-blue-600 transition-all hover:scale-[1.02]"
+                              className="sm:w-auto w-full px-8 py-4 rounded-2xl text-white font-bold text-sm hover:shadow-xl hover:shadow-blue-500/30 transition-all flex items-center justify-center gap-2 group-hover:translate-x-1 relative z-10"
                               style={{ background: "linear-gradient(135deg, #0a1f5c, #1d4ed8)" }}
+                              onMouseEnter={(e) => {
+                                (e.currentTarget as HTMLButtonElement).style.background = "linear-gradient(135deg, #1d4ed8, #3b82f6)";
+                              }}
+                              onMouseLeave={(e) => {
+                                (e.currentTarget as HTMLButtonElement).style.background = "linear-gradient(135deg, #0a1f5c, #1d4ed8)";
+                              }}
                             >
-                              Apply For This Role <ArrowRight size={16} />
+                              Apply Now <ArrowRight size={18} />
                             </button>
-                          </div>
-                        </div>
-
-                        <button
-                          onClick={() => {
-                            document.getElementById('apply-form')?.scrollIntoView({ behavior: 'smooth' });
-                            setHighlightForm(true);
-                            setTimeout(() => setHighlightForm(false), 2000);
-                          }}
-                          className="sm:w-auto w-full px-8 py-4 rounded-2xl text-white font-bold text-sm hover:shadow-xl hover:shadow-blue-500/30 transition-all flex items-center justify-center gap-2 group-hover:translate-x-1 relative z-10"
-                          style={{ background: "linear-gradient(135deg, #0a1f5c, #1d4ed8)" }}
-                          onMouseEnter={(e) => {
-                            (e.currentTarget as HTMLButtonElement).style.background = "linear-gradient(135deg, #1d4ed8, #3b82f6)";
-                          }}
-                          onMouseLeave={(e) => {
-                            (e.currentTarget as HTMLButtonElement).style.background = "linear-gradient(135deg, #0a1f5c, #1d4ed8)";
-                          }}
-                        >
-                          Apply Now <ArrowRight size={18} />
-                        </button>
-                      </motion.div>
+                        </motion.div>
+                      </React.Fragment>
                     ))
                   ) : (
                     <div className="py-24 text-center bg-gray-50 rounded-[3rem] border-2 border-dashed border-gray-200">
@@ -485,7 +527,7 @@ export default function ZohoCareersPage() {
             {/* RIGHT: Form Sticky */}
             <div id="apply-form" className="w-full lg:w-[550px] xl:w-[600px] shrink-0 scroll-mt-36">
               <div className="sticky top-32">
-                <div className={`bg-white rounded-3xl overflow-hidden transition-all duration-500 ${highlightForm ? 'border-2 border-green-500 shadow-[0_0_40px_rgba(34,197,94,0.4)] scale-[1.02]' : 'border border-gray-100 shadow-[0_32px_80px_-15px_rgba(0,0,0,0.1)]'}`}>
+                <div className={`bg-white rounded-3xl overflow-hidden transition-all duration-500 ${highlightForm ? 'border-2 border-green-500 shadow-[0_0_40px_rgba(34,197,94,0.4)]' : 'border border-gray-100 shadow-[0_32px_80px_-15px_rgba(0,0,0,0.1)]'}`}>
                   <iframe
                     title="AGSuite Zoho Application Form"
                     frameBorder={0}
