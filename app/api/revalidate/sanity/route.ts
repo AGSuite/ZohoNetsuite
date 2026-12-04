@@ -29,10 +29,21 @@ type SanityWebhookBody = {
   slug?: string | { current?: string };
 };
 
-function getSource(body: SanityWebhookBody): SanitySource {
-  return body.source && body.source in SANITY_SOURCES
-    ? (body.source as SanitySource)
-    : "zoho";
+function parseSource(value: string | null | undefined): SanitySource | undefined {
+  return value && value in SANITY_SOURCES
+    ? (value as SanitySource)
+    : undefined;
+}
+
+function getSource(request: NextRequest, body: SanityWebhookBody): SanitySource {
+  // A query parameter lets each Sanity project use a dedicated webhook URL
+  // without relying on a custom body projection. Keep the body field for
+  // existing webhooks and Zoho as the backwards-compatible fallback.
+  return (
+    parseSource(request.nextUrl.searchParams.get("source")) ??
+    parseSource(body.source) ??
+    "zoho"
+  );
 }
 
 function getSlug(body: SanityWebhookBody): string | undefined {
@@ -71,7 +82,7 @@ export async function POST(request: NextRequest) {
   }
 
   const slug = getSlug(body);
-  const source = getSource(body);
+  const source = getSource(request, body);
   const config = SANITY_SOURCES[source];
 
   // Expire the selected CMS data immediately, then refresh only the routes
