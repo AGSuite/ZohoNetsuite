@@ -44,10 +44,11 @@ const nextConfig: NextConfig = {
     ],
   },
   experimental: {
-    // Tailwind's global atomic stylesheet was the homepage's primary
-    // render-blocking request on Slow 4G. Inline it in production so the
-    // server-rendered hero can paint without a second network round trip.
-    inlineCss: true,
+    // Do not inline the entire global stylesheet into every page. The current
+    // CSS bundle is large, and full inlining duplicates it in the HTML/RSC
+    // payload, dramatically increasing Vercel ISR read units. A shared CSS
+    // asset is downloaded once and reused from the CDN/browser cache.
+    inlineCss: false,
     optimizePackageImports: [
       "lucide-react",
       "framer-motion",

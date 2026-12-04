@@ -2,8 +2,8 @@ import { client } from './client'
 import { POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from './queries'
 import { projectId, dataset } from '../env'
 
-const NETSUITE_BLOG_REVALIDATE_SECONDS = 86400
-const SITEMAP_REVALIDATE_SECONDS = 86400
+const NETSUITE_BLOG_REVALIDATE_SECONDS = 604800
+const SITEMAP_REVALIDATE_SECONDS = 604800
 const NETSUITE_POSTS_TAG = 'netsuite-posts'
 
 export async function getPosts() {
@@ -37,7 +37,8 @@ export async function getPostBySlug(slug: string) {
     return client.fetch(POST_BY_SLUG_QUERY, { slug }, {
         next: {
             revalidate: NETSUITE_BLOG_REVALIDATE_SECONDS,
-            tags: [NETSUITE_POSTS_TAG, `netsuite-post:${slug}`],
+            // A single publish should refresh only that article, not every post.
+            tags: [`netsuite-post:${slug}`],
         }
     })
 }

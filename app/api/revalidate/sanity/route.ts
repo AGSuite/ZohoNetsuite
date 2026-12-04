@@ -24,6 +24,7 @@ const SANITY_SOURCES = {
 type SanitySource = keyof typeof SANITY_SOURCES;
 
 type SanityWebhookBody = {
+  _id?: string;
   source?: string;
   slug?: string | { current?: string };
 };
@@ -61,6 +62,12 @@ export async function POST(request: NextRequest) {
     body = (await request.json()) as SanityWebhookBody;
   } catch {
     // A slug is optional; invalidating the shared tag still refreshes all posts.
+  }
+
+  // Draft autosaves can fire many times while an editor is typing. They are not
+  // public content and must not invalidate production pages or consume ISR writes.
+  if (body._id?.startsWith("drafts.")) {
+    return NextResponse.json({ revalidated: false, ignored: "draft" });
   }
 
   const slug = getSlug(body);

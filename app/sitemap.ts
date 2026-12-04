@@ -7,9 +7,9 @@ import { odooAdditionalApps } from "./odoo/components/apps/odooAdditionalAppsDat
 import { odooIndustries } from "./odoo/components/industries/odooIndustryData";
 import { odooServices } from "./odoo/components/services/odooServiceData";
 
-// Cache the sitemap for one day. Real publishing events can invalidate it
-// through the secure Sanity revalidation endpoint.
-export const revalidate = 86400;
+// Publishing events invalidate the sitemap immediately. Keep a weekly fallback
+// for a missed webhook without regenerating the large sitemap every day.
+export const revalidate = 604800;
 
 const ODOO_CORE_APP_SLUGS = [
   "accounting",

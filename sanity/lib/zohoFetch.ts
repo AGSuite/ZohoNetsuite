@@ -2,11 +2,10 @@ import { zohoClient } from "./zohoClient";
 import { POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from "./queries";
 import { zohoProjectId, zohoDataset } from "../env";
 
-// Publishing webhooks invalidate these entries immediately. The daily timer is
-// only a fallback for a missed webhook and avoids regenerating unchanged pages
-// every hour.
-const ZOHO_BLOG_REVALIDATE_SECONDS = 86400;
-const SITEMAP_REVALIDATE_SECONDS = 86400;
+// Publishing webhooks invalidate changed content immediately. This timer is
+// only an emergency fallback if a webhook is missed.
+const ZOHO_BLOG_REVALIDATE_SECONDS = 604800;
+const SITEMAP_REVALIDATE_SECONDS = 604800;
 const ZOHO_POSTS_TAG = "zoho-posts";
 
 export async function getZohoPosts() {
@@ -17,8 +16,8 @@ export async function getZohoPosts() {
     POSTS_QUERY,
     {},
     {
-      // The publish webhook invalidates this tag immediately. The daily value is
-      // a safe fallback if the webhook is unavailable.
+      // The publish webhook invalidates this tag immediately. The weekly value
+      // is a safe fallback if the webhook is unavailable.
       next: {
         revalidate: ZOHO_BLOG_REVALIDATE_SECONDS,
         tags: [ZOHO_POSTS_TAG],
@@ -53,7 +52,9 @@ export async function getZohoPostBySlug(slug: string) {
     {
       next: {
         revalidate: ZOHO_BLOG_REVALIDATE_SECONDS,
-        tags: [ZOHO_POSTS_TAG, `zoho-post:${slug}`],
+        // Keep article entries independent from the list tag. Publishing one
+        // post must not expire every previously published article.
+        tags: [`zoho-post:${slug}`],
       },
     },
   );

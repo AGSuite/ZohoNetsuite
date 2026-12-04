@@ -2,8 +2,8 @@ import { odooDataset, odooProjectId } from '../env'
 import { odooClient } from './odooClient'
 import { POST_BY_SLUG_QUERY, POSTS_QUERY, SITEMAP_POSTS_QUERY } from './queries'
 
-const ODOO_BLOG_REVALIDATE_SECONDS = 86400
-const SITEMAP_REVALIDATE_SECONDS = 86400
+const ODOO_BLOG_REVALIDATE_SECONDS = 604800
+const SITEMAP_REVALIDATE_SECONDS = 604800
 const ODOO_POSTS_TAG = 'odoo-posts'
 
 export async function getOdooPosts() {
@@ -34,7 +34,8 @@ export async function getOdooPostBySlug(slug: string) {
     return odooClient.fetch(POST_BY_SLUG_QUERY, { slug }, {
         next: {
             revalidate: ODOO_BLOG_REVALIDATE_SECONDS,
-            tags: [ODOO_POSTS_TAG, `odoo-post:${slug}`],
+            // A single publish should refresh only that article, not every post.
+            tags: [`odoo-post:${slug}`],
         },
     })
 }
