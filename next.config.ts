@@ -399,6 +399,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: '/connecting-property-management-operations-through-zoho-crm-and-wordpress-integration.pdf',
+        destination: 'https://kstiyvw2rekcbxpz.public.blob.vercel-storage.com/Zoho%20Case%20Studies/Connecting%20Property%20Management%20Operations%20Through%20Zoho%20CRM%20and%20WordPress%20Integration.pdf',
+      },
+      {
         source: '/centralising-customer-feedback-management-with-zoho-forms.pdf',
         destination: 'https://kstiyvw2rekcbxpz.public.blob.vercel-storage.com/Zoho%20Case%20Studies/Centralising%20Customer%20Feedback%20Management%20with%20Zoho%20Forms.pdf',
       },

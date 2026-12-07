@@ -350,10 +350,25 @@ const allCaseStudies: CaseStudy[] = [
         recipientEmail: "shivam@agsuitetech.com",
         ctaEnabled: true,
         showCaseStudyLabel: true
+    },
+    {
+        id: 27,
+        title: "Connecting Property Management Operations Through Zoho CRM and WordPress Integration",
+        description: "Connecting property management operations through Zoho CRM and WordPress integration to centralise website enquiries, improve lead visibility, and support coordinated follow-up across the property lifecycle.",
+        image: "/images/case-studies/cards/27-rentopia-property-crm-integration.webp",
+        pdfUrl: "/connecting-property-management-operations-through-zoho-crm-and-wordpress-integration.pdf",
+        company: "Zoho for Real Estate & Property Management",
+        clientName: "RENTOPIA GROUP",
+        industry: "Real Estate & Property Management",
+        tags: ["Zoho Real Estate & Property Management"],
+        recipientEmail: "shivam@agsuitetech.com",
+        ctaEnabled: true,
+        showCaseStudyLabel: true
     }
 ];
 
 const orderedCaseStudies = [
+    ...allCaseStudies.filter((study) => study.id === 27),
     ...allCaseStudies.filter((study) => study.id === 20),
     ...allCaseStudies.filter((study) => study.id === 13),
     ...allCaseStudies.filter((study) => study.id === 23),
@@ -368,7 +383,7 @@ const orderedCaseStudies = [
     ...allCaseStudies.filter((study) => study.id === 17),
     ...allCaseStudies.filter((study) => study.id === 15),
     ...allCaseStudies.filter((study) => study.id === 16),
-    ...allCaseStudies.filter((study) => Boolean(study.pdfUrl) && ![20, 13, 23, 14, 19, 18, 21, 24, 22, 25, 26, 17, 15, 16].includes(study.id)),
+    ...allCaseStudies.filter((study) => Boolean(study.pdfUrl) && ![27, 20, 13, 23, 14, 19, 18, 21, 24, 22, 25, 26, 17, 15, 16].includes(study.id)),
     ...allCaseStudies.filter((study) => !study.pdfUrl),
 ];
 
