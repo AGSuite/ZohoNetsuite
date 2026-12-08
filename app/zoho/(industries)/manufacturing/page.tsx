@@ -99,25 +99,25 @@ const data: IndustryPageData = {
       title: "Disconnected Systems",
       solution:
         "Zoho One unifies CRM, MRP, and financials on a single platform — eliminating data silos and manual rekeying across disconnected legacy systems.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Inventory Blind Spots",
       solution:
         "Zoho's real-time inventory management with demand-driven replenishment ensures you always have the right stock at the right location — no more stockouts.",
-      image: "/images/challenges/inventory-blind-spots.png",
+      image: "/images/challenges/inventory-blind-spots.webp",
     },
     {
       title: "Multi-Level BOM Management",
       solution:
         "Zoho Creator supports multi-level BOMs, phantom assemblies, and routing with custom logic management and full version control.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Inaccurate Job Costing",
       solution:
         "Zoho Books tracks materials, labour, and overhead per work order — giving you true product margins in real time through custom financial reporting.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
   ],
   pricingTiers: [

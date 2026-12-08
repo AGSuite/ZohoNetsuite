@@ -1,9 +1,10 @@
 import { client } from './client'
-import { POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from './queries'
+import { POSTS_QUERY, RECENT_POSTS_QUERY, POST_BY_SLUG_QUERY, SITEMAP_POSTS_QUERY } from './queries'
 import { projectId, dataset } from '../env'
 
-const NETSUITE_BLOG_REVALIDATE_SECONDS = 604800
-const SITEMAP_REVALIDATE_SECONDS = 604800
+// Webhook /api/revalidate/sanity invalidates immediately on publish; keep a 30-day fallback.
+const NETSUITE_BLOG_REVALIDATE_SECONDS = 2592000
+const SITEMAP_REVALIDATE_SECONDS = 2592000
 const NETSUITE_POSTS_TAG = 'netsuite-posts'
 
 export async function getPosts() {
@@ -11,6 +12,18 @@ export async function getPosts() {
         return []
     }
     return client.fetch(POSTS_QUERY, {}, {
+        next: {
+            revalidate: NETSUITE_BLOG_REVALIDATE_SECONDS,
+            tags: [NETSUITE_POSTS_TAG],
+        }
+    })
+}
+
+export async function getRecentPosts() {
+    if (!projectId || !dataset) {
+        return []
+    }
+    return client.fetch(RECENT_POSTS_QUERY, {}, {
         next: {
             revalidate: NETSUITE_BLOG_REVALIDATE_SECONDS,
             tags: [NETSUITE_POSTS_TAG],

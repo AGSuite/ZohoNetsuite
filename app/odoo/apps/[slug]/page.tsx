@@ -9,6 +9,8 @@ interface AppPageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return odooAdditionalApps.map((app) => ({ slug: app.slug }));
 }

@@ -34,7 +34,7 @@ export default function ZohoCreatorITManagementPage() {
     {
       title: "Asset Management Tools",
       description: "Build custom applications to track hardware, software licenses, and IT assets across your organization.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -48,7 +48,7 @@ export default function ZohoCreatorITManagementPage() {
     {
       title: "Network Monitoring Dashboard",
       description: "Visualize network performance and system health data with custom-built IT operations dashboards.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -62,14 +62,14 @@ export default function ZohoCreatorITManagementPage() {
     {
       title: "Security & Compliance Apps",
       description: "Build tools to manage security audits, compliance checks, and access control requests securely.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "IT Resource Planning",
       description: "Manage your IT team's projects, bandwidth, and resource allocation with a custom planning application.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     }

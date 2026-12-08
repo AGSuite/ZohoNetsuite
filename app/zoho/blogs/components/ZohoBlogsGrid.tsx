@@ -34,7 +34,7 @@ function shouldShowFullBanner(blog: Blog) {
 function FeaturedPost({ blog }: { blog: Blog }) {
     const showFullBanner = shouldShowFullBanner(blog)
     return (
-        <Link href={`/zoho/blogs/${blog.slug.current}`} className="group block h-full">
+        <Link prefetch={false} href={`/zoho/blogs/${blog.slug.current}`} className="group block h-full">
             <div className="relative h-full rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-md transition-all duration-300 group-hover:-translate-y-0.5">
                 <div className={`relative w-full overflow-hidden bg-[#f7f1eb] ${showFullBanner ? 'aspect-[16/9]' : 'h-72'}`}>
                     {blog.mainImage ? (
@@ -64,7 +64,7 @@ function FeaturedPost({ blog }: { blog: Blog }) {
 function EditorPickCard({ blog }: { blog: Blog }) {
     const showFullBanner = shouldShowFullBanner(blog)
     return (
-        <Link href={`/zoho/blogs/${blog.slug.current}`} className="group flex gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100">
+        <Link prefetch={false} href={`/zoho/blogs/${blog.slug.current}`} className="group flex gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100">
             <div className="relative w-20 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-gray-100">
                 {blog.mainImage ? (
                     <ZohoSanityImage image={blog.mainImage} alt={blog.title} fill className="transition-transform duration-500 group-hover:scale-105" sizes="80px" style={{ objectFit: showFullBanner ? 'contain' : 'cover' }} />
@@ -87,7 +87,7 @@ function BlogCard({ blog }: { blog: Blog; index?: number }) {
     const showFullBanner = shouldShowFullBanner(blog)
     return (
         <div className="group">
-            <Link href={`/zoho/blogs/${blog.slug.current}`} className="block h-full">
+            <Link prefetch={false} href={`/zoho/blogs/${blog.slug.current}`} className="block h-full">
                 <div className="flex flex-col h-full rounded-xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-xl transition-all duration-300 group-hover:-translate-y-0.5">
                     <div className="relative h-48 w-full overflow-hidden bg-gray-50 flex-shrink-0">
                         {blog.mainImage ? (
@@ -151,7 +151,7 @@ export default function ZohoBlogsGrid({ blogs }: ZohoBlogsGridProps) {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-[#0a0a0a]/50" />
                 <div className="relative z-10 max-w-4xl w-full mx-auto px-6 text-center flex flex-col items-center">
                     <nav className="flex items-center gap-2 text-xs text-blue-300/70 mb-7 font-medium">
-                        <Link href="/zoho" className="hover:text-white transition-colors">Home</Link>
+                        <Link prefetch={false} href="/zoho" className="hover:text-white transition-colors">Home</Link>
                         <ChevronRight className="w-3.5 h-3.5 text-white/30" /><span className="text-white/60">Blog</span>
                     </nav>
                     <span className="inline-flex items-center px-5 py-2 rounded-full bg-white/10 border border-white/20 text-white font-medium tracking-widest uppercase text-xs md:text-sm mb-6 backdrop-blur-sm">Zoho Insights &amp; Updates</span>
@@ -216,7 +216,7 @@ export default function ZohoBlogsGrid({ blogs }: ZohoBlogsGridProps) {
                         </p>
                     </div>
                     <div className="shrink-0 flex md:block items-center justify-start">
-                        <Link href="/zoho/contact" className="inline-flex items-center justify-center gap-3 bg-white text-[#001f5c] font-black uppercase tracking-widest text-[13px] px-10 py-5 rounded-2xl hover:bg-blue-50 transition-all shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 active:scale-95">
+                        <Link prefetch={false} href="/zoho/contact" className="inline-flex items-center justify-center gap-3 bg-white text-[#001f5c] font-black uppercase tracking-widest text-[13px] px-10 py-5 rounded-2xl hover:bg-blue-50 transition-all shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 active:scale-95">
                             Get a Free Consultation <ChevronRight className="w-4 h-4" />
                         </Link>
                     </div>

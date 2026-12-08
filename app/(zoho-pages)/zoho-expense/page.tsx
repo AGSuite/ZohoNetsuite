@@ -40,14 +40,14 @@ export default function ZohoExpensePage() {
     {
       title: "Receipt Scanning (OCR)",
       description: "Auto-scan and capture data from receipts instantly with advanced AI. No more manual data entry of individual expenses.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Corporate cards",
       description: "Import card feeds directly, reconcile every transaction, and gain visibility into all business spend from one place.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -68,14 +68,14 @@ export default function ZohoExpensePage() {
     {
       title: "Expense Policies",
       description: "Set up granular spend limits, category rules, and audit flags to enforce company spending best practices.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "Mobile App",
       description: "Allow your team to report expenses, capture receipt photos, and approve reports on-the-go with native mobile apps.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -96,14 +96,14 @@ export default function ZohoExpensePage() {
     {
       title: "Deep Finance Sync",
       description: "Integrate directly with Zoho Books, QuickBooks, or NetSuite for seamless accounting and general ledger mapping.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Analytics & Trends",
       description: "Identify spend patterns, monitor budget health, and find areas for cost-cutting with over 25+ detailed reports.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -117,7 +117,7 @@ export default function ZohoExpensePage() {
     {
       title: "Global Tax Recovery",
       description: "Handle VAT, GST, and international tax treatments with built-in multi-currency and region support.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -190,7 +190,7 @@ export default function ZohoExpensePage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_expense_hero.png"
+      heroImage="/images/people/zoho_expense_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-expense.webp"
       heroCard1={{
         title: "98% Compliance Rate",

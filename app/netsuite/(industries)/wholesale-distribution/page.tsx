@@ -95,37 +95,37 @@ const data: IndustryPageData = {
       title: "Inventory Visibility Gaps",
       description:
         "NetSuite provides real-time, multi-location inventory with automated replenishment alerts, demand-driven reorder points, and forward-looking stock projections.",
-      image: "/images/challenges/inventory-blind-spots.png",
+      image: "/images/challenges/inventory-blind-spots.webp",
     },
     {
       title: "Complex Customer Pricing in Spreadsheets",
       description:
         "NetSuite's Advanced Pricing module automates customer-specific pricing, tiered discounts, contract prices, and promotional rules — applied automatically at order entry.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Landed Cost Inaccuracies",
       description:
         "NetSuite's landed cost module allocates duties, freight, and other costs to purchase receipts — giving you accurate product costs and true gross margins.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Slow Order Fulfilment",
       description:
         "NetSuite's automated order management processes customer orders — from entry to pick/pack/ship to invoice — without manual handoffs, reducing fulfilment time by up to 40%.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
     {
       title: "Disconnected Purchasing & Sales",
       description:
         "Siloed internal departments lead to stockouts or overordering. NetSuite unifies the entire supply chain from demand to fulfillment.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "Excess Inventory Costs",
       description:
         "Carrying slow-moving stock ties up critical capital. NetSuite's demand planning optimizes stock levels to reduce carrying costs.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Paper-Based Operations",

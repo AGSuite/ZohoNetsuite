@@ -107,13 +107,13 @@ const data: IndustryPageData = {
       title: "Revenue Leakage from Unbilled Time",
       description:
         "NetSuite SRP automatically captures all billable time and expenses against projects, eliminating leakage with automated billing triggers and approval workflows.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Inaccurate Project Profitability",
       description:
         "NetSuite provides real-time project P&L dashboards showing actuals vs. budget by task, resource, and project — enabling proactive margin management.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Complex Revenue Recognition",
@@ -131,7 +131,7 @@ const data: IndustryPageData = {
       title: "Poor Resource Visibility",
       description:
         "Lack of visibility into resource availability leads to overbooking or underutilization. NetSuite provides real-time heat maps for smarter resource planning.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Manual Billing Errors",
@@ -143,13 +143,13 @@ const data: IndustryPageData = {
       title: "Spreadsheet-Based Tracking",
       description:
         "Running projects on spreadsheets leads to data silos and lack of control. NetSuite replaces spreadsheets with a unified project management platform.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Siloed Communication",
       description:
         "Fragmented communication leads to project delays. NetSuite unifies all communications, project documentation, and task records in one place.",
-      image: "/images/challenges/siloed-communication.png",
+      image: "/images/challenges/siloed-communication.webp",
     },
   ],
   pricingTiers: [

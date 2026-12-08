@@ -127,49 +127,49 @@ const data: IndustryPageData = {
       title: "Inventory Discrepancies Across Channels",
       description:
         "NetSuite maintains a single real-time inventory record across all channels and locations, eliminating discrepancies and enabling accurate promise dates.",
-      image: "/images/challenges/inventory-blind-spots.png",
+      image: "/images/challenges/inventory-blind-spots.webp",
     },
     {
       title: "Disconnected E-Commerce & ERP",
       description:
         "SuiteCommerce is natively built on NetSuite — orders placed online instantly appear in the ERP with no sync delays or middleware required.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "No Channel-Level Profitability Visibility",
       description:
         "NetSuite provides real-time margin analysis by channel, product category, SKU, and customer segment — enabling data-driven merchandising decisions.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Inaccurate Stock on Website",
       description:
         "SuiteCommerce displays real-time stock levels from NetSuite, eliminating out-of-stock surprises and improving conversion rates significantly.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Slow Order Processing",
       description:
         "Manual data entry between your webstore and ERP causes delays. NetSuite automates the entire order-to-fulfillment cycle for faster delivery.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
     {
       title: "Inconsistent Customer Data",
       description:
         "Siloed customer data prevents a unified shopping experience. NetSuite unifies all customer touchpoints across both digital and physical stores.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Manual Reconciliations",
       description:
         "Reconciling sales from multiple channels and payment gateways is slow and error-prone. NetSuite automates financial reconciliation for all transactions.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
     {
       title: "Peak Season Stress",
       description:
         "High volumes during BFCM can crash legacy systems. NetSuite's cloud infrastructure scales elastically to handle your heaviest traffic spikes.",
-      image: "/images/challenges/peak-season.png",
+      image: "/images/challenges/peak-season.webp",
     },
   ],
   pricingTiers: [

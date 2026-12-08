@@ -110,7 +110,7 @@ const data: IndustryPageData = {
     {
       title: "Dunning & Credit Control Management",
       description: "Automate customer payment notifications, retry logic for failed credit card transactions, and customized dunning strategies to prevent churn.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
     },
   ],
   challenges: [
@@ -128,7 +128,7 @@ const data: IndustryPageData = {
         "Legacy OSS/BSS and billing systems reduce efficiency — NetSuite unifies them on a single cloud platform with open API integrations for real-time data flow.",
       solution:
         "NetSuite integrates with existing OSS/BSS via REST APIs, creating a unified data layer that eliminates silos and manual rekeying between provisioning and financial systems.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Regulatory & Compliance Demands",
@@ -136,7 +136,7 @@ const data: IndustryPageData = {
         "Meet regional tax, audit, and regulatory requirements with built-in compliance tools. Manage GST, VAT, telecom-specific levies, and audit trails automatically.",
       solution:
         "NetSuite's compliance engine automates tax calculations, e-invoicing, and audit-ready reporting across multiple jurisdictions — keeping your operations legally sound globally.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "High Service Volumes & Scalability",
@@ -144,7 +144,7 @@ const data: IndustryPageData = {
         "Manage massive service volumes with automated workflows and accurate reporting. NetSuite scales with your subscriber base without performance degradation.",
       solution:
         "NetSuite's cloud-native architecture scales automatically to handle millions of transactions, subscribers, and billing events without infrastructure investments.",
-      image: "/images/challenges/peak-season.png",
+      image: "/images/challenges/peak-season.webp",
     },
     {
       title: "Need for Real-Time Insights",
@@ -152,7 +152,7 @@ const data: IndustryPageData = {
         "Telecom providers require instant visibility into revenue, usage, and customer metrics. NetSuite provides real-time dashboards and analytics for faster decision-making.",
       solution:
         "NetSuite's built-in analytics and customizable dashboards surface ARPU, churn, usage, and financial metrics in real time — empowering leaders to act fast.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Revenue Leakage & Recognition Gaps",
@@ -160,7 +160,7 @@ const data: IndustryPageData = {
         "Disconnected billing and revenue recognition processes lead to revenue leakage. NetSuite closes the gap with automated, compliant revenue recognition workflows.",
       solution:
         "NetSuite links billing events directly to revenue recognition schedules, ensuring every dollar is captured, recognized correctly, and reported with full audit trail.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
   ],
   pricingIntro:

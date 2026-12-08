@@ -122,13 +122,13 @@ const data: IndustryPageData = {
       title: "Disconnected Systems & Data Silos",
       description:
         "NetSuite unifies ERP, MRP, CRM, and financials on a single platform — eliminating data silos and manual rekeying across disconnected systems.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Inventory Blind Spots & Stockouts",
       description:
         "NetSuite's real-time inventory management with demand-driven replenishment ensures you always have the right stock at the right location — no more stockouts or overstock.",
-      image: "/images/challenges/inventory-blind-spots.png",
+      image: "/images/challenges/inventory-blind-spots.webp",
     },
     {
       title: "Complex Multi-Level BOM Management",
@@ -140,7 +140,7 @@ const data: IndustryPageData = {
       title: "Inaccurate Job Costing",
       description:
         "NetSuite's job costing and cost accounting module tracks materials, labour, and overhead per work order — giving you true product margins in real time.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Rising Material Costs",
@@ -158,13 +158,13 @@ const data: IndustryPageData = {
       title: "Manual Compliance Reporting",
       description:
         "Inconsistent compliance data poses audit risks. NetSuite automates safety and quality reporting for seamless regulatory compliance.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Inefficient Production Capacity",
       description:
         "Poor visibility into machine and labor capacity leads to bottlenecks. NetSuite provides real-time shop floor scheduling and capacity planning.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
   ],
   pricingTiers: [

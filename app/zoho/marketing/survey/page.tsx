@@ -41,14 +41,14 @@ export default function ZohoSurveyPage() {
     {
       title: "Real-Time Analysis",
       description: "Visualize survey responses in real-time with automatically generated charts and graphs.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Advanced Logic",
       description: "Use skip logic and piping to create a personalized experience for every respondent.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     }

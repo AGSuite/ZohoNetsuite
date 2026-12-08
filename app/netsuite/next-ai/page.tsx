@@ -282,7 +282,7 @@ export default function NetSuiteNextAIPage() {
       name: "IT & Professional Services",
       description: "Maximize resource utilization, project accounting, time & expense tracking, and automated client billing.",
       gradient: "from-blue-500 to-cyan-500",
-      image: "/images/industries/it-services-main.png",
+      image: "/images/industries/it-services-main.webp",
       link: "/netsuite/it-and-professional-services",
       icon: FiUsers,
       tag: "Services",

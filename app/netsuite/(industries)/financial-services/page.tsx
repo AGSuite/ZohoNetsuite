@@ -120,7 +120,7 @@ const data: IndustryPageData = {
         "Adapting to ever-changing global financial regulations requires accuracy and agility. NetSuite's compliance engine keeps pace with regulatory changes automatically.",
       solution:
         "NetSuite provides built-in compliance frameworks for IFRS, GAAP, GST, and local regulations — with automated rule updates so your team stays compliant without manual effort.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Data Security & Privacy",
@@ -128,7 +128,7 @@ const data: IndustryPageData = {
         "Protecting sensitive client and company data from cyber threats is a top concern. NetSuite uses enterprise-grade security with role-based access and encryption.",
       solution:
         "NetSuite delivers enterprise-grade cloud security with AES-256 encryption, role-based access controls, two-factor authentication, regular audits, and 24/7 monitoring.",
-      image: "/images/challenges/security.png",
+      image: "/images/challenges/security.webp",
     },
     {
       title: "Legacy Systems & Integration Gaps",
@@ -136,7 +136,7 @@ const data: IndustryPageData = {
         "Many firms still rely on outdated, fragmented systems — leading to inefficiencies, manual work, and poor data flow across departments and geographies.",
       solution:
         "NetSuite's open API platform integrates with existing banking, trading, and CRM systems — creating a unified data layer that eliminates silos and manual rekeying.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Risk Management Complexity",
@@ -144,7 +144,7 @@ const data: IndustryPageData = {
         "Managing credit, market, operational, and liquidity risks while maintaining profitability and stability is increasingly complex in today's volatile environment.",
       solution:
         "NetSuite provides real-time risk dashboards, automated controls, and configurable approval workflows that help financial firms identify and mitigate risks proactively.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Real-Time Visibility & Forecasting",
@@ -152,7 +152,7 @@ const data: IndustryPageData = {
         "Lack of unified financial and operational data makes accurate forecasting and decision-making challenging. NetSuite consolidates data for instant insights.",
       solution:
         "NetSuite consolidates all financial data in real time, enabling accurate cash flow forecasting, scenario planning, and consolidated reporting across all entities and geographies.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Scalability Across Regions",
@@ -168,7 +168,7 @@ const data: IndustryPageData = {
         "Clients expect seamless digital experiences, 24/7 access, and personalized financial solutions. Meeting these expectations requires advanced technology and automation.",
       solution:
         "NetSuite's customer portal and CRM integration enable financial firms to deliver transparent, self-service digital experiences with real-time account visibility and communication.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Fraud & Financial Crime Prevention",

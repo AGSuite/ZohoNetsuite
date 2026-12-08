@@ -90,7 +90,7 @@ export default function ZohoCommercePage() {
     {
       title: "Visual Product Catalog",
       description: "Showcase your products in high detail with image galleries, variants, and dynamic pricing models.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },

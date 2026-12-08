@@ -34,21 +34,21 @@ export default function ZohoCreatorPage() {
     {
       title: "Low-Code App Builder",
       description: "Build custom business applications with a simple drag-and-drop interface, reducing development time significantly.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Visual Workflow Designer",
       description: "Automate complex business processes with a visual builder that makes logic transparent and easy to manage.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
     {
       title: "Cross-Platform Mobility",
       description: "Deploy your apps instantly on web, iOS, and Android without writing separate code for each platform.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -69,7 +69,7 @@ export default function ZohoCreatorPage() {
     {
       title: "AI Integration",
       description: "Incorporate ready-to-use AI models like OCR, sentiment analysis, and object detection into your apps.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -90,14 +90,14 @@ export default function ZohoCreatorPage() {
     {
       title: "Offline Access",
       description: "Ensure your field teams can work anywhere with apps that function offline and sync data when connected.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Governance & Security",
       description: "Control access with role-based permissions, IP restrictions, and enterprise-grade data encryption.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -121,7 +121,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Accelerated Innovation",
       description: "Bring your ideas to life faster than ever. Zoho Creator's low-code platform bridges the gap between IT and business teams.",
-      image: "/images/people/zoho_analytics_benefit_decisions.png",
+      image: "/images/people/zoho_analytics_benefit_decisions.webp",
       points: [
         "Weeks of development reduced to days",
         "Empower citizen developers with safety",
@@ -178,7 +178,7 @@ export default function ZohoCreatorPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_analytics_hero.png"
+      heroImage="/images/people/zoho_analytics_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-creator-dashboard.png"
       pricingInfo={{
         description: "Choose a plan that fits your development scale and user base. Unleash the power of custom applications today.",

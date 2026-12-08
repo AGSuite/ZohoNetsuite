@@ -62,7 +62,7 @@ export default function OdooNavbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-[500] h-20 border-b border-slate-100 bg-white shadow-sm">
       <nav className="mx-auto grid h-full max-w-[1450px] grid-cols-[1fr_auto] items-center px-5 lg:grid-cols-[auto_1fr_auto] lg:px-6" aria-label="Odoo navigation">
-        <Link href="/odoo" className="flex items-center" aria-label="AGSuite Odoo solutions home">
+        <Link prefetch={false} href="/odoo" className="flex items-center" aria-label="AGSuite Odoo solutions home">
           <Image src="/images/logos/agsuite-logo.webp" alt="AGSuite Technologies" width={240} height={80} priority className="h-16 w-auto object-contain sm:h-20" />
         </Link>
 
@@ -103,7 +103,7 @@ export default function OdooNavbar() {
         <div className="flex items-center justify-end gap-3">
           <div className="group relative hidden xl:block">
             <div className="absolute -inset-0.5 animate-pulse rounded-xl bg-gradient-to-r from-[#714b67] via-[#8b5cf6] to-[#c084fc] opacity-70 blur-sm transition group-hover:opacity-100" />
-            <Link href="/odoo#apps" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-extrabold text-slate-900 shadow-lg transition hover:scale-105">
+            <Link prefetch={false} href="/odoo#apps" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-extrabold text-slate-900 shadow-lg transition hover:scale-105">
               <Sparkles className="h-4 w-4 text-violet-600" />
               <span className="bg-gradient-to-r from-[#714b67] via-violet-600 to-purple-700 bg-clip-text text-transparent">Odoo AI &amp; Automation</span>
             </Link>
@@ -111,7 +111,7 @@ export default function OdooNavbar() {
 
           <div className="group relative hidden lg:block">
             <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-[#714b67] to-violet-600 opacity-50 blur-md transition duration-500 group-hover:opacity-90" />
-            <Link href="/odoo/request-quote" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
+            <Link prefetch={false} href="/odoo/request-quote" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
               Request Demo <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -132,7 +132,7 @@ export default function OdooNavbar() {
       {mobileOpen && (
         <div id="odoo-mobile-menu" className="fixed inset-0 top-20 z-40 overflow-y-auto bg-white px-5 pb-10 pt-5 lg:hidden">
           <div className="mx-auto max-w-2xl space-y-3">
-            <Link href="/odoo#apps" onClick={() => setMobileOpen(false)} className="flex w-full items-center justify-center gap-2 rounded-xl border border-violet-100 bg-violet-50 px-5 py-3 text-sm font-extrabold text-[#714b67]">
+            <Link prefetch={false} href="/odoo#apps" onClick={() => setMobileOpen(false)} className="flex w-full items-center justify-center gap-2 rounded-xl border border-violet-100 bg-violet-50 px-5 py-3 text-sm font-extrabold text-[#714b67]">
               <Sparkles className="h-4 w-4" /> Odoo AI &amp; Automation
             </Link>
 
@@ -150,21 +150,21 @@ export default function OdooNavbar() {
                       {item.title === "Solutions"
                         ? item.children.map((panel) => (
                             <div key={panel.label} className="rounded-xl bg-slate-50 p-4">
-                              <Link href={panel.href} onClick={() => setMobileOpen(false)} className="text-sm font-black uppercase tracking-[0.1em] text-[#714b67]">{panel.label}</Link>
+                              <Link prefetch={false} href={panel.href} onClick={() => setMobileOpen(false)} className="text-sm font-black uppercase tracking-[0.1em] text-[#714b67]">{panel.label}</Link>
                               <div className="mt-3 space-y-4">
                                 {panel.megaMenu?.categories.map((category) => (
                                   <div key={category.title}>
                                     <p className="text-xs font-extrabold uppercase tracking-wide text-slate-500">{category.title}</p>
                                     <div className="mt-1 grid gap-1 sm:grid-cols-2">
                                       {category.items.map((link) => (
-                                        <Link key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="rounded-lg py-2.5 text-base font-semibold text-slate-700 hover:text-[#714b67]">{link.label}</Link>
+                                        <Link prefetch={false} key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="rounded-lg py-2.5 text-base font-semibold text-slate-700 hover:text-[#714b67]">{link.label}</Link>
                                       ))}
                                     </div>
                                   </div>
                                 ))}
                               </div>
                               {panel.label === "ODOO BUSINESS APPS" && (
-                                <Link href="/odoo/apps" onClick={() => setMobileOpen(false)} className="group/cta mt-4 flex items-center justify-center gap-2 rounded-lg border border-violet-400/20 bg-gradient-to-r from-[#26142d] via-[#714b67] to-[#6d28d9] px-4 py-3 text-sm font-extrabold text-white shadow-lg shadow-violet-900/25 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#714b67]/20 hover:from-white hover:via-purple-50 hover:to-white hover:text-[#714b67] hover:shadow-xl hover:shadow-[#714b67]/20">
+                                <Link prefetch={false} href="/odoo/apps" onClick={() => setMobileOpen(false)} className="group/cta mt-4 flex items-center justify-center gap-2 rounded-lg border border-violet-400/20 bg-gradient-to-r from-[#26142d] via-[#714b67] to-[#6d28d9] px-4 py-3 text-sm font-extrabold text-white shadow-lg shadow-violet-900/25 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#714b67]/20 hover:from-white hover:via-purple-50 hover:to-white hover:text-[#714b67] hover:shadow-xl hover:shadow-[#714b67]/20">
                                   Browse all apps
                                   <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" />
                                 </Link>
@@ -174,7 +174,7 @@ export default function OdooNavbar() {
                         : item.children.map((link) => {
                             const Icon = link.icon;
                             return (
-                              <Link key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="flex items-start gap-3 rounded-xl px-3 py-2.5 transition hover:bg-slate-50">
+                              <Link prefetch={false} key={link.label} href={link.href} onClick={() => setMobileOpen(false)} className="flex items-start gap-3 rounded-xl px-3 py-2.5 transition hover:bg-slate-50">
                                 {Icon && <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[#714b67]" />}
                                 <span>
                                   <span className="block text-sm font-bold text-slate-800">{link.label}</span>
@@ -185,7 +185,7 @@ export default function OdooNavbar() {
                           })}
 
                       {item.title !== "Solutions" && (
-                        <Link href={item.featured.href} onClick={() => setMobileOpen(false)} className="block rounded-xl bg-gradient-to-r from-[#3d2138] to-[#714b67] p-4 text-white">
+                        <Link prefetch={false} href={item.featured.href} onClick={() => setMobileOpen(false)} className="block rounded-xl bg-gradient-to-r from-[#3d2138] to-[#714b67] p-4 text-white">
                           <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-violet-200">{item.featured.eyebrow}</span>
                           <span className="mt-1 block text-sm font-bold">{item.featured.title}</span>
                           <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold">{item.featured.cta} <ArrowRight className="h-3.5 w-3.5" /></span>
@@ -197,7 +197,7 @@ export default function OdooNavbar() {
               );
             })}
 
-            <Link href="/odoo/request-quote" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
+            <Link prefetch={false} href="/odoo/request-quote" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
               Request an Odoo Demo <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

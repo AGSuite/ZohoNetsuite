@@ -50,7 +50,7 @@ export default function AnalyticsWarehousePage() {
   const modules = [
     { title: "Unified Data Repository", description: "Centralise all your NetSuite ERP data alongside 100+ external sources into one cloud-native analytics warehouse.", image: "/images/netsuiteimages/ns_endtoend_management.png", color: "#1e8a9e", rgb: "14,108,130" },
     { title: "Pre-Built Connectors", description: "Connect Salesforce, Shopify, Google Analytics, HubSpot, and 40+ popular platforms with zero-code connectors.", image: "/images/netsuiteimages/ns_integration_services.png", color: "#3b5299", rgb: "40,65,145" },
-    { title: "SQL Access & Querying", description: "Full SQL query access for data analysts — write custom queries, create views, and perform complex joins across all data.", image: "/images/modules/general_ledger_custom.png", color: "#1a7a55", rgb: "18,108,72" },
+    { title: "SQL Access & Querying", description: "Full SQL query access for data analysts — write custom queries, create views, and perform complex joins across all data.", image: "/images/modules/general_ledger_custom.webp", color: "#1a7a55", rgb: "18,108,72" },
     { title: "Visual Data Modelling", description: "Create semantic data models, define relationships, and build reusable datasets — no coding required.", image: "/images/modules/budgeting_planning_custom.png", color: "#8b3a6a", rgb: "125,42,88" },
     { title: "BI Tool Integration", description: "Connect Tableau, Power BI, Looker, and any JDBC/ODBC-compatible tool directly to your NetSuite data warehouse.", image: "/images/netsuiteimages/ns_low_code_dev.png", color: "#a05a18", rgb: "145,75,18" },
     { title: "Automated Data Refresh", description: "Schedule data refreshes at any frequency — real-time, hourly, or daily — to keep your warehouse always current.", image: "/images/netsuiteimages/ns_automation_dash.png", color: "#4a3a8a", rgb: "65,45,130" },
@@ -58,8 +58,8 @@ export default function AnalyticsWarehousePage() {
     { title: "Data Governance", description: "Define data ownership, access controls, lineage tracking, and quality rules to ensure trusted, compliant analytics.", image: "/images/modules/period_close_custom.png", color: "#6a2575", rgb: "95,30,105" },
     { title: "Advanced Calculations", description: "Write complex business logic, KPI definitions, and aggregations once — reuse across every report and dashboard.", image: "/images/modules/financial_reporting_custom.png", color: "#154e8a", rgb: "18,68,130" },
     { title: "Historical Data Archiving", description: "Retain unlimited historical data for trend analysis, audit compliance, and long-term forecasting with no ERP storage impact.", image: "/images/modules/bank_reconciliation_custom.png", color: "#1a6545", rgb: "20,95,60" },
-    { title: "Cloud-Native Architecture", description: "Built on an enterprise-grade cloud data warehouse — scales automatically with your data volume and query concurrency.", image: "/images/benefits/benefit_sc_security_scale.png", color: "#8a2a3a", rgb: "130,35,48" },
-    { title: "Real-Time Streaming", description: "Stream transaction-level events from NetSuite into your warehouse in real time for operational analytics with zero lag.", image: "/images/modules/intelligent_automation.png", color: "#0f4e8a", rgb: "12,68,130" },
+    { title: "Cloud-Native Architecture", description: "Built on an enterprise-grade cloud data warehouse — scales automatically with your data volume and query concurrency.", image: "/images/benefits/benefit_sc_security_scale.webp", color: "#8a2a3a", rgb: "130,35,48" },
+    { title: "Real-Time Streaming", description: "Stream transaction-level events from NetSuite into your warehouse in real time for operational analytics with zero lag.", image: "/images/modules/intelligent_automation.webp", color: "#0f4e8a", rgb: "12,68,130" },
   ];
 
   const benefits = [

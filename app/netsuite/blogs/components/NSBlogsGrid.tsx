@@ -30,7 +30,7 @@ function FeaturedPost({ blog }: { blog: Blog }) {
     const customImg = customCardImages[blog.slug.current];
 
     return (
-        <Link href={`/netsuite/blogs/${blog.slug.current}`} className="group block h-full">
+        <Link prefetch={false} href={`/netsuite/blogs/${blog.slug.current}`} className="group block h-full">
             <div className="relative h-full rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-md transition-all duration-300 group-hover:-translate-y-0.5">
                 {/* Image */}
                 <div className="relative h-72 w-full overflow-hidden bg-gray-100">
@@ -96,7 +96,7 @@ function EditorPickCard({ blog }: { blog: Blog }) {
     const customImg = customCardImages[blog.slug.current];
 
     return (
-        <Link href={`/netsuite/blogs/${blog.slug.current}`} className="group flex gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100">
+        <Link prefetch={false} href={`/netsuite/blogs/${blog.slug.current}`} className="group flex gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all border border-transparent hover:border-gray-100">
             {/* Thumbnail */}
             <div className="relative w-20 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-gray-100">
                 {customImg ? (
@@ -144,7 +144,7 @@ function BlogCard({ blog }: { blog: Blog; index?: number }) {
 
     return (
         <div className="group cursor-pointer">
-            <Link href={`/netsuite/blogs/${blog.slug.current}`} className="block h-full">
+            <Link prefetch={false} href={`/netsuite/blogs/${blog.slug.current}`} className="block h-full">
                 <div className="flex flex-col h-full rounded-xl overflow-hidden border border-gray-200 bg-white shadow-[0_2px_12px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.10)] hover:border-gray-300 transition-all duration-300 group-hover:-translate-y-0.5">
                     {/* Image */}
                     <div className="relative h-48 w-full overflow-hidden bg-gray-50 flex-shrink-0">
@@ -261,7 +261,7 @@ export default function NSBlogsGrid({ blogs }: NSBlogsGridProps) {
                 <div className="relative z-10 max-w-4xl w-full mx-auto px-6 text-center flex flex-col items-center">
                     {/* Breadcrumb */}
                     <nav className="flex items-center gap-2 text-xs text-blue-300/70 mb-7 font-medium">
-                        <Link href="/netsuite" className="hover:text-white transition-colors">Home</Link>
+                        <Link prefetch={false} href="/netsuite" className="hover:text-white transition-colors">Home</Link>
                         <ChevronRight className="w-3.5 h-3.5 text-white/30" />
                         <span className="text-white/60">Blog</span>
                     </nav>
@@ -394,7 +394,7 @@ export default function NSBlogsGrid({ blogs }: NSBlogsGridProps) {
                         </p>
                     </div>
                     <div className="shrink-0 flex md:block items-center justify-start">
-                        <Link href="/netsuite/contact" className="inline-flex items-center justify-center gap-3 bg-white text-[#001f5c] font-black uppercase tracking-widest text-[13px] px-10 py-5 rounded-2xl hover:bg-blue-50 transition-all shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 active:scale-95">
+                        <Link prefetch={false} href="/netsuite/contact" className="inline-flex items-center justify-center gap-3 bg-white text-[#001f5c] font-black uppercase tracking-widest text-[13px] px-10 py-5 rounded-2xl hover:bg-blue-50 transition-all shadow-2xl hover:shadow-white/10 hover:-translate-y-0.5 active:scale-95">
                             Get a Free Consultation <ChevronRight className="w-4 h-4" />
                         </Link>
                     </div>

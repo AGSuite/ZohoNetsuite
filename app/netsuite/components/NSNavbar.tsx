@@ -96,6 +96,7 @@ const NavbarNetSuite = () => {
       <div className="max-w-[1450px] mx-auto px-6 h-full flex items-center justify-between">
         {/* Logo */}
         <Link
+          prefetch={false}
           href="/netsuite#hero"
           aria-label="Home"
           onClick={(e) => {
@@ -177,6 +178,7 @@ const NavbarNetSuite = () => {
           <div className="hidden sm:block relative group">
             <div className="absolute -inset-0.5 rounded-xl bg-gradient-to-r from-[#13FFAA] via-[#1E67C6] to-[#CE84CF] blur-sm opacity-75 group-hover:opacity-100 transition duration-300 animate-pulse" />
             <Link
+              prefetch={false}
               href="/netsuite/next-ai"
               className="relative px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-white text-slate-900 font-extrabold text-xs sm:text-sm flex items-center gap-2 border border-slate-200 shadow-lg hover:scale-105 transition-all"
             >
@@ -201,7 +203,7 @@ const NavbarNetSuite = () => {
 
           <div className="hidden lg:block relative group">
             <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-blue-400 to-purple-500 blur-md opacity-50 group-hover:opacity-100 transition duration-500" />
-            <Link href="/netsuite/contact" className="relative px-6 py-2.5 rounded-xl bg-gray-900 text-white font-bold text-sm flex items-center gap-2">
+            <Link prefetch={false} href="/netsuite/contact" className="relative px-6 py-2.5 rounded-xl bg-gray-900 text-white font-bold text-sm flex items-center gap-2">
               Get Started
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
             </Link>
@@ -216,6 +218,7 @@ const NavbarNetSuite = () => {
             {/* NetSuite Next AI Mobile Button */}
             <div className="pb-2">
               <Link
+                prefetch={false}
                 href="/netsuite/next-ai"
                 className="flex items-center justify-center gap-2 w-full py-3 bg-white text-slate-900 font-extrabold text-sm rounded-xl border border-slate-200 shadow-md"
                 onClick={() => setOpenNavbar(false)}
@@ -239,15 +242,15 @@ const NavbarNetSuite = () => {
                 {openMobileSection === item.title && (
                   <div className="mt-2 space-y-1 pl-4">
                     {item.children.map((child: any, i: number) => (
-                      <Link key={i} href={child.href} className="block py-2 text-sm text-gray-600 font-medium" onClick={() => setOpenNavbar(false)}>{child.label}</Link>
+                      <Link prefetch={false} key={i} href={child.href} className="block py-2 text-sm text-gray-600 font-medium" onClick={() => setOpenNavbar(false)}>{child.label}</Link>
                     ))}
                   </div>
                 )}
               </div>
             ))}
             <div className="pt-4 space-y-2">
-              <Link href="/netsuite/next-ai" className="block w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white text-center font-bold rounded-xl shadow-md" onClick={() => setOpenNavbar(false)}>✨ NetSuite Next AI</Link>
-              <Link href="/netsuite/contact" className="block w-full py-3 bg-gray-900 text-white text-center font-bold rounded-xl" onClick={() => setOpenNavbar(false)}>Request a Demo</Link>
+              <Link prefetch={false} href="/netsuite/next-ai" className="block w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white text-center font-bold rounded-xl shadow-md" onClick={() => setOpenNavbar(false)}>✨ NetSuite Next AI</Link>
+              <Link prefetch={false} href="/netsuite/contact" className="block w-full py-3 bg-gray-900 text-white text-center font-bold rounded-xl" onClick={() => setOpenNavbar(false)}>Request a Demo</Link>
             </div>
           </div>
         </div>

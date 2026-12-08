@@ -18,7 +18,7 @@ export default function NetSuiteFooter() {
                     <div className="lg:col-span-1">
                         <div className="mb-6">
                             {/* AGSuite Logo */}
-                            <Link href="/">
+                            <Link prefetch={false} href="/">
                                 <Image
                                     src="/images/logos/agsuite_logo.webp"
                                     alt="AGSuite Technologies"
@@ -88,27 +88,27 @@ export default function NetSuiteFooter() {
                         <h4 className="text-lg font-bold mb-4 text-blue-400">NetSuite Services</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/netsuite-erp-and-crm-implementation" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite-erp-and-crm-implementation" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Implementation
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite-customization" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite-customization" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Customization
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Integration
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite-managed-support" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite-managed-support" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Managed Support
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/training-services" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/training-services" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Training & Consulting
                                 </Link>
                             </li>
@@ -120,27 +120,27 @@ export default function NetSuiteFooter() {
                         <h4 className="text-lg font-bold mb-4 text-blue-400">Company</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/netsuite" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Home
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/about-us" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/about-us" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     About Us
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Solutions
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/careers" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/careers" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Careers
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/blogs" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/blogs" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Blog
                                 </Link>
                             </li>
@@ -152,32 +152,32 @@ export default function NetSuiteFooter() {
                         <h4 className="text-lg font-bold mb-4 text-blue-400">Industries</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/netsuite/software-and-technology" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/software-and-technology" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Software & Technology
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/it-and-professional-services" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/it-and-professional-services" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     IT & Professional Services
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/wholesale-distribution" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/wholesale-distribution" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Wholesale Distribution
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/retail-and-e-commerce" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/retail-and-e-commerce" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Retail & E-Commerce
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/manufacturing" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/manufacturing" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Manufacturing
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite/advertising-and-digital-marketing-agencies" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite/advertising-and-digital-marketing-agencies" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Advertising & Marketing
                                 </Link>
                             </li>
@@ -192,15 +192,15 @@ export default function NetSuiteFooter() {
                             Copyright © {new Date().getFullYear()} AGSuite Technologies Pvt. Ltd. All rights reserved.
                         </p>
                         <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-500">
-                            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/privacy-policy" className="hover:text-white transition-colors">
                                 Privacy Policy
                             </Link>
                             <span className="hidden md:inline">|</span>
-                            <Link href="/terms-conditions" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/terms-conditions" className="hover:text-white transition-colors">
                                 Terms & Conditions
                             </Link>
                             <span className="hidden md:inline">|</span>
-                            <Link href="/cookie-policy" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/cookie-policy" className="hover:text-white transition-colors">
                                 Cookie Policy
                             </Link>
                         </div>

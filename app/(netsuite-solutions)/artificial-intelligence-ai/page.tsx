@@ -47,12 +47,12 @@ export default function NetSuiteAIPage() {
   ];
 
   const modules = [
-    { title: "Intelligent Insights", description: "Surface hidden patterns and anomalies across your entire ERP dataset automatically — no data scientist required.", image: "/images/modules/real_time_visibility.png", color: "#1e8a9e", rgb: "14,108,130" },
+    { title: "Intelligent Insights", description: "Surface hidden patterns and anomalies across your entire ERP dataset automatically — no data scientist required.", image: "/images/modules/real_time_visibility.webp", color: "#1e8a9e", rgb: "14,108,130" },
     { title: "Cash Flow Forecasting", description: "Predict 30, 60, and 90-day cash positions using historical trends, open AR, and payment behaviour models.", image: "/images/modules/budgeting_planning_custom.png", color: "#3b5299", rgb: "40,65,145" },
     { title: "Supply Chain AI", description: "Anticipate demand fluctuations, supplier delays, and reorder points before they impact your operations.", image: "/images/modules/supply_chain.png", color: "#7b3a8a", rgb: "123,58,138" },
-    { title: "Smart Automation", description: "Automate approvals, journal entries, and dunning sequences with AI-driven workflow triggers.", image: "/images/modules/intelligent_automation.png", color: "#1a7a55", rgb: "18,108,72" },
+    { title: "Smart Automation", description: "Automate approvals, journal entries, and dunning sequences with AI-driven workflow triggers.", image: "/images/modules/intelligent_automation.webp", color: "#1a7a55", rgb: "18,108,72" },
     { title: "Predictive Analytics", description: "AI-powered scenario modelling for revenue forecasting, headcount planning, and budget variance detection.", image: "/images/modules/financial_reporting_custom.png", color: "#a05a18", rgb: "145,75,18" },
-    { title: "Anomaly Detection", description: "Real-time detection of outliers in financial transactions, inventory records, and operational KPIs.", image: "/images/modules/general_ledger_custom.png", color: "#4a3a8a", rgb: "65,45,130" },
+    { title: "Anomaly Detection", description: "Real-time detection of outliers in financial transactions, inventory records, and operational KPIs.", image: "/images/modules/general_ledger_custom.webp", color: "#4a3a8a", rgb: "65,45,130" },
     { title: "Personalised Recommendations", description: "AI-driven product, upsell, and cross-sell recommendations for e-commerce and customer service teams.", image: "/images/modules/ecommerce.webp", color: "#1a6080", rgb: "20,88,115" },
     { title: "Generative AI Assistant", description: "Ask questions in plain English and receive instant answers, summaries, and report generation from your NetSuite data.", image: "/images/modules/analytics_collab.webp", color: "#6a2575", rgb: "95,30,105" },
     { title: "AI-Driven Financials", description: "Smart Financials automates period close, reconciliation, and journal creation based on machine learning patterns.", image: "/images/modules/period_close_custom.png", color: "#154e8a", rgb: "18,68,130" },
@@ -67,7 +67,7 @@ export default function NetSuiteAIPage() {
     { title: "Smart Supply Chain Optimisation", description: "Proactively manage supply chain risk with AI models that predict delays, stockouts, and supplier issues.", image: "/images/lap/supply_chain_optimization.png", points: ["Predictive reorder point optimisation", "Supplier risk scoring", "Dynamic safety stock recommendations", "Demand-driven procurement triggers"] },
     { title: "Intelligent Automation", description: "Remove humans from repetitive, rules-based work — let AI handle approvals, reconciliations, and data entry.", image: "/images/lap/ai_intelligent_automation.png", points: ["AI-triggered workflow approvals", "Automated journal entries", "Smart dunning sequences", "Self-healing data quality corrections"] },
     { title: "Embedded Across the Entire Suite", description: "NetSuite's intelligence is woven into every module — finance, supply chain, HR, CRM, and more.", image: "/images/modules/unified_platform.webp", points: ["No separate AI tool or licence needed", "Works with existing NetSuite data", "AI insights in every module natively", "Continuously improves with usage"] },
-    { title: "Enterprise-Grade AI Governance", description: "Your data is yours. NetSuite's AI uses tenant-specific models — never trains public AI models.", image: "/images/modules/audit_reports.png", points: ["Tenant-isolated ML models", "GDPR and SOC 2 compliant", "Full audit trails on AI-driven actions", "Configurable AI confidence thresholds"] },
+    { title: "Enterprise-Grade AI Governance", description: "Your data is yours. NetSuite's AI uses tenant-specific models — never trains public AI models.", image: "/images/modules/audit_reports.webp", points: ["Tenant-isolated ML models", "GDPR and SOC 2 compliant", "Full audit trails on AI-driven actions", "Configurable AI confidence thresholds"] },
   ];
 
   return (

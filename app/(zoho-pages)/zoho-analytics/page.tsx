@@ -37,14 +37,14 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Visual Analysis",
       description: "Create stunning charts, widgets, and dashboards with an intuitive drag-and-drop interface.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
     {
       title: "Augmented Analytics",
       description: "Leverage AI and ML for automated insights, natural language queries, and predictive forecasting.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -58,7 +58,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Embedded Analytics",
       description: "Embed live dashboards and reports into your own applications and websites with ease.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -86,28 +86,28 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Mobile BI",
       description: "Access your business insights on-the-go with native mobile apps for iOS and Android.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Smart Forecasting",
       description: "Predict future business trends accurately based on historical data patterns and seasonality.",
-      image: "/images/modules/analytics_forecasting.png",
+      image: "/images/modules/analytics_forecasting.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Alerts & Notifications",
       description: "Set up smart alerts to get notified whenever key metrics cross specific thresholds.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Security & Governance",
       description: "Control data access with granular permissions and comply with global privacy standards.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -117,7 +117,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "360° Business Visibility",
       description: "Unify data from all departments into a single source of truth for a complete view of your business health.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
       points: [
         "250+ pre-built connectors to popular apps",
         "Cross-functional reports for holistic insights",
@@ -139,7 +139,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Faster Decision Making",
       description: "Cut down on manual data extraction and analysis time. Get real-time answers to your business questions.",
-      image: "/images/people/zoho_analytics_benefit_decisions.png",
+      image: "/images/people/zoho_analytics_benefit_decisions.webp",
       points: [
         "Real-time dashboards with live data",
         "Automated report generation and delivery",
@@ -174,7 +174,7 @@ export default function ZohoAnalyticsPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_analytics_hero.png"
+      heroImage="/images/people/zoho_analytics_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-analytics-dashboard.png"
       heroCard1={{
         title: "250+ Data Sources",

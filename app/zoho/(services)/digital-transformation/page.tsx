@@ -52,7 +52,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Process Automation",
       description:
         "Identify and eliminate repetitive manual workflows using Zoho Flow, Blueprints, and custom Deluge scripts for end-to-end efficiency.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: Settings,
@@ -70,7 +70,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Data & Analytics",
       description:
         "Unlock the value hidden in your data with Zoho Analytics — custom dashboards, cross-functional reports, and AI-driven insights.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#92400e",
       rgb: "146,64,14",
       Icon: BarChart3,
@@ -79,7 +79,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "AI Integration",
       description:
         "Embed Zia-driven anomaly detection, demand forecasting, and smart approval routing into your Zoho business processes.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#1e1b4b",
       rgb: "30,27,75",
       Icon: BrainCircuit,
@@ -97,7 +97,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Customer Portals",
       description:
         "Extend Zoho to your customers and vendors with responsive self-service portals and customized mobile interfaces.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#4a1942",
       rgb: "74,25,66",
       Icon: Smartphone,
@@ -106,7 +106,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Digital Strategy",
       description:
         "Define a phased Zoho roadmap aligned with your business goals — from quick-win automations to global rollout programmes.",
-      image: "/images/modules/analytics_forecasting.png",
+      image: "/images/modules/analytics_forecasting.webp",
       color: "#14532d",
       rgb: "20,83,45",
       Icon: Globe,
@@ -124,7 +124,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Compliance & Security",
       description:
         "Harden your Zoho environment with role-based access controls, data encryption, and global compliance alignment (GDPR, HIPAA).",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#312e81",
       rgb: "49,46,129",
       Icon: Lock,
@@ -133,7 +133,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Managed Evolution",
       description:
         "Protect your investment with proactive upgrades, SLA-backed support, and a dedicated Zoho success manager.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#0c4a6e",
       rgb: "12,74,110",
       Icon: Headphones,
@@ -145,7 +145,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Accelerated Time-to-Value",
       description:
         "Our proven rapid-deployment methodology gets your teams live on Zoho in weeks, not months — with a structured cutover plan.",
-      image: "/images/modules/benefit_operations.png",
+      image: "/images/modules/benefit_operations.webp",
       points: [
         "Pre-configured Zoho templates",
         "Parallel run testing methodology",
@@ -169,7 +169,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "AI-Driven Insights",
       description:
         "Stop relying on intuition. Zoho's live dashboards and Zia-powered analytics put decision-critical data in front of every role.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       points: [
         "Role-based Zia dashboards",
         "Drill down to transaction level",
@@ -181,7 +181,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Enterprise Reliability",
       description:
         "Add new users, regions, and apps in minutes. Zoho scales with your growth trajectory with zero infrastructure overhead.",
-      image: "/images/modules/benefit_reporting.png",
+      image: "/images/modules/benefit_reporting.webp",
       points: [
         "Global multi-region data centers",
         "Seamless multi-currency support",
@@ -193,7 +193,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Optimized TCO",
       description:
         "Reduce your Total Cost of Ownership by consolidating multiple expensive point solutions into a single Zoho One subscription.",
-      image: "/images/modules/cost_efficiency.png",
+      image: "/images/modules/cost_efficiency.webp",
       points: [
         "Eliminate redundant license costs",
         "Lower IT maintenance overhead",
@@ -205,7 +205,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Seamless Compliance",
       description:
         "Ensure your digital processes meet global standards automatically with Zoho's built-in security and compliance framework.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       points: [
         "GDPR & HIPAA ready environments",
         "Automated data retention policies",

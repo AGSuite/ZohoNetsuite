@@ -97,7 +97,7 @@ export default function ZohoWorkplacePage() {
     {
       title: "Mobile Workspace",
       description: "Access your entire office from any device with optimized mobile apps for every tool in the suite.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

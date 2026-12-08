@@ -52,7 +52,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Survey & Feedback",
       description: "Understand your audience better with custom surveys and NPS tracking integrated into your marketing stack.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },

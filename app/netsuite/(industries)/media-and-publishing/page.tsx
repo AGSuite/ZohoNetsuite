@@ -59,7 +59,7 @@ const data: IndustryPageData = {
       title: "Automated Royalty & Payout Cycles",
       description:
         "Configure complex royalty agreements by title, contributor, and territory. Automate statements and payouts directly from sales data, reducing processing time and billing disputes.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
       points: [
         "Tier-based royalty automation",
         "Automated statements & payouts",
@@ -132,13 +132,13 @@ const data: IndustryPageData = {
       title: "Multiple Revenue Streams, No Unified View",
       description:
         "NetSuite consolidates all revenue streams into a single general ledger, with real-time dashboards showing revenue by channel, product, and customer segment.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Manual ASC 606 Subscription Recognition",
       description:
         "NetSuite's Advanced Revenue Management automates deferred revenue schedules for all subscription and licensing arrangements — eliminating spreadsheets and audit risk.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Error-Prone Royalty Calculations",
@@ -150,31 +150,31 @@ const data: IndustryPageData = {
       title: "Long, Painful Financial Close",
       description:
         "With all revenue streams flowing into a single NetSuite general ledger, financial close is automated — reducing close time by up to 50% each month.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Complex Licensing Terms",
       description:
         "Manually tracking complex usage rights and licensing agreements leads to compliance risks. NetSuite unifies rights management with financial data.",
-      image: "/images/challenges/security.png",
+      image: "/images/challenges/security.webp",
     },
     {
       title: "Inaccurate Churn Analytics",
       description:
         "Siloed subscription data makes it hard to predict churn. NetSuite provides real-time churn metrics and cohort analysis for proactive retention.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Fragmented Audience Data",
       description:
         "Disconnected audience insights prevent effective monetization. NetSuite integrates audience data to drive personalized content and ad targeting.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Delayed Rights Management",
       description:
         "Slow processing of content rights impacts your ability to monetize. NetSuite speeds up rights management with automated workflows and real-time visibility.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
   ],
   pricingTiers: [

@@ -1,4 +1,4 @@
-import { getPosts } from '../../sanity/lib/fetch'
+import { getRecentPosts } from '../../sanity/lib/fetch'
 import { NSHero } from './components/NSHero';
 import NSPageClient from './components/NSPageClient';
 import { Metadata } from 'next';
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default async function NetSuitePage() {
-  const blogs = await getPosts();
+  const blogs = await getRecentPosts();
 
   return (
     <div className="relative">

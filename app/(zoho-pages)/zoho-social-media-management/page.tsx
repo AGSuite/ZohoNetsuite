@@ -45,7 +45,7 @@ export default function ZohoSocialPage() {
     {
       title: "Social Listening",
       description: "Track mentions of your brand, keywords, and competitors to understand the conversation happening on social media.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -94,14 +94,14 @@ export default function ZohoSocialPage() {
     {
       title: "Integrations & APIs",
       description: "Connect Zoho Social with your existing tools and build custom workflows with powerful APIs.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Mobile App for Social",
       description: "Manage your social presence on-the-go with native mobile apps that keep you connected anywhere.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

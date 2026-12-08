@@ -347,7 +347,7 @@ export default function ZohoServicesClient() {
               className="relative flex items-center justify-center rounded-3xl overflow-hidden shadow-2xl w-full h-full min-h-[400px]"
             >
               <Image
-                src="/images/Services/zoho_success_architecture.png"
+                src="/images/Services/zoho_success_architecture.webp"
                 alt="AGSuite Zoho Expert Team"
                 fill
                 className="object-cover object-center transform hover:scale-105 transition-transform duration-700"

@@ -45,7 +45,7 @@ export default function LocalizationBenefits() {
       title: "Enhanced Compliance",
       description:
         "Automated GST, TDS, and TCS calculations ensure adherence to India's tax regulations, minimizing compliance risks.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       points: [
         "100% GST Regulation compliance",
         "Real-time IRP integration",
@@ -58,7 +58,7 @@ export default function LocalizationBenefits() {
       title: "Streamlined Operations",
       description:
         "E-invoicing, e-way bill management, and vendor statements simplify transaction processing and reduce administrative workload.",
-      image: "/images/modules/benefit_operations.png",
+      image: "/images/modules/benefit_operations.webp",
       points: [
         "Automated e-invoicing",
         "E-way bill management",
@@ -71,7 +71,7 @@ export default function LocalizationBenefits() {
       title: "Accurate Reporting",
       description:
         "MSME reporting, audit-ready reports, and advanced tax features provide precise, real-time insights to support business decisions.",
-      image: "/images/modules/benefit_reporting.png",
+      image: "/images/modules/benefit_reporting.webp",
       points: [
         "MSME compliance reporting",
         "Audit-ready financial reports",
@@ -84,7 +84,7 @@ export default function LocalizationBenefits() {
       title: "Automated Reminders",
       description:
         "Compliance calendar and timely reminders help your team stay on top of regulatory deadlines without manual tracking.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       points: [
         "Integrated compliance calendar",
         "Automated deadline reminders",

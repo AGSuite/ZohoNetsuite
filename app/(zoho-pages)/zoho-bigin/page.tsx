@@ -48,14 +48,14 @@ export default function ZohoBiginPage() {
     {
       title: "Workflow Automation",
       description: "Automate repetitive follow-ups and tasks so you can focus on building relationships and closing deals.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Mobile Business",
       description: "Manage your small business on-the-go with a mobile app designed specifically for speed and simplicity.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -83,7 +83,7 @@ export default function ZohoBiginPage() {
     {
       title: "Insights & Reports",
       description: "Get a clear picture of your business performance with simple, actionable dashboards and reports.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -111,7 +111,7 @@ export default function ZohoBiginPage() {
     {
       title: "Simple Setup",
       description: "Get up and running in minutes with pre-built templates designed for various industries and niches.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

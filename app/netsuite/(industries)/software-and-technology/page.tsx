@@ -107,7 +107,7 @@ const data: IndustryPageData = {
       title: "Manual ASC 606 Spreadsheet Risk",
       description:
         "NetSuite's Advanced Revenue Management automates ASC 606 / IFRS 15 schedules directly from contract terms, eliminating manual journal entries and audit risk.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Subscription Billing Complexity",
@@ -119,37 +119,37 @@ const data: IndustryPageData = {
       title: "No Real-Time SaaS KPI Visibility",
       description:
         "NetSuite's SaaS metrics dashboards provide real-time ARR/MRR trending, cohort analysis, churn breakdown, and NRR calculations — board-ready at any time.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Disconnected CRM and ERP Systems",
       description:
         "NetSuite's built-in CRM and ERP eliminates the CRM-to-ERP sync problem — sales, renewals, and billing all live in one system with zero integration lag.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "Scale-up Friction",
       description:
         "Legacy systems can't keep up with rapid international expansion. NetSuite OneWorld handles multiple countries and currencies in a single instance.",
-      image: "/images/challenges/peak-season.png",
+      image: "/images/challenges/peak-season.webp",
     },
     {
       title: "Fragmented Customer Data",
       description:
         "Siloed data prevents a 360-degree view of the customer. NetSuite unifies all touchpoints from first contact to ongoing support.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Manual Consolidation",
       description:
         "Consolidating multiple entities manually is slow and error-prone. NetSuite automates intercompany eliminations and real-time consolidation.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
     {
       title: "Audit Preparedness",
       description:
         "Manual processes make audits a nightmare. NetSuite's robust audit trails and automated compliance reduce audit time and stress.",
-      image: "/images/challenges/security.png",
+      image: "/images/challenges/security.webp",
     },
   ],
   pricingTiers: [

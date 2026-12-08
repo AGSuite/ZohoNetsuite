@@ -70,7 +70,7 @@ export default function ZohoOnePage() {
     {
       title: "Business Intelligence",
       description: "Analyze data from all departments to make smarter decisions with automated dashboards.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -84,7 +84,7 @@ export default function ZohoOnePage() {
     {
       title: "Developer Platform",
       description: "Build custom applications and extensions to fit your specific business processes.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -98,21 +98,21 @@ export default function ZohoOnePage() {
     {
       title: "AI & Search",
       description: "Leverage Zia AI for smarter insights and find any piece of information with cross-app search.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Mobile Business",
       description: "Run your entire business from your phone with native apps for every function.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Custom Workflows",
       description: "Automate complex business processes across multiple apps without coding.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

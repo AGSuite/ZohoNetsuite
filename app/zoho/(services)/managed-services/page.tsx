@@ -29,7 +29,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "System Health Checks",
       description: "Regular audits of your Zoho environment to identify bottlenecks and optimize performance.",
-      image: "/images/zoho-services/srv_managed_v2.png",
+      image: "/images/zoho-services/srv_managed_v2.webp",
       color: "#1e3a8a",
       rgb: "14,50,130",
       Icon: BarChart3,
@@ -53,7 +53,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "System Fine-Tuning",
       description: "Continuous optimization of your Zoho workflows and automation for maximum efficiency.",
-      image: "/images/zoho-services/srv_managed.png",
+      image: "/images/zoho-services/srv_managed.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: Wrench,
@@ -75,7 +75,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Predictable Costs",
       description: "Fixed-monthly support plans that keep your Zoho maintenance budget transparent and consistent.",
-      image: "/images/modules/cost_efficiency.png",
+      image: "/images/modules/cost_efficiency.webp",
       points: [
         "Fixed monthly retainer",
         "No hidden expenses",
@@ -86,7 +86,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Expert Knowledge",
       description: "Access a team of certified Zoho consultants for strategic advice and technical depth.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
       points: [
         "Zoho certified experts",
         "Strategic system advice",
@@ -108,7 +108,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Continuous Optimization",
       description: "We don't just maintain; we improve. Our team regularly reviews your processes to suggest and implement new Zoho features that drive efficiency.",
-      image: "/images/modules/analytics_forecasting.png",
+      image: "/images/modules/analytics_forecasting.webp",
       points: [
         "New feature activation",
         "Process efficiency audits",

@@ -38,6 +38,7 @@ export default function OdooBlogsSlider({ blogs, variant = 'default' }: OdooBlog
                         Latest Odoo Insights &amp; Blogs
                     </h2>
                     <Link
+                        prefetch={false}
                         href="/odoo/blogs"
                         className={`shrink-0 group inline-flex items-center justify-center gap-2 bg-white border border-gray-200 text-gray-800 hover:bg-violet-50 hover:border-violet-300 hover:text-violet-700 ${variant === 'small' ? 'px-5 py-2.5 rounded-xl text-sm' : 'px-7 py-3.5 rounded-2xl'} font-semibold transition-all shadow-sm hover:shadow-md`}
                     >
@@ -55,7 +56,7 @@ export default function OdooBlogsSlider({ blogs, variant = 'default' }: OdooBlog
                                 key={blog._id}
                                 className={`snap-start shrink-0 ${variant === 'small' ? 'w-[280px] md:w-[320px]' : 'w-[340px] md:w-[390px]'} group/item flex flex-col`}
                             >
-                                <Link href={`/odoo/blogs/${blog.slug.current}`} className="flex flex-col h-full">
+                                <Link prefetch={false} href={`/odoo/blogs/${blog.slug.current}`} className="flex flex-col h-full">
                                     <div className="flex flex-col h-full bg-gray-50 rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 group-hover/item:-translate-y-2">
                                         <div className={`relative ${variant === 'small' ? 'h-48 md:h-56' : 'h-56 md:h-64'} w-full overflow-hidden bg-gray-100 flex-shrink-0`}>
                                             {blog.mainImage ? (

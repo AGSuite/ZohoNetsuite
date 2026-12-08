@@ -13,7 +13,7 @@ export default function OdooFooter() {
     <footer className="bg-slate-950 text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Link href="/" aria-label="AGSuite Technologies home">
+          <Link prefetch={false} href="/" aria-label="AGSuite Technologies home">
             <Image
               src="/images/logos/agsuite_logo.webp"
               alt="AGSuite Technologies"
@@ -32,7 +32,7 @@ export default function OdooFooter() {
           <ul className="mt-5 space-y-3 text-sm text-slate-300">
             {footerLinks.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="transition hover:text-white">
+                <Link prefetch={false} href={item.href} className="transition hover:text-white">
                   {item.label}
                 </Link>
               </li>
@@ -54,8 +54,8 @@ export default function OdooFooter() {
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} AGSuite Technologies Pvt. Ltd. All rights reserved.</p>
           <div className="flex gap-5">
-            <Link href="/privacy-policy" className="hover:text-white">Privacy policy</Link>
-            <Link href="/terms-conditions" className="hover:text-white">Terms &amp; conditions</Link>
+            <Link prefetch={false} href="/privacy-policy" className="hover:text-white">Privacy policy</Link>
+            <Link prefetch={false} href="/terms-conditions" className="hover:text-white">Terms &amp; conditions</Link>
           </div>
         </div>
       </div>

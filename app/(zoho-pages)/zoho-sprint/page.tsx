@@ -42,7 +42,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Scrum Boards",
       description: "Visualize your workflow and track task progress in real-time with customizable Scrum boards for your team.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -70,7 +70,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Release Management",
       description: "Plan and track your product releases with a centralized view of all related tasks, stories, and bugs.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -84,7 +84,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Custom Workflows",
       description: "Design and automate your unique agile processes with custom statuses, transitions, and field sets.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -98,21 +98,21 @@ export default function ZohoSprintsPage() {
     {
       title: "Dashboard Insights",
       description: "Get a high-level view of your project health with personalized dashboards that highlight key metrics.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Bugs & Issue Tracking",
       description: "Manage and resolve software bugs effortlessly within your sprints using integrated issue tracking tools.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Mobile Agile",
       description: "Manage your sprints and track tasks on-the-go with native mobile apps for iOS and Android.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -133,7 +133,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Predictable Delivery Cycles",
       description: "Use real-time data to estimate completion dates accurately and ensure you meet your release deadlines consistently.",
-      image: "/images/people/zoho_analytics_benefit_decisions.png",
+      image: "/images/people/zoho_analytics_benefit_decisions.webp",
       points: [
         "Data-driven velocity tracking",
         "Clear sprint burndown visibility",
@@ -144,7 +144,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Maximized Value for Effort",
       description: "Ensure your team is always working on the most important tasks by prioritizing your backlog with precision.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
       points: [
         "Efficient story point estimation",
         "Prioritized product backlog",
@@ -179,7 +179,7 @@ export default function ZohoSprintsPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_flow_hero.png"
+      heroImage="/images/people/zoho_flow_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-sprints.webp"
       heroCard1={{
         title: "Agile Power",

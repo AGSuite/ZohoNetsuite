@@ -48,7 +48,7 @@ export default function ZohoSitesPage() {
     {
       title: "SEO Optimizer",
       description: "Built-in SEO tools to help you rank higher on search engines and drive more organic traffic.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -111,7 +111,7 @@ export default function ZohoSitesPage() {
     {
       title: "Custom Code Access",
       description: "Extend your site's functionality with custom HTML, CSS, and JS snippets for more advanced requirements.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -154,7 +154,7 @@ export default function ZohoSitesPage() {
     {
       title: "Mobile-First Engineering",
       description: "Over 50% of web traffic is mobile. Zoho Sites ensures your brand looks incredible on every screen size automatically.",
-      image: "/images/benefits/benefit_sc_security_scale.png",
+      image: "/images/benefits/benefit_sc_security_scale.webp",
       points: [
         "Fully responsive design library",
         "Mobile-specific view overrides",

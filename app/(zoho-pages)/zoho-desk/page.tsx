@@ -62,7 +62,7 @@ export default function ZohoDeskPage() {
     {
       title: "Workflow Automation",
       description: "Automate repetitive tasks, ticket routing, and escalation rules to ensure every issue is handled fast.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -83,35 +83,35 @@ export default function ZohoDeskPage() {
     {
       title: "Service Analytics",
       description: "Gain deep insights into your team's performance, customer trends, and satisfaction scores.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Integrations & APIs",
       description: "Connect Zoho Desk with your CRM, bug tracker, and other tools for a contextual support experience.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Mobile App for Agents",
       description: "Stay connected to your help desk on-the-go with native mobile apps for iOS and Android.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Team Collaboration",
       description: "@mention colleagues, share ticket ownership, and work together on complex customer issues.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Customizable UI",
       description: "Tailor your help desk to match your brand and build a unique experience for your agents and customers.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoDeskPage() {
     {
       title: "Context-Aware Service",
       description: "Give your agents the full picture. Zoho Desk pulls in customer data from your CRM, allowing for personalized and efficient support.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
       points: [
         "Unified customer history across all apps",
         "CRM integration for personalized service",
@@ -154,7 +154,7 @@ export default function ZohoDeskPage() {
     {
       title: "Data-Driven Support",
       description: "Know exactly how your team is performing. identify bottlenecks, track happiness scores, and optimize your help desk operations.",
-      image: "/images/people/zoho_analytics_benefit_decisions.png",
+      image: "/images/people/zoho_analytics_benefit_decisions.webp",
       points: [
         "Live dashboard of service metrics",
         "Agent performance and workload reports",

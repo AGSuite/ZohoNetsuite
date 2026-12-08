@@ -53,8 +53,7 @@ export default function NSBlogsSlider({ blogs, variant = 'default' }: NSBlogsSli
                     <h2 className="text-2xl md:text-4xl lg:text-5xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-gray-900 to-indigo-500 leading-snug tracking-tight">
                         Latest NetSuite Insights &amp; Blogs
                     </h2>
-                    <Link
-                        href="/netsuite/blogs"
+                    <Link prefetch={false} href="/netsuite/blogs"
                         className={`shrink-0 group inline-flex items-center justify-center gap-2 bg-white border border-gray-200 text-gray-800 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-700 ${variant === 'small' ? 'px-5 py-2.5 rounded-xl text-sm' : 'px-7 py-3.5 rounded-2xl'} font-semibold transition-all shadow-sm hover:shadow-md`}
                     >
                         View All <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -73,7 +72,7 @@ export default function NSBlogsSlider({ blogs, variant = 'default' }: NSBlogsSli
                                 key={blog._id}
                                 className={`snap-start shrink-0 ${variant === 'small' ? 'w-[280px] md:w-[320px]' : 'w-[340px] md:w-[390px]'} group/item flex flex-col`}
                             >
-                                <Link href={`/netsuite/blogs/${blog.slug.current}`} className="flex flex-col h-full">
+                                <Link prefetch={false} href={`/netsuite/blogs/${blog.slug.current}`} className="flex flex-col h-full">
 
                                     {/* ── CARD ── */}
                                     <div className="flex flex-col h-full bg-gray-50 rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 group-hover/item:-translate-y-2">

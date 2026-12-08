@@ -55,7 +55,7 @@ export default function ZohoMailPage() {
     {
       title: "Calendar & Scheduling",
       description: "Manage your time effectively with an integrated calendar that syncs across devices and apps.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -69,14 +69,14 @@ export default function ZohoMailPage() {
     {
       title: "Mobile App",
       description: "Stay connected and manage your business communications on-the-go with full-featured mobile applications.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Filters & Rules",
       description: "Organize your inbox automatically with powerful filters, folders, and multi-level security rules.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -104,7 +104,7 @@ export default function ZohoMailPage() {
     {
       title: "Advanced Archiving",
       description: "Ensure compliance and data retention with secure, long-term email archiving and e-discovery tools.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },

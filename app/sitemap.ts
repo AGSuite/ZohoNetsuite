@@ -7,9 +7,9 @@ import { odooAdditionalApps } from "./odoo/components/apps/odooAdditionalAppsDat
 import { odooIndustries } from "./odoo/components/industries/odooIndustryData";
 import { odooServices } from "./odoo/components/services/odooServiceData";
 
-// Publishing events invalidate the sitemap immediately. Keep a weekly fallback
-// for a missed webhook without regenerating the large sitemap every day.
-export const revalidate = 604800;
+// Publishing events invalidate the sitemap immediately. Keep a 30-day fallback
+// for a missed webhook without regenerating the large sitemap unnecessarily.
+export const revalidate = 2592000;
 
 const ODOO_CORE_APP_SLUGS = [
   "accounting",

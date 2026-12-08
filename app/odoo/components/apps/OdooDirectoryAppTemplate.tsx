@@ -152,9 +152,9 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
         <div className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-14">
           <motion.div initial={{ opacity: 0, x: -28 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.65 }}>
             <div className="mb-7 flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-500">
-              <Link href="/odoo" className="transition hover:text-[var(--app-primary)]">Odoo</Link>
+              <Link prefetch={false} href="/odoo" className="transition hover:text-[var(--app-primary)]">Odoo</Link>
               <ChevronRight className="h-4 w-4" />
-              <Link href="/odoo/apps" className="transition hover:text-[var(--app-primary)]">Business Apps</Link>
+              <Link prefetch={false} href="/odoo/apps" className="transition hover:text-[var(--app-primary)]">Business Apps</Link>
               <ChevronRight className="h-4 w-4" />
               <span className="text-[var(--app-primary)]">{app.name}</span>
             </div>
@@ -331,11 +331,11 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
           <div className="mx-auto max-w-7xl">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
               <div><p className="text-sm font-black uppercase tracking-[0.2em] text-[var(--app-primary)]">Related Odoo applications</p><h2 className="mt-3 text-3xl font-medium tracking-[-0.04em]">Build a connected {app.category.toLowerCase()} workflow</h2></div>
-              <Link href="/odoo/apps" className="inline-flex items-center gap-2 font-bold text-[var(--app-primary)]">View all Odoo apps <ArrowRight className="h-4 w-4" /></Link>
+              <Link prefetch={false} href="/odoo/apps" className="inline-flex items-center gap-2 font-bold text-[var(--app-primary)]">View all Odoo apps <ArrowRight className="h-4 w-4" /></Link>
             </div>
             <div className="mt-10 grid gap-5 md:grid-cols-3">
               {relatedApps.map((related) => (
-                <Link key={related.slug} href={`/odoo/apps/${related.slug}`} className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[var(--app-primary)] hover:shadow-xl">
+                <Link prefetch={false} key={related.slug} href={`/odoo/apps/${related.slug}`} className="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[var(--app-primary)] hover:shadow-xl">
                   <p className="text-xs font-black uppercase tracking-[0.18em] text-[var(--app-primary)]">{related.category}</p>
                   <h3 className="mt-4 text-xl font-extrabold">{related.name}</h3>
                   <p className="mt-3 text-sm leading-7 text-slate-600">{related.description}</p>

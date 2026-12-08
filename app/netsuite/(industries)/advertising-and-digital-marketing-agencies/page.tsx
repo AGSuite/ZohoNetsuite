@@ -107,7 +107,7 @@ const data: IndustryPageData = {
       title: "Scope Creep Eroding Fixed-Fee Margins",
       description:
         "NetSuite provides live budget-vs-actuals dashboards per project, with configurable alerts when projects approach 80% of allocated hours — enabling early intervention before margin is lost.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Slow Error-Prone Client Invoicing",
@@ -119,37 +119,37 @@ const data: IndustryPageData = {
       title: "No Client or Service Profitability Visibility",
       description:
         "NetSuite's client profitability reports break down revenue, direct costs, and margin by client, project type, and team — giving leadership the data to make strategic decisions.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Disconnected Vendor & Media Buy Tracking",
       description:
         "NetSuite connects vendor bills to client projects, automates markup or pass-through billing, and ensures every vendor cost is accounted for before client invoices go out.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Poor Resource Allocation",
       description:
         "Fragmented visibility leads to overbooked creative teams. NetSuite provides real-time resource availability and skill-mapping for smarter assignments.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Delayed Expense Reimbursement",
       description:
         "Manual expense processing slows down cash flow and hurts team morale. NetSuite automates expense capture and approval workflows.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
     {
       title: "Siloed Creative & Finance Data",
       description:
         "Creative teams and finance often work in different worlds. NetSuite unifies campaign and project data with financial records in one system.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "Inconsistent Client Reporting",
       description:
         "Generating manual client reports is slow and inconsistent. NetSuite automates custom-branded client reporting with real-time project metrics.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
   ],
   pricingTiers: [

@@ -36,7 +36,7 @@ export default function ZohoFlowPage() {
     {
       title: "Workflow Builder",
       description: "Design and automate business processes with an intuitive drag-and-drop builder — no coding required.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -57,7 +57,7 @@ export default function ZohoFlowPage() {
     {
       title: "Webhooks Integration",
       description: "Send and receive data between any application that supports webhooks, creating a truly connected ecosystem.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -71,7 +71,7 @@ export default function ZohoFlowPage() {
     {
       title: "Flow History & Logs",
       description: "Track every execution, identify errors, and monitor your workflow performance with detailed logs.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -85,7 +85,7 @@ export default function ZohoFlowPage() {
     {
       title: "Schedule & Delay",
       description: "Run your flows on a specific schedule or add delays between steps to perfectly time your business processes.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -99,7 +99,7 @@ export default function ZohoFlowPage() {
     {
       title: "Real-time Monitoring",
       description: "Monitor your integrations in real-time and get notified immediately of any failures or issues.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -180,7 +180,7 @@ export default function ZohoFlowPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_flow_hero.png"
+      heroImage="/images/people/zoho_flow_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-flow-dashboard.png"
       heroCard1={{
         title: "800+ Integrations",

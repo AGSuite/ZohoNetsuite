@@ -34,7 +34,7 @@ export default function ZohoCampaignsPage() {
     {
       title: "Marketing Automation",
       description: "Create automated workflows that nurture leads through personalized journeys.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -48,7 +48,7 @@ export default function ZohoCampaignsPage() {
     {
       title: "Detailed Analytics",
       description: "Track campaign performance with metrics like open rates, click-through rates, and unsubscribes.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     }

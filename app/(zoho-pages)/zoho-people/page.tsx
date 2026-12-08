@@ -48,21 +48,21 @@ export default function ZohoPeoplePage() {
     {
       title: "Performance Management",
       description: "Nurture talent with continuous feedback, 360-degree reviews, and goal tracking for every employee.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Learning Management",
       description: "Build a culture of learning with course creators, interactive quizzes, and certification tracking.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
     {
       title: "Employee Self-Service",
       description: "Empower employees to manage their own profiles, apply for leave, and access payslips from any device.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -76,21 +76,21 @@ export default function ZohoPeoplePage() {
     {
       title: "HR Analytics",
       description: "Gain deep insights into workforce trends, turnover rates, and performance metrics with pre-built reports.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Document Management",
       description: "Store and manage HR documents securely in the cloud with version control and access permissions.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Timesheets",
       description: "Track project hours and bill client accurately with integrated timesheets and approval workflows.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -111,7 +111,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Mobile HR",
       description: "Access all HR functions on-the-go with native mobile apps, keeping your workforce connected and productive.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -132,7 +132,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Data-Driven Talent Growth",
       description: "Make informed decisions about your workforce. Use powerful analytics to identify top performers and areas for improvement.",
-      image: "/images/people/zoho_people_benefit_growth.png",
+      image: "/images/people/zoho_people_benefit_growth.webp",
       points: [
         "Continuous performance monitoring",
         "Skill gap analysis and training suggestions",
@@ -143,7 +143,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Frictionless HR Operations",
       description: "Automate administrative tasks so your HR team can focus on strategic initiatives and employee engagement.",
-      image: "/images/people/zoho_people_benefit_operations.png",
+      image: "/images/people/zoho_people_benefit_operations.webp",
       points: [
         "Automated leave and attendance tracking",
         "Digital document signing and storage",

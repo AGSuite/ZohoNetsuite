@@ -45,7 +45,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Zoho Flow Automation",
       description: "Build visual, multi-app workflows that trigger actions across your entire business cloud automatically.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: Share2,
@@ -75,7 +75,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Real-Time Visibility",
       description: "Get a unified view of your business by pulling data from multiple sources into a single Zoho dashboard.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       points: [
         "Consolidated group reporting",
         "Cross-platform data analytics",
@@ -108,7 +108,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Enhanced Compliance",
       description: "Maintain a clear audit trail of every data transfer, ensuring your business stays compliant with data governance standards.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       points: [
         "Secure OAuth2 authentication",
         "Encrypted data transmission",
@@ -151,7 +151,7 @@ export default function ZohoIntegrationServicesPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/zohoimages/zoho-integration-latest-logo.webp"
-      introImage="/images/Services/zoho_integration_services_overview.png"
+      introImage="/images/Services/zoho_integration_services_overview.webp"
       bgImage="/images/zohoimages/background/zohobg.webp"
       introTitle="Unify Your Entire Business Stack."
       introDescription1="A disconnected business is an inefficient business. Our integration experts ensure your Zoho platform communicates seamlessly with every other tool in your stack."

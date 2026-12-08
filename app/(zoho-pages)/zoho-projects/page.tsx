@@ -40,7 +40,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Gantt Charts",
       description: "Visualize your project timeline, manage dependencies, and adjust schedules with a simple drag-and-drop interface.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -68,7 +68,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Issue & Bug Tracking",
       description: "Identify and resolve issues fast with a dedicated bug tracking system integrated into your project workflow.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -82,7 +82,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Automation (Blueprints)",
       description: "Automate repetitive project workflows and ensure adherence to best practices with visual blueprints.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -103,7 +103,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Mobile App for Teams",
       description: "Stay updated and log time on project tasks from anywhere with our full-featured mobile applications.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -120,7 +120,7 @@ export default function ZohoProjectsPage() {
     {
       title: "End-to-End Visibility",
       description: "Never lose track of a project again. Zoho Projects gives you complete visibility into tasks, timelines, and team performance.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
       points: [
         "Consolidated view of all ongoing projects",
         "Clear milestone tracking and status updates",
@@ -131,7 +131,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Optimized Team Capacity",
       description: "Empower your team without burning them out. Our resource management tools help you balance work and maximize productivity.",
-      image: "/images/people/zoho_people_benefit_operations.png",
+      image: "/images/people/zoho_people_benefit_operations.webp",
       points: [
         "Visual workload management and heatmaps",
         "Skill-based task assignment for efficiency",
@@ -177,7 +177,7 @@ export default function ZohoProjectsPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_analytics_benefit_decisions.png"
+      heroImage="/images/people/zoho_analytics_benefit_decisions.webp"
       whatIsImage="/images/zoho-dashboards/zoho-projects.webp"
       heroCard1={{
         title: "On-Time Delivery",

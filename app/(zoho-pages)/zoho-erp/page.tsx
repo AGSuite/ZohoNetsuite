@@ -69,7 +69,7 @@ export default function ZohoERPPage() {
     {
       title: "Business Intelligence",
       description: "Turn your data into actionable insights with 500+ pre-built reports and dashboards.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -80,7 +80,7 @@ export default function ZohoERPPage() {
       title: "Unified Business Ecosystem",
       description:
         "Break down silos with a single platform that connects every department — from sales and marketing to finance and HR.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       points: [
         "Real-time data flow between all applications",
         "Single source of truth for your entire business",
@@ -92,7 +92,7 @@ export default function ZohoERPPage() {
       title: "Scalable Operations",
       description:
         "Start with what you need and expand as you grow. Zoho's modular approach allows you to scale without complexity.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       points: [
         "Add modules and users as required",
         "Support for multi-currency and multi-entity",

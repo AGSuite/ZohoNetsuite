@@ -556,7 +556,7 @@ export default function ManagedServicesPage() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/netsuiteimages/ns_managed_services.png"
+                src="/images/netsuiteimages/ns_managed_services.webp"
                 alt="NetSuite Managed Services"
                 width={560}
                 height={380}

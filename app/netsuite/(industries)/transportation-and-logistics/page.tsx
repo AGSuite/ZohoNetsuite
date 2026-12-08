@@ -114,7 +114,7 @@ const data: IndustryPageData = {
     {
       title: "Subcontractor & Carrier Management",
       description: "Coordinate with external carriers, manage spot-market bids, generate manifests, and track compliance documentation easily.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
     },
     {
       title: "Real-time Shipment & Cargo Tracking",
@@ -133,37 +133,37 @@ const data: IndustryPageData = {
       title: "No Real-Time Shipment Profitability",
       description:
         "NetSuite's job costing gives real-time margin per shipment, lane, or customer — enabling operations and finance teams to make proactive decisions before the month ends.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Manual Subcontractor Invoice Reconciliation",
       description:
         "NetSuite automates the 3-way match between carrier invoices, shipment records, and contracted rates — highlighting discrepancies for fast resolution.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
     {
       title: "Fleet Costs Disconnected from Job Costing",
       description:
         "NetSuite's asset management module tracks vehicle maintenance, fuel, and depreciation per asset — automatically allocated to job costing for true cost visibility.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Inefficient Fuel Management",
       description:
         "Lack of visibility into fuel consumption leads to waste and high costs. NetSuite unifies fuel transaction data with vehicle performance metrics.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Disconnected Driver Data",
       description:
         "Siloed driver records make it hard to manage performance and compliance. NetSuite consolidates driver data with operational and financial records.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Manual Proof of Delivery",
       description:
         "Slow POD processing delays client billing. NetSuite's mobile tools enable instant POD capture and automated billing triggers.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
     {
       title: "Lack of Real-Time Tracking",

@@ -100,25 +100,25 @@ const data: IndustryPageData = {
       title: "Siloed Channel Data",
       solution:
         "Zoho Commerce and Zoho Inventory unify your online and physical data — providing a real-time, global view of your business health.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "Inventory Stockouts",
       solution:
         "Automated reorder points and intelligent demand forecasting in Zoho Inventory ensures you're never out of stock on high-velocity items.",
-      image: "/images/challenges/inventory-blind-spots.png",
+      image: "/images/challenges/inventory-blind-spots.webp",
     },
     {
       title: "Complex Returns Processes",
       solution:
         "Zoho's automated RMA (Return Merchandise Authorization) workflows streamline refunds and stock replacement for customers.",
-      image: "/images/challenges/fulfillment-delay.png",
+      image: "/images/challenges/fulfillment-delay.webp",
     },
     {
       title: "Manual Financial Reconciliation",
       solution:
         "Zoho Books integrates with popular payment gateways to automate reconciliation — ensuring your books are always current.",
-      image: "/images/challenges/reconciliation.png",
+      image: "/images/challenges/reconciliation.webp",
     },
   ],
   pricingTiers: [

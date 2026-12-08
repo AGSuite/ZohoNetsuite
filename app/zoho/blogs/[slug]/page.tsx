@@ -1,12 +1,28 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getZohoPostBySlug } from "../../../../sanity/lib/zohoFetch";
+import { getZohoPostBySlug, getZohoPosts } from "../../../../sanity/lib/zohoFetch";
 import { urlForZohoImage } from "../../../../sanity/lib/zohoImage";
 import ZohoBlogClient from "../components/ZohoBlogClient";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+export async function generateStaticParams() {
+  try {
+    const posts = await getZohoPosts();
+    if (!posts || !Array.isArray(posts)) return [];
+    return posts
+      .filter((p: { slug?: string | { current?: string } }) =>
+        typeof p?.slug === "string" ? p.slug : p?.slug?.current,
+      )
+      .map((p: { slug: string | { current?: string } }) => ({
+        slug: typeof p.slug === "string" ? p.slug : p.slug.current!,
+      }));
+  } catch {
+    return [];
+  }
+}
 
 // Specific SEO configurations for Zoho blogs by slug (can also be configured via Sanity CMS)
 const customZohoBlogSeoBySlug: Record<

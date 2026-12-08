@@ -125,7 +125,7 @@ export default function NetSuiteSRPPage() {
       title: "Collaboration Portals",
       description:
         "Empower clients and partners with secure portals to track project progress and approve time/milestones.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },

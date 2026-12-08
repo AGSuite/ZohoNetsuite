@@ -75,6 +75,7 @@ const ZohoNavbar = () => {
       <div className="max-w-[1450px] mx-auto px-6 h-full flex items-center justify-between">
         {/* Logo */}
         <Link
+          prefetch={false}
           href="/zoho#hero"
           aria-label="Home"
           onClick={(e) => {
@@ -164,7 +165,7 @@ const ZohoNavbar = () => {
 
           <div className="hidden lg:block relative group">
             <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-red-400 to-rose-500 blur-md opacity-50 group-hover:opacity-100 transition duration-500" />
-            <Link href="/zoho/contact" className="relative px-6 py-2.5 rounded-xl bg-gray-900 text-white font-bold text-sm flex items-center gap-2">
+            <Link prefetch={false} href="/zoho/contact" className="relative px-6 py-2.5 rounded-xl bg-gray-900 text-white font-bold text-sm flex items-center gap-2">
               Get Started
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
             </Link>
@@ -194,14 +195,14 @@ const ZohoNavbar = () => {
                           <h4 className="font-bold text-gray-900 text-sm mb-2 uppercase border-b border-gray-100 pb-1">{cat.title}</h4>
                           <div className="space-y-1">
                             {cat.items.map((sub: any, si: number) => (
-                              <Link key={si} href={sub.href} className="block py-1.5 text-[13px] text-gray-600 font-medium hover:text-red-500 transition-colors" onClick={() => setOpenNavbar(false)}>{sub.label}</Link>
+                              <Link prefetch={false} key={si} href={sub.href} className="block py-1.5 text-[13px] text-gray-600 font-medium hover:text-red-500 transition-colors" onClick={() => setOpenNavbar(false)}>{sub.label}</Link>
                             ))}
                           </div>
                         </div>
                       ))
                     ) : (
                       item.children.map((child: any, i: number) => (
-                        <Link key={i} href={child.href} className="block py-2 text-sm text-gray-600 font-medium hover:text-red-500 transition-colors" onClick={() => setOpenNavbar(false)}>{child.label}</Link>
+                        <Link prefetch={false} key={i} href={child.href} className="block py-2 text-sm text-gray-600 font-medium hover:text-red-500 transition-colors" onClick={() => setOpenNavbar(false)}>{child.label}</Link>
                       ))
                     )}
                   </div>
@@ -209,7 +210,7 @@ const ZohoNavbar = () => {
               </div>
             ))}
             <div className="pt-4 pb-12">
-              <Link href="/zoho/contact" className="block w-full py-3 bg-red-600 text-white text-center font-bold rounded-xl" onClick={() => setOpenNavbar(false)}>Request a Demo</Link>
+              <Link prefetch={false} href="/zoho/contact" className="block w-full py-3 bg-red-600 text-white text-center font-bold rounded-xl" onClick={() => setOpenNavbar(false)}>Request a Demo</Link>
             </div>
           </div>
         </div>

@@ -42,21 +42,21 @@ export default function ZohoPeoplePlusPage() {
     {
       title: "Core HR & Payroll",
       description: "Manage your workforce data, attendance, and leave while staying compliant with unified HR and payroll solutions.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
     {
       title: "Performance Metrics",
       description: "Conduct comprehensive appraisals with 360-degree feedback, goal setting, and continuous performance tracking.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Expense Management",
       description: "Automate expense reporting, streamline approvals, and reimburse employees faster with a seamless expense integration.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -80,7 +80,7 @@ export default function ZohoPeoplePlusPage() {
     {
       title: "Unified Employee Journey",
       description: "Zoho People Plus connects every stage of the employee lifecycle, from the first interview to retirement, in a single integrated suite.",
-      image: "/images/people/zoho_people_plus_benefit_journey.png",
+      image: "/images/people/zoho_people_plus_benefit_journey.webp",
       points: [
         "End-to-end recruitment and onboarding",
         "Centralized employee data and self-service",
@@ -91,7 +91,7 @@ export default function ZohoPeoplePlusPage() {
     {
       title: "Exceptional Employee Experience",
       description: "Empower your workforce with intuitive tools that make their daily tasks easier, fostering engagement and a positive work culture.",
-      image: "/images/people/zoho_people_plus_benefit_experience.png",
+      image: "/images/people/zoho_people_plus_benefit_experience.webp",
       points: [
         "Collaborative social intranet for teams",
         "Instant messaging and quick communication",
@@ -102,7 +102,7 @@ export default function ZohoPeoplePlusPage() {
     {
       title: "Data-Backed HR Decisions",
       description: "Leverage advanced analytics across all HR verticals to uncover actionable insights and build a high-performing organization.",
-      image: "/images/people/zoho_people_plus_benefit_decisions.png",
+      image: "/images/people/zoho_people_plus_benefit_decisions.webp",
       points: [
         "Cross-functional HR reporting capabilities",
         "Predictive analytics for attrition and retention",

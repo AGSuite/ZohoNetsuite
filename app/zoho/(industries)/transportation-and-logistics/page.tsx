@@ -106,7 +106,7 @@ const data: IndustryPageData = {
       title: "No Real-time Load Profitability",
       solution:
         "Zoho unifies your load data and expense records, providing a real-time view of profitability for every single shipment.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Disconnected Carrier Tracking",
@@ -118,7 +118,7 @@ const data: IndustryPageData = {
       title: "High Operational Cost Leaks",
       solution:
         "Zoho's advanced cost tracking modules help you identify and eliminate leaks in fuel, maintenance, and driver expenses.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
   ],
   pricingTiers: [

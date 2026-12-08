@@ -110,7 +110,7 @@ export default function NetSuiteBIPage() {
       title: "Predictive Analytics",
       description:
         "AI-powered forecasting and trend analysis — anticipate revenue changes, inventory shortfalls, and cash flow requirements before they happen.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -118,7 +118,7 @@ export default function NetSuiteBIPage() {
       title: "Financial Reporting",
       description:
         "Generate audit-ready P&L, balance sheet, and cash flow reports with multi-entity consolidation and drill-down capabilities.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },

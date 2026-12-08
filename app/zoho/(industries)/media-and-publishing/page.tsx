@@ -24,7 +24,7 @@ const data: IndustryPageData = {
   heroCardSub: "Subscriptions · Rights · Billing · Analytics",
   heroTopCardTitle: "Trusted by 300+ Media Firms",
   heroTopCardSub: "Content-First · Scalable · Global",
-  introImage: "/images/industries/zoho_media_overview.png",
+  introImage: "/images/industries/zoho_media_overview.webp",
   introTitle: "Purpose-Built Zoho Tools for Media & Publishing",
   introDescription:
     "Media companies face constant pressure — managing multiple revenue streams, tracking complex content rights, and understanding audience behavior. Zoho's media ecosystem provides a single, unified system that connects your content delivery with your financial performance.",
@@ -41,31 +41,31 @@ const data: IndustryPageData = {
       title: "Omnichannel Content Monetization",
       description:
         "Manage multiple revenue streams — including subscriptions, ads, and licensing — from a single, unified Zoho dashboard.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
     },
     {
       title: "Automated Subscription Billing",
       description:
         "Run your subscription business effortlessly with Zoho Subscriptions — handling proration, renewals, and dunning management automatically.",
-      image: "/images/people/zoho_media_sub_billing.png",
+      image: "/images/people/zoho_media_sub_billing.webp",
     },
     {
       title: "Real-time Audience Analytics",
       description:
         "Use Zoho Analytics to build deep audience profiles and deliver personalized, segment-based content and marketing.",
-      image: "/images/people/zoho_analytics_hero.png",
+      image: "/images/people/zoho_analytics_hero.webp",
     },
     {
       title: "Unified Financial Reporting",
       description:
         "Instantly see profitability by channel, title, or platform with Zoho Books' automated media accounting features.",
-      image: "/images/people/zoho_books_hero.png",
+      image: "/images/people/zoho_books_hero.webp",
     },
     {
       title: "Digital Rights Management",
       description:
         "Manage content rights, licensing terms, and expiry dates centrally within Zoho Creator, preventing legal risks and revenue loss.",
-      image: "/images/people/zoho_media_rights_mgmt.png",
+      image: "/images/people/zoho_media_rights_mgmt.webp",
     },
   ],
   features: [
@@ -77,22 +77,22 @@ const data: IndustryPageData = {
     {
       title: "Subscription & Circulation Management",
       description: "Automate paywalls, reader registrations, renewals, and recurring billing plans with Zoho Subscriptions.",
-      image: "/images/people/zoho_media_sub_billing.png",
+      image: "/images/people/zoho_media_sub_billing.webp",
     },
     {
       title: "Audience Segmentation & Marketing",
       description: "Segment readers by behavior, demographics, and subscription tier to deliver targeted campaigns with Zoho Campaigns.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
     },
     {
       title: "Digital Rights & Royalty Tracking",
       description: "Centrally manage copyright licensing, contributor agreements, and royalty payout calculations within Zoho Creator.",
-      image: "/images/people/zoho_media_rights_mgmt.png",
+      image: "/images/people/zoho_media_rights_mgmt.webp",
     },
     {
       title: "Real-time Content & Revenue Insights",
       description: "Unify traffic analytics, ad revenue, and subscription logs into a single executive dashboard with Zoho Analytics.",
-      image: "/images/people/zoho_analytics_hero.png",
+      image: "/images/people/zoho_analytics_hero.webp",
     },
   ],
   challenges: [
@@ -100,7 +100,7 @@ const data: IndustryPageData = {
       title: "Disconnected Revenue Streams",
       solution:
         "Zoho unifies your subscription, advertising, and licensing data — providing a real-time, global view of your media business health.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Manual Royalty Management",
@@ -112,13 +112,13 @@ const data: IndustryPageData = {
       title: "Poor Subscription Analytics",
       solution:
         "Advanced SaaS-style metrics like MRR, Churn, and LTV are built-in natively with Zoho Subscriptions and Zoho Analytics.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Fragmented Rights Control",
       solution:
         "Manage digital rights, licensing terms, and expiry dates centrally within Zoho Creator, preventing legal risks and revenue loss.",
-      image: "/images/challenges/security.png",
+      image: "/images/challenges/security.webp",
     },
   ],
   pricingTiers: [

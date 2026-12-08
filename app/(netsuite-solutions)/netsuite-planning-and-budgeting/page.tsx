@@ -63,7 +63,7 @@ export default function PlanningPage() {
     {
       title: "AI-Powered Predictive Planning",
       description: "Leveraging embedded AI, Intelligent Performance Management automates data analysis to improve and accelerate decision making. Prediction algorithms continually monitor and analyze plans.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "26,122,85"
     },
@@ -112,7 +112,7 @@ export default function PlanningPage() {
     {
       title: "Microsoft Office Integration",
       description: "Smart View for Office enables integration with Outlook, Excel, Word and PowerPoint. Users can add what-if analyses in Excel for customers or items on the fly.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#1a6545",
       rgb: "26,101,69"
     },

@@ -9,7 +9,7 @@ import OdooEcosystemSection from "./components/OdooEcosystemSection";
 import OdooGrowthLeadMagnet from "./components/OdooGrowthLeadMagnet";
 import { FAQ } from "@/app/components/home/FAQ";
 import FooterContactForm from "@/app/components/shared/FooterContactForm";
-import { getOdooPosts } from "@/sanity/lib/odooFetch";
+import { getRecentOdooPosts } from "@/sanity/lib/odooFetch";
 import OdooBlogsSlider from "./components/OdooBlogsSlider";
 import {
   ArrowRight,
@@ -75,7 +75,7 @@ const serviceSchema = {
 };
 
 export default async function OdooHomePage() {
-  const blogs = await getOdooPosts();
+  const blogs = await getRecentOdooPosts();
 
   return (
     <div className="overflow-x-clip bg-white">

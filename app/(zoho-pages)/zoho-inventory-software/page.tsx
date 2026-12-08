@@ -76,7 +76,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Reporting & Insights",
       description: "Identify best-selling items, evaluate inventory turnover, and make informed purchasing decisions.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -90,7 +90,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Mobile Inventory App",
       description: "Manage orders and stock from your phone, with integrated barcode scanning for faster operations.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -104,7 +104,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Automation Rules",
       description: "Set up smart workflows to automate repetitive tasks like low-stock alerts and order status updates.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -178,7 +178,7 @@ export default function ZohoInventoryPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_inventory_hero.png"
+      heroImage="/images/people/zoho_inventory_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-inventory-dashboard.png"
       heroCard1={{
         title: "Multi-Channel Sync",

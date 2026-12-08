@@ -47,21 +47,21 @@ export default function ZohoFsmPage() {
     {
       title: "Smart Scheduling",
       description: "Automate appointment bookings based on travel time, skills, and availability for maximum productivity.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
     {
       title: "Dispatcher Console",
       description: "Gain a birds-eye view of your entire field operation with map-based tracking and drag-and-drop dispatch.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Mobile Force App",
       description: "Empower your field team with a native app for job updates, digital signatures, and asset history access.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -75,7 +75,7 @@ export default function ZohoFsmPage() {
     {
       title: "Preventive Maintenance",
       description: "Schedule recurring service tasks automatically based on time intervals or asset usage metrics.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -103,7 +103,7 @@ export default function ZohoFsmPage() {
     {
       title: "FSM Analytics",
       description: "Measure everything from tech performance to regional profitability with detailed field service reports.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -117,7 +117,7 @@ export default function ZohoFsmPage() {
     {
       title: "Asset Management",
       description: "Maintain a complete history of all customer equipment, including warranty status and past repairs.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -149,7 +149,7 @@ export default function ZohoFsmPage() {
     {
       title: "Delight Your Customers",
       description: "Transparency breeds trust. Keep your customers informed with live updates and an easy-to-use booking portal.",
-      image: "/images/people/zoho_people_plus_benefit_experience.png",
+      image: "/images/people/zoho_people_plus_benefit_experience.webp",
       points: [
         "Self-service online booking portal",
         "Real-time technician arrival tracking",

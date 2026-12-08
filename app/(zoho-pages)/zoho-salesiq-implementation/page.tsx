@@ -38,7 +38,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Real-time Visitor Tracking",
       description: "See who's visiting your website in real-time, where they are from, and what pages they are currently viewing.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -52,7 +52,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "AI Chatbots (Zobot)",
       description: "Build intelligent bots to handle routine queries, qualify leads, and book meetings even when your team is offline.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -66,21 +66,21 @@ export default function ZohoSalesIqPage() {
     {
       title: "Lead Scoring",
       description: "Automatically score visitors based on their actions and prioritize high-value prospects for your sales team.",
-      image: "/images/modules/analytics_forecasting.png",
+      image: "/images/modules/analytics_forecasting.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "Audio & Screen Share",
       description: "Provide hands-on support with high-quality audio calls and screen sharing directly within the chat window.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Mobile SDK",
       description: "Embed live chat and tracking into your native mobile applications to provide a consistent experience everywhere.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -94,14 +94,14 @@ export default function ZohoSalesIqPage() {
     {
       title: "Answer Bot",
       description: "Empower customers to find their own answers with an AI-driven bot that pulls information from your knowledge base.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Advanced Reports",
       description: "Monitor agent performance, visitor trends, and chat ROI with comprehensive analytics and visual reports.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -125,7 +125,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Contextual Sales Intelligence",
       description: "Stop guessing. Zoho SalesIQ tells you exactly who your visitors are and what they're looking for, enabling smarter sales conversations.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
       points: [
         "Real-time insight into visitor behavior",
         "CRM data integration in chat window",

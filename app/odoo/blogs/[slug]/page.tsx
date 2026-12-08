@@ -1,12 +1,26 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { getOdooPostBySlug } from '../../../../sanity/lib/odooFetch'
+import { getOdooPostBySlug, getOdooPosts } from '../../../../sanity/lib/odooFetch'
 import { urlForOdooImage } from '../../../../sanity/lib/odooImage'
 import OdooBlogClient from '../components/OdooBlogClient'
 
 type Props = {
     params: Promise<{ slug: string }>
+}
+
+export async function generateStaticParams() {
+    try {
+        const posts = await getOdooPosts();
+        if (!posts || !Array.isArray(posts)) return [];
+        return posts
+            .filter((p: any) => p?.slug?.current || typeof p?.slug === 'string')
+            .map((p: any) => ({
+                slug: typeof p.slug === 'string' ? p.slug : p.slug.current,
+            }));
+    } catch {
+        return [];
+    }
 }
 
 // Specific SEO configurations for Odoo blogs by slug (can also be configured via Sanity CMS)

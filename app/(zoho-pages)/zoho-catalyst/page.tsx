@@ -35,7 +35,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Serverless Functions",
       description: "Write and deploy backend logic in Node.js, Java, Python, or PHP without managing any servers.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -49,7 +49,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Cloud Storage",
       description: "Store and manage large volumes of unstructured data like images, videos, and documents securely.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -63,7 +63,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Cloud Scale",
       description: "Automatically scale your application resources based on traffic demands, ensuring perfect performance.",
-      image: "/images/modules/analytics_forecasting.png",
+      image: "/images/modules/analytics_forecasting.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -77,7 +77,7 @@ export default function ZohoCatalystPage() {
     {
       title: "CLI & SDKs",
       description: "Powerful command-line tools and software development kits for seamless local development.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -91,14 +91,14 @@ export default function ZohoCatalystPage() {
     {
       title: "Zia AI Services",
       description: "Access powerful pre-built AI models for OCR, image recognition, and sentiment analysis via API.",
-      image: "/images/modules/analytics_augmented_ai.png",
+      image: "/images/modules/analytics_augmented_ai.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Monitoring & Logs",
       description: "In-depth tracking of function executions, logs, and overall application health in real-time.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

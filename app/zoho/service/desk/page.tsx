@@ -27,7 +27,7 @@ export default function ZohoDeskServicePage() {
     {
       title: "Contextual Ticketing",
       description: "See the full context of a customer's journey directly within their support ticket.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -48,7 +48,7 @@ export default function ZohoDeskServicePage() {
     {
       title: "Customizable Reports",
       description: "Build reports that track exactly what matters to your service organization.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     }

@@ -56,6 +56,7 @@ export const DesktopDropdown: React.FC<DesktopDropdownProps> = ({ item, setOpenD
                                     </div>
                                     {item.title !== 'About Us' && (
                                         <Link
+                                            prefetch={false}
                                             href={item.title === 'Services' ? '/netsuite/services' : item.title === 'Industries' ? '/netsuite/industries' : item.title === 'Insights' ? '/netsuite/insights' : item.title === 'Contact' ? '/netsuite/contact' : '/netsuite/about-us'}
                                             className="px-4 py-2 bg-white text-gray-900 text-xs font-bold rounded-lg hover:bg-gray-100 transition-colors"
                                             onClick={() => setOpenDropdown(null)}
@@ -71,6 +72,7 @@ export const DesktopDropdown: React.FC<DesktopDropdownProps> = ({ item, setOpenD
                                 {item.children.map((link: any, i: number) => {
                                     return (
                                         <Link
+                                            prefetch={false}
                                             key={i}
                                             href={link.href}
                                             className="group flex items-start gap-2.5 rounded-xl hover:bg-gray-50 border border-transparent hover:border-gray-100 transition-all font-outfit p-3"
@@ -121,7 +123,7 @@ export const DesktopDropdown: React.FC<DesktopDropdownProps> = ({ item, setOpenD
                             <div className="absolute inset-0 p-5 flex flex-col justify-end">
                                 <h4 className="text-lg font-bold text-white mb-1 leading-tight">Empower Your Business</h4>
                                 <p className="text-[11px] text-white/80 mb-3 leading-relaxed">Leverage cloud ERP to drive growth.</p>
-                                <Link href="/netsuite/contact" className="inline-flex items-center gap-2 text-xs font-bold text-white group-hover/card:gap-3 transition-all" onClick={() => setOpenDropdown(null)}>
+                                <Link prefetch={false} href="/netsuite/contact" className="inline-flex items-center gap-2 text-xs font-bold text-white group-hover/card:gap-3 transition-all" onClick={() => setOpenDropdown(null)}>
                                     Get started now <span>→</span>
                                 </Link>
                             </div>
@@ -176,6 +178,7 @@ export const DesktopMegaMenu: React.FC<any> = ({ item, openMegaMenu, setOpenMega
                                     <p className="text-white/80 text-[10px] mt-0.5 line-clamp-1">{child.megaMenu?.description}</p>
                                     <div className="mt-2.5 flex items-center justify-between">
                                         <Link
+                                            prefetch={false}
                                             href={child.href}
                                             className="px-3 py-1 bg-white/20 backdrop-blur-md rounded-lg text-white text-[9px] font-bold uppercase tracking-widest hover:bg-blue-600 transition-colors"
                                             onClick={() => setOpenDropdown(null)}
@@ -233,6 +236,7 @@ export const DesktopMegaMenu: React.FC<any> = ({ item, openMegaMenu, setOpenMega
 
                                             return (
                                                 <Link
+                                                    prefetch={false}
                                                     key={si}
                                                     href={sub.href}
                                                     className="group/link block"

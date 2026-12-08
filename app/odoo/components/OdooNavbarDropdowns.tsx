@@ -61,7 +61,7 @@ export function OdooDesktopDropdown({ item, closeMenu }: DropdownProps) {
                     <p className="mt-1 text-xs text-white/80">{item.bannerDescription}</p>
                   </div>
                   {!isAboutUs && (
-                    <Link href={item.viewAllHref} onClick={closeMenu} className="shrink-0 rounded-lg bg-white px-4 py-2 text-xs font-bold text-slate-900 transition hover:bg-violet-50">
+                    <Link prefetch={false} href={item.viewAllHref} onClick={closeMenu} className="shrink-0 rounded-lg bg-white px-4 py-2 text-xs font-bold text-slate-900 transition hover:bg-violet-50">
                       View All
                     </Link>
                   )}
@@ -72,7 +72,7 @@ export function OdooDesktopDropdown({ item, closeMenu }: DropdownProps) {
                 {item.children.map((link) => {
                   const Icon = link.icon;
                   return (
-                    <Link key={link.label} href={link.href} onClick={closeMenu} className={`group flex rounded-xl border border-transparent transition hover:border-slate-100 hover:bg-slate-50 ${isAboutUs ? "min-h-[125px] items-center gap-3.5 p-4" : "items-start gap-2.5 p-3"}`}>
+                    <Link prefetch={false} key={link.label} href={link.href} onClick={closeMenu} className={`group flex rounded-xl border border-transparent transition hover:border-slate-100 hover:bg-slate-50 ${isAboutUs ? "min-h-[125px] items-center gap-3.5 p-4" : "items-start gap-2.5 p-3"}`}>
                       <span className={`shrink-0 rounded-lg transition-colors ${isAboutUs ? "p-2.5" : "p-1.5"} ${theme.icon} ${theme.iconHover}`}>
                         {Icon && <Icon className={isAboutUs ? "h-5 w-5" : "h-4 w-4"} />}
                       </span>
@@ -95,7 +95,7 @@ export function OdooDesktopDropdown({ item, closeMenu }: DropdownProps) {
               <div className="absolute inset-0 flex flex-col justify-end p-5">
                 <h4 className="text-lg font-bold leading-tight text-white">{item.featured.title}</h4>
                 <p className="mt-2 text-[11px] leading-relaxed text-white/80">{item.featured.description}</p>
-                <Link href={item.featured.href} onClick={closeMenu} className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-white transition-all group-hover:gap-3">
+                <Link prefetch={false} href={item.featured.href} onClick={closeMenu} className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-white transition-all group-hover:gap-3">
                   {item.featured.cta} <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
@@ -125,7 +125,7 @@ export function OdooDesktopMegaMenu({ item, closeMenu }: DropdownProps) {
                   {category.items.map((sub) => {
                     const Icon = sub.icon;
                     return (
-                      <Link key={sub.label} href={sub.href} onClick={closeMenu} className="group/link flex min-h-9 items-center gap-3 px-1 py-1 transition-all hover:pl-2 hover:text-[#714b67]">
+                      <Link prefetch={false} key={sub.label} href={sub.href} onClick={closeMenu} className="group/link flex min-h-9 items-center gap-3 px-1 py-1 transition-all hover:pl-2 hover:text-[#714b67]">
                         {sub.logo ? <Image src={sub.logo} alt="" width={30} height={30} className="h-6 w-6 shrink-0 object-contain transition group-hover/link:scale-110" /> : Icon ? <Icon className="h-5 w-5 shrink-0 text-[#714b67]" /> : null}
                         <span className="text-[13px] font-semibold leading-snug text-slate-700 transition group-hover/link:text-[#714b67]">{sub.label}</span>
                         <ArrowRight className="ml-auto h-3.5 w-3.5 -translate-x-1 text-[#714b67] opacity-0 transition group-hover/link:translate-x-0 group-hover/link:opacity-100" />
@@ -138,7 +138,7 @@ export function OdooDesktopMegaMenu({ item, closeMenu }: DropdownProps) {
           </div>
         </div>
         <div className="flex justify-center py-2">
-          <Link href="/odoo/apps" onClick={closeMenu} className="group inline-flex items-center gap-2.5 rounded-full bg-slate-950 px-5 py-2 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#714b67] hover:shadow-lg">
+          <Link prefetch={false} href="/odoo/apps" onClick={closeMenu} className="group inline-flex items-center gap-2.5 rounded-full bg-slate-950 px-5 py-2 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#714b67] hover:shadow-lg">
             <Box className="h-4 w-4" />
             Browse all Apps
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

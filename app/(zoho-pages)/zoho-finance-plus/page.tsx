@@ -181,7 +181,7 @@ export default function ZohoFinancePlusPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_finance_plus_hero.png"
+      heroImage="/images/people/zoho_finance_plus_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-finance-plus-dashboard.png"
       heroCard1={{
         title: "Unified Back-Office",

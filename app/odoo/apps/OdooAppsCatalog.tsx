@@ -154,6 +154,7 @@ function AppCard({ app, accent }: { app: CatalogApp; accent: string }) {
 
   return (
     <Link
+      prefetch={false}
       href={`/odoo/apps/${routeSlug}`}
       aria-label={`Explore ${app.name}`}
       className="group relative min-h-40 overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm outline-none transition duration-300 hover:-translate-y-1 hover:border-[#714b67]/25 hover:shadow-xl hover:shadow-[#714b67]/10 focus-visible:-translate-y-1 focus-visible:border-[#714b67]/30 focus-visible:shadow-xl"
@@ -232,7 +233,7 @@ export default function OdooAppsCatalog() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <div className="mb-7 flex items-center gap-2 text-sm font-semibold text-slate-500">
-              <Link href="/odoo" className="transition hover:text-[#714b67]">Odoo</Link>
+              <Link prefetch={false} href="/odoo" className="transition hover:text-[#714b67]">Odoo</Link>
               <span>/</span>
               <span className="text-[#714b67]">Business Apps</span>
             </div>

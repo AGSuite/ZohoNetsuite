@@ -111,7 +111,7 @@ export default function IndiaLocalizationPage() {
     {
       title: "Compliance Calendar with Automated Reminders",
       description: "Never miss a statutory deadline. The system maps all GST, TDS, TCS, and corporate filing schedules, sending automated email and dashboard reminders to key personnel to avoid penalties and interest.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       rgb: "120,53,15"
     },
   ];
@@ -120,25 +120,25 @@ export default function IndiaLocalizationPage() {
     {
       title: "Enhanced Compliance",
       description: "Automated GST, TDS, and TCS calculations ensure adherence to India's tax regulations, minimizing compliance risks.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       points: ["100% GST Regulation compliance", "Real-time IRP integration", "Automated TDS/TCS calculation", "Minimize compliance risks"],
     },
     {
       title: "Streamlined Operations",
       description: "E-invoicing, e-way bill management, and vendor statements simplify transaction processing and reduce administrative workload.",
-      image: "/images/modules/benefit_operations.png",
+      image: "/images/modules/benefit_operations.webp",
       points: ["Automated e-invoicing", "E-way bill management", "Simplified vendor statements", "Reduced administrative workload"],
     },
     {
       title: "Accurate Reporting",
       description: "MSME reporting, audit-ready reports, and advanced tax features provide precise, real-time insights to support business decisions.",
-      image: "/images/modules/benefit_reporting.png",
+      image: "/images/modules/benefit_reporting.webp",
       points: ["MSME compliance reporting", "Audit-ready financial reports", "Real-time business insights", "Precise data tracking"],
     },
     {
       title: "Automated Reminders",
       description: "Compliance calendar and timely reminders help your team stay on top of regulatory deadlines without manual tracking.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       points: ["Integrated compliance calendar", "Automated deadline reminders", "Avoid missed filings", "No more manual tracking"],
     },
     {

@@ -112,7 +112,7 @@ export default function NetSuiteCRMPage() {
       title: "Partner Relationship Management",
       description:
         "Give channel partners their own portal to register deals, access resources, and track commissions — accelerating partner-led revenue without adding headcount.",
-      image: "/images/netsuiteimages/ns_managed_services.png",
+      image: "/images/netsuiteimages/ns_managed_services.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },

@@ -55,7 +55,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Behavioral Tracking",
       description: "Track exactly what your prospects are doing on your website and trigger automated responses in real-time.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -104,14 +104,14 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Lead Management",
       description: "Sync leads seamlessly with Zoho CRM and ensure your sales team always has the full marketing context.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Mobile App",
       description: "Manage your marketing automation efforts on-the-go with native mobile apps for iOS and Android.",
-      image: "/images/modules/sc_mobile_commerce.png",
+      image: "/images/modules/sc_mobile_commerce.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

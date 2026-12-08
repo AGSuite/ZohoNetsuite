@@ -71,7 +71,7 @@ const services: ServiceItem[] = [
     title: "Managed Services",
     heading: "",
     description: "End-to-end IT management and dedicated support to keep your Zoho operations running smoothly.",
-    bgImage: "/images/zoho-services/srv_managed.png",
+    bgImage: "/images/zoho-services/srv_managed.webp",
     href: "/zoho-support",
     icon: (
       <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor">

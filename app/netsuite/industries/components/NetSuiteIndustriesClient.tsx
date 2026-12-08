@@ -102,7 +102,7 @@ export default function NetSuiteIndustriesClient() {
         "Services profitability reporting",
       ],
       link: "/netsuite/it-and-professional-services",
-      image: "/images/industries/it-services-main.png",
+      image: "/images/industries/it-services-main.webp",
       icon: Briefcase,
       tag: "Services",
     },

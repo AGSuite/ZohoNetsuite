@@ -47,7 +47,7 @@ export default function SuiteSuccessPage() {
   ];
 
   const modules = [
-    { title: "Build", description: "Establish a solid foundation with core ERP, CRM, and financials tailored to your industry from day one.", image: "/images/modules/general_ledger_custom.png", color: "#1e6fa8", rgb: "30,111,168" },
+    { title: "Build", description: "Establish a solid foundation with core ERP, CRM, and financials tailored to your industry from day one.", image: "/images/modules/general_ledger_custom.webp", color: "#1e6fa8", rgb: "30,111,168" },
     { title: "Engage", description: "Add ecommerce, customer portals, and marketing automation to grow your reach and revenue.", image: "/images/modules/marketing_automation.png", color: "#3b5299", rgb: "59,82,153" },
     { title: "Consume", description: "Expand functionality with project management, warehouse, and industry-specific capabilities.", image: "/images/modules/warehouse_management.webp", color: "#1a7a55", rgb: "26,122,85" },
     { title: "Optimize", description: "Leverage advanced analytics, AI insights, and business intelligence for smarter decisions.", image: "/images/modules/financial_reporting_custom.png", color: "#7b3a8a", rgb: "123,58,138" },
@@ -55,10 +55,10 @@ export default function SuiteSuccessPage() {
     { title: "Quick Implementation", description: "Pre-configured industry setups drastically reduce time-to-value and implementation risk.", image: "/images/netsuiteimages/ns_automation_dash.png", color: "#4a3a8a", rgb: "74,58,138" },
     { title: "Role-Based Dashboards", description: "300+ pre-built KPIs and dashboards for every function — from CFO to warehouse manager.", image: "/images/netsuiteimages/ns_visibility_dash.png", color: "#1a6080", rgb: "26,96,128" },
     { title: "Industry Best Practices", description: "Built-in workflows and processes based on thousands of successful global deployments.", image: "/images/netsuiteimages/ns_realtime_visibility.png", color: "#6a2575", rgb: "106,37,117" },
-    { title: "Continuous Updates", description: "Two automatic platform upgrades per year — with all your customizations preserved.", image: "/images/benefits/benefit_sc_security_scale.png", color: "#154e8a", rgb: "21,78,138" },
+    { title: "Continuous Updates", description: "Two automatic platform upgrades per year — with all your customizations preserved.", image: "/images/benefits/benefit_sc_security_scale.webp", color: "#154e8a", rgb: "21,78,138" },
     { title: "Phased Approach", description: "A structured, agile methodology that delivers business value at every single stage.", image: "/images/modules/project_management.webp", color: "#1a6545", rgb: "26,101,69" },
     { title: "Training & Adoption", description: "Built-in training pathways ensure rapid user adoption from the first day of go-live.", image: "/images/netsuiteimages/ns_training_services.png", color: "#8a2a3a", rgb: "138,42,58" },
-    { title: "Ongoing Innovation", description: "NetSuite continuously innovates the SuiteSuccess editions based on real customer feedback and market trends.", image: "/images/modules/intelligent_automation.png", color: "#0f4e8a", rgb: "15,78,138" },
+    { title: "Ongoing Innovation", description: "NetSuite continuously innovates the SuiteSuccess editions based on real customer feedback and market trends.", image: "/images/modules/intelligent_automation.webp", color: "#0f4e8a", rgb: "15,78,138" },
   ];
  
   const benefits = [
@@ -67,7 +67,7 @@ export default function SuiteSuccessPage() {
     { title: "Lower Implementation Cost", description: "Starting from an industry-matched baseline slashes implementation consulting hours, reducing total cost of ownership and avoiding expensive scope creep throughout the project.", image: "/images/benefits/benefit_cost_efficiency.png", points: ["18% average cost reduction", "Fixed-scope engagement model", "Fewer custom configurations needed", "Predictable implementation budget"] },
     { title: "Scalable Stairway to Growth", description: "Start with what you need now and scale on the same platform — the SuiteSuccess Stairway guides you from Build to Engage to Optimize in clear structured phases.", image: "/images/benefits/benefit_scalable_growth.png", points: ["Phased adoption model", "No re-implementation ever", "Add modules as you scale", "Continuous platform improvement"] },
     { title: "Built-In Training & Adoption", description: "SuiteSuccess includes role-based training pathways for every functional user, dramatically accelerating adoption and reducing change management challenges from day one.", image: "/images/benefits/benefit_sc_b2b_b2c.png", points: ["Role-specific training content", "Learning paths for every function", "In-app guidance and walkthroughs", "Rapid user proficiency from go-live"] },
-    { title: "Continuous Platform Innovation", description: "Two automatic NetSuite upgrades per year — no re-implementation required, all your customizations are preserved, and you continuously benefit from new capabilities.", image: "/images/benefits/benefit_sc_security_scale.png", points: ["Bi-annual automatic upgrades", "Customizations preserved", "Early access to new features", "Ongoing access to NetSuite innovations"] },
+    { title: "Continuous Platform Innovation", description: "Two automatic NetSuite upgrades per year — no re-implementation required, all your customizations are preserved, and you continuously benefit from new capabilities.", image: "/images/benefits/benefit_sc_security_scale.webp", points: ["Bi-annual automatic upgrades", "Customizations preserved", "Early access to new features", "Ongoing access to NetSuite innovations"] },
   ];
 
   return (

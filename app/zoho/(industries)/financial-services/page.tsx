@@ -124,31 +124,31 @@ const data: IndustryPageData = {
       title: "Regulatory Compliance",
       solution:
         "Zoho Books provides built-in compliance for IFRS, GAAP, GST, and local regulations — with automated rule updates and statutory reporting so your team stays compliant without manual effort.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Data Security & Privacy",
       solution:
         "Zoho delivers enterprise-grade cloud security with AES-256 encryption, role-based access controls, two-factor authentication, regular security audits, and 24/7 monitoring across all applications.",
-      image: "/images/challenges/security.png",
+      image: "/images/challenges/security.webp",
     },
     {
       title: "Legacy Systems & Integration Gaps",
       solution:
         "Zoho Flow and Zoho Creator integrate with existing banking, trading, and CRM systems via REST APIs — creating a unified data layer that eliminates silos and reduces manual data entry.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Risk Management Complexity",
       solution:
         "Zoho Analytics and Zoho Creator provide real-time risk dashboards, configurable approval workflows, and automated controls that help financial firms identify and mitigate risks proactively.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Real-Time Visibility & Forecasting",
       solution:
         "Zoho Analytics consolidates all financial data in real time, enabling accurate cash flow forecasting, scenario planning, and consolidated reporting across all entities and geographies.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
   ],
   pricingTiers: [

@@ -18,7 +18,7 @@ export default function ZohoFooter() {
                     <div className="lg:col-span-1">
                         <div className="mb-6">
                             {/* AGSuite Logo */}
-                            <Link href="/">
+                            <Link prefetch={false} href="/">
                                 <Image
                                     src="/images/logos/agsuite_logo.webp"
                                     alt="AGSuite Technologies"
@@ -88,27 +88,27 @@ export default function ZohoFooter() {
                         <h4 className="text-lg font-bold mb-4 text-orange-400">Zoho Services</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/zoho-implementation-and-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho-implementation-and-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Implementation
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho-integration" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Integration
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho-customization" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho-customization" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Customization
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho-support" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho-support" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Managed Support
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho-training-services" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho-training-services" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Zoho Training
                                 </Link>
                             </li>
@@ -120,27 +120,27 @@ export default function ZohoFooter() {
                         <h4 className="text-lg font-bold mb-4 text-orange-400">Company</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/zoho" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Home
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/about-us" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/about-us" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     About Us
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/netsuite" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/netsuite" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     NetSuite Solutions
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/careers" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/careers" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Careers
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/blogs" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/blogs" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Blog
                                 </Link>
                             </li>
@@ -152,32 +152,32 @@ export default function ZohoFooter() {
                         <h4 className="text-lg font-bold mb-4 text-orange-400">Industries</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/zoho/software-and-technology" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/software-and-technology" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Software & Technology
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/it-and-professional-services" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/it-and-professional-services" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     IT & Professional Services
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/wholesale-distribution" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/wholesale-distribution" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Wholesale Distribution
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/retail-and-e-commerce" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/retail-and-e-commerce" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Retail & E-Commerce
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/manufacturing" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/manufacturing" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Manufacturing
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/zoho/advertising-and-digital-marketing-agencies" className="text-gray-400 hover:text-white transition-colors text-sm">
+                                <Link prefetch={false} href="/zoho/advertising-and-digital-marketing-agencies" className="text-gray-400 hover:text-white transition-colors text-sm">
                                     Advertising & Marketing
                                 </Link>
                             </li>
@@ -192,15 +192,15 @@ export default function ZohoFooter() {
                             Copyright © {new Date().getFullYear()} AGSuite Technologies Pvt. Ltd. All rights reserved.
                         </p>
                         <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-500">
-                            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/privacy-policy" className="hover:text-white transition-colors">
                                 Privacy Policy
                             </Link>
                             <span className="hidden md:inline">|</span>
-                            <Link href="/terms-conditions" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/terms-conditions" className="hover:text-white transition-colors">
                                 Terms & Conditions
                             </Link>
                             <span className="hidden md:inline">|</span>
-                            <Link href="/cookie-policy" className="hover:text-white transition-colors">
+                            <Link prefetch={false} href="/cookie-policy" className="hover:text-white transition-colors">
                                 Cookie Policy
                             </Link>
                         </div>

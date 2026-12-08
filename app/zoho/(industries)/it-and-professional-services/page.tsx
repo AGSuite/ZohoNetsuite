@@ -18,12 +18,12 @@ const data: IndustryPageData = {
   heroTitle: "Maximize Billable Hours & Delivery with Zoho",
   heroDescription:
     "Streamline project accounting, automate resource allocation, and gain real-time visibility with the unified Zoho cloud suite built for modern IT service providers.",
-  heroImage: "/images/industries/it-services-main.png",
+  heroImage: "/images/industries/it-services-main.webp",
   heroCardTitle: "Project Profibilty",
   heroCardSub: "Tracking · Billing · Resources · Revenue",
   heroTopCardTitle: "Trusted by 700+ Agencies",
   heroTopCardSub: "Project-First · Cloud-Native · High-Scale",
-  introImage: "/images/industries/zoho_it_services_overview.png",
+  introImage: "/images/industries/zoho_it_services_overview.webp",
   introTitle: "Purpose-Built Zoho Tools for IT Services",
   introDescription:
     "IT service businesses face constant pressure — managing project timelines, tracking billable hours, and ensuring accurate revenue recognition. Zoho's ecosystem provides a single, unified system that connects your project delivery with your back-office finance.",
@@ -40,25 +40,25 @@ const data: IndustryPageData = {
       title: "Project Management & Tracking",
       description:
         "Manage project timelines, track milestones, and visualize progress using Zoho Projects — all integrated with your CRM and finance suites.",
-      image: "/images/people/zoho_project_mgmt.png",
+      image: "/images/people/zoho_project_mgmt.webp",
     },
     {
       title: "Automated Resource Allocation",
       description:
         "Ensure the right people are working on the right tasks with smart resource forecasting and workload management within Zoho Projects.",
-      image: "/images/people/zoho_resource_alloc.png",
+      image: "/images/people/zoho_resource_alloc.webp",
     },
     {
       title: "Time & Expense Tracking",
       description:
         "Capture every billable minute and expense on-the-go with Zoho's native mobile apps, ensuring zero revenue leakage.",
-      image: "/images/people/zoho_expense_finance_hero.png",
+      image: "/images/people/zoho_expense_finance_hero.webp",
     },
     {
       title: "Project-Wise Profitability",
       description:
         "Instantly see the profitability of every project with Zoho Books — providing detailed insights into material and labour costs.",
-      image: "/images/people/zoho_books_hero.png",
+      image: "/images/people/zoho_books_hero.webp",
     },
     {
       title: "Unified Client Management",
@@ -71,17 +71,17 @@ const data: IndustryPageData = {
     {
       title: "Project and Resource Management",
       description: "Comprehensive tools in Zoho Projects for task tracking and team collaboration.",
-      image: "/images/people/zoho_project_mgmt.png",
+      image: "/images/people/zoho_project_mgmt.webp",
     },
     {
       title: "Time and Expense Tracking",
       description: "Easily log time and expenses associated with projects for accurate billing.",
-      image: "/images/people/zoho_expense_hero.png",
+      image: "/images/people/zoho_expense_hero.webp",
     },
     {
       title: "Project Accounting",
       description: "Manage project budgets and track profitability in real-time with Zoho Books.",
-      image: "/images/people/zoho_books_hero.png",
+      image: "/images/people/zoho_books_hero.webp",
     },
     {
       title: "Customer Relationship Management (CRM)",
@@ -91,7 +91,7 @@ const data: IndustryPageData = {
     {
       title: "Financial Management",
       description: "Automate bookkeeping and gain real-time visibility into your agency's cash flow with Zoho Books.",
-      image: "/images/people/zoho_finance_plus_hero.png",
+      image: "/images/people/zoho_finance_plus_hero.webp",
     },
   ],
   challenges: [
@@ -105,13 +105,13 @@ const data: IndustryPageData = {
       title: "Poor Resource Visibility",
       solution:
         "Zoho's centralized resource management gives you a global view of team availability and skillsets across all your active projects.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Revenue Recognition Delays",
       solution:
         "Zoho Subscriptions and Books automate revenue recognition according to your project delivery cycles and contract terms.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "Complex Multi-Currency Projects",

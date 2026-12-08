@@ -51,7 +51,7 @@ export default function IndiaLocalizationClient() {
     {
       title: "Efficient GST Management",
       description: "Our platform automates GST compliance through customized configuration of location, vendor, customer, and HSN code details. It handles tax calculations and filing for GSTR1, 2, 3B filings, and identifies transaction types. Additionally, the platform also provides separate CGST and SGST accounts to streamline organizational tax management.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       rgb: "30,58,138"
     },
     {
@@ -105,13 +105,13 @@ export default function IndiaLocalizationClient() {
     {
       title: "Compliance Calendar and Reminders",
       description: "Stay compliant effortlessly with an integrated calendar that schedules key deadlines, providing timely reminders to avoid missed filings and penalties.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       rgb: "6,78,59"
     },
     {
       title: "Audit Related Reports",
       description: "Generate audit-ready reports with ease, ensuring accuracy and completeness in financial documentation, simplifying the audit process and fostering regulatory compliance.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       rgb: "120,53,15"
     },
   ];
@@ -120,25 +120,25 @@ export default function IndiaLocalizationClient() {
     {
       title: "Enhanced Compliance",
       description: "Automated GST, TDS, and TCS calculations ensure adherence to India’s tax regulations, minimizing compliance risks.",
-      image: "/images/modules/benefit_compliance.png",
+      image: "/images/modules/benefit_compliance.webp",
       points: ["100% GST Regulation compliance", "Real-time IRP integration", "Automated TDS/TCS calculation", "Minimize compliance risks"],
     },
     {
       title: "Streamlined Operations",
       description: "E-invoicing, e-way bill management, and vendor statements simplify transaction processing and reduce administrative workload.",
-      image: "/images/modules/benefit_operations.png",
+      image: "/images/modules/benefit_operations.webp",
       points: ["Automated e-invoicing", "E-way bill management", "Simplified vendor statements", "Reduced administrative workload"],
     },
     {
       title: "Accurate Reporting",
       description: "MSME reporting, audit-ready reports, and advanced tax features provide precise, real-time insights to support business decisions.",
-      image: "/images/modules/benefit_reporting.png",
+      image: "/images/modules/benefit_reporting.webp",
       points: ["MSME compliance reporting", "Audit-ready financial reports", "Real-time business insights", "Precise data tracking"],
     },
     {
       title: "Automated Reminders",
       description: "Compliance calendar and timely reminders help your team stay on top of regulatory deadlines without manual tracking.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       points: ["Integrated compliance calendar", "Automated deadline reminders", "Avoid missed filings", "No more manual tracking"],
     },
     {

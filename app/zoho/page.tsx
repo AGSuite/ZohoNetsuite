@@ -1,4 +1,4 @@
-import { getZohoPosts } from '../../sanity/lib/zohoFetch';
+import { getRecentZohoPosts } from '../../sanity/lib/zohoFetch';
 import { ZohoHero } from './components/ZohoHero';
 import ZohoPageClient from './components/ZohoPageClient';
 import { Metadata } from 'next';
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 export default async function ZohoPage() {
-  const blogs = await getZohoPosts();
+  const blogs = await getRecentZohoPosts();
 
   return (
     <div className="relative">

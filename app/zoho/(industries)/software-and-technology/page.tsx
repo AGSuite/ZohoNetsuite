@@ -19,12 +19,12 @@ const data: IndustryPageData = {
   heroTitle: "Accelerate SaaS Growth with Zoho",
   heroDescription:
     "Unify your sales, subscription billing, and customer support on a single cloud platform. Gain real-time visibility into MRR, Churn, and LTV to scale your tech business.",
-  heroImage: "/images/industries/zoho_software_tech_hero.png",
+  heroImage: "/images/industries/zoho_software_tech_hero.webp",
   heroCardTitle: "SaaS Ops Control",
   heroCardSub: "Sales · Subscriptions · Support · Metrics",
   heroTopCardTitle: "Trusted by 800+ Tech Firms",
   heroTopCardSub: "Cloud-Native · High-Scale · Global",
-  introImage: "/images/Services/zoho_success_architecture.png",
+  introImage: "/images/Services/zoho_success_architecture.webp",
   introTitle: "Purpose-Built Zoho Tools for SaaS Companies",
   introDescription:
     "Software companies face unique challenges — managing recurring revenue, tracking complex customer success metrics, and ensuring seamless lead-to-cash flows. Zoho's technology ecosystem provides a single, unified system that connects your product usage with your financial performance.",
@@ -47,37 +47,37 @@ const data: IndustryPageData = {
       title: "Real-time SaaS Dashboards",
       description:
         "Track MRR, ARR, Churn, and LTV in real-time with Zoho Analytics' built-in SaaS metrics engine.",
-      image: "/images/people/zoho_analytics_hero.png",
+      image: "/images/people/zoho_analytics_hero.webp",
     },
     {
       title: "Customer Success & Support",
       description:
         "Deliver world-class support and proactively manage customer health using Zoho Desk and Zoho CRM.",
-      image: "/images/people/zoho_people_benefit_operations.png",
+      image: "/images/people/zoho_people_benefit_operations.webp",
     },
     {
       title: "Automated Revenue Recognition",
       description:
         "Ensure compliance with ASC 606 and IFRS 15 using Zoho Books' automated revenue recognition features.",
-      image: "/images/people/zoho_books_hero.png",
+      image: "/images/people/zoho_books_hero.webp",
     },
     {
       title: "Global Multi-Currency Operations",
       description:
         "Support global customers with 160+ currency handling, automated FX revaluation, and multi-subsidiary consolidation within Zoho Finance Plus.",
-      image: "/images/people/zoho_finance_plus_hero.png",
+      image: "/images/people/zoho_finance_plus_hero.webp",
     },
   ],
   features: [
     {
       title: "Customized Solutions",
       description: "Tailored software and technology services to meet the unique needs and requirements of businesses.",
-      image: "/images/Services/zoho_low_code_hero.png",
+      image: "/images/Services/zoho_low_code_hero.webp",
     },
     {
       title: "Integration Features",
       description: "Ensuring smooth integration with existing systems and platforms to ensure compatibility and seamless operation",
-      image: "/images/people/zoho_flow_hero.png",
+      image: "/images/people/zoho_flow_hero.webp",
     },
     {
       title: "Cloud-Based Solutions",
@@ -87,12 +87,12 @@ const data: IndustryPageData = {
     {
       title: "Global Business Management",
       description: "Seamlessly manage multiple currencies and reporting as your business expands.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
     },
     {
       title: "Automated Support Workflows",
       description: "Optimize support ticket routing and resolution with Zoho Desk's intelligent automation.",
-      image: "/images/people/zoho_analytics_benefit_decisions.png",
+      image: "/images/people/zoho_analytics_benefit_decisions.webp",
     },
   ],
   challenges: [
@@ -106,19 +106,19 @@ const data: IndustryPageData = {
       title: "Poor SaaS Metric Visibility",
       solution:
         "Zoho Analytics provides a single source of truth for your critical growth metrics, from cohort analysis to funnel performance.",
-      image: "/images/challenges/profitability.png",
+      image: "/images/challenges/profitability.webp",
     },
     {
       title: "Disconnected CRM and ERP",
       solution:
         "Zoho One unifies your sales and finance data, ensuring that your books are always in sync with your sales pipeline.",
-      image: "/images/challenges/ecommerce-sync.png",
+      image: "/images/challenges/ecommerce-sync.webp",
     },
     {
       title: "Revenue Recognition Complexity",
       solution:
         "Zoho Books handles complex deferred revenue and recognition schedules automatically based on your contract terms.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
   ],
   pricingTiers: [

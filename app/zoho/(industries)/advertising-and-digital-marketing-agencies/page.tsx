@@ -19,7 +19,7 @@ const data: IndustryPageData = {
   heroTitle: "Scale Your Creative Agency with Zoho",
   heroDescription:
     "Unify project delivery, resource management, and client billing on a single cloud platform. Deliver high-impact campaigns while maintaining agency margins.",
-  heroImage: "/images/industries/zoho_marketing_hero.png",
+  heroImage: "/images/industries/zoho_marketing_hero.webp",
   heroCardTitle: "Agency Ops Control",
   heroCardSub: "Projects · Resources · Billing · Analytics",
   heroTopCardTitle: "Trusted by 500+ Agencies",
@@ -72,17 +72,17 @@ const data: IndustryPageData = {
     {
       title: "Campaign & Project Execution",
       description: "Coordinate multi-channel campaign rollouts, track creative deliverables, and collaborate across teams using Zoho Projects.",
-      image: "/images/people/zoho_project_mgmt.png",
+      image: "/images/people/zoho_project_mgmt.webp",
     },
     {
       title: "Resource Allocation & Utilization",
       description: "Map designers, copywriters, and media buyers to projects based on real-time availability and skillsets.",
-      image: "/images/people/zoho_resource_alloc.png",
+      image: "/images/people/zoho_resource_alloc.webp",
     },
     {
       title: "Retainer & Milestone Billing",
       description: "Automate invoicing, track billable hours, and manage media buying or creative expenses using Zoho Books.",
-      image: "/images/people/zoho_books_hero.png",
+      image: "/images/people/zoho_books_hero.webp",
     },
     {
       title: "Pitch & Client Relationship Management",
@@ -92,7 +92,7 @@ const data: IndustryPageData = {
     {
       title: "Campaign ROI & Analytics",
       description: "Consolidate campaign metrics from Google Ads and social media alongside agency financial data using Zoho Analytics.",
-      image: "/images/people/zoho_analytics_benefit_visibility.png",
+      image: "/images/people/zoho_analytics_benefit_visibility.webp",
     },
   ],
   challenges: [
@@ -100,13 +100,13 @@ const data: IndustryPageData = {
       title: "Inaccurate Job Costing",
       solution:
         "Zoho Books and Projects track external vendor spend, media buy costs, and internal creative hours per campaign to ensure real-time profitability reporting.",
-      image: "/images/challenges/revenue-leakage.png",
+      image: "/images/challenges/revenue-leakage.webp",
     },
     {
       title: "Poor Resource Visibility",
       solution:
         "Zoho's centralized resource utilization dashboards offer a global view of creative availability, reducing bench time and designer burnout.",
-      image: "/images/challenges/resource-visibility.png",
+      image: "/images/challenges/resource-visibility.webp",
     },
     {
       title: "Manual Billing Delays",
@@ -118,7 +118,7 @@ const data: IndustryPageData = {
       title: "Disconnected Client Portals",
       solution:
         "A secure client portal within Zoho Projects lets clients review copy, approve graphic designs, track milestones, and view invoices in one hub.",
-      image: "/images/challenges/siloed-communication.png",
+      image: "/images/challenges/siloed-communication.webp",
     },
   ],
   pricingTiers: [

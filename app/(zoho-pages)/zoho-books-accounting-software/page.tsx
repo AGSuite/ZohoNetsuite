@@ -104,7 +104,7 @@ export default function ZohoBooksPage() {
     {
       title: "Recurring Transactions",
       description: "Automate your billing and payments for regular clients, saving you hours of manual work every month.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -178,7 +178,7 @@ export default function ZohoBooksPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_books_hero.png"
+      heroImage="/images/people/zoho_books_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-books.webp"
       heroCard1={{
         title: "GST & Tax Compliant",

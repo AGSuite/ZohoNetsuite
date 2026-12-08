@@ -106,19 +106,19 @@ const data: IndustryPageData = {
       title: "Disconnected OSS/BSS and CRM",
       solution:
         "Zoho One unifies your network operations and customer data, ensuring that your billing is always in sync with your service provisioning.",
-      image: "/images/challenges/data-silos.png",
+      image: "/images/challenges/data-silos.webp",
     },
     {
       title: "Revenue Recognition for Bundled Plans",
       solution:
         "Zoho Books handles complex bundled revenue and recognition schedules automatically based on your service terms.",
-      image: "/images/challenges/compliance.png",
+      image: "/images/challenges/compliance.webp",
     },
     {
       title: "High-Volume Transaction Processing",
       solution:
         "Zoho's cloud-native architecture scales automatically to handle millions of transactions and billing events every month.",
-      image: "/images/challenges/peak-season.png",
+      image: "/images/challenges/peak-season.webp",
     },
   ],
   pricingTiers: [

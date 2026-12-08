@@ -34,7 +34,7 @@ export default function ZohoServicePage() {
     {
       title: "Intelligent Automation",
       description: "Automate repetitive tasks like ticket assignment, escalations, and status updates.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -48,7 +48,7 @@ export default function ZohoServicePage() {
     {
       title: "Service Analytics",
       description: "Track team performance and customer satisfaction with deep-dive analytics and real-time reports.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     }

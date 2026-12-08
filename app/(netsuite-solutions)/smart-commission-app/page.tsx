@@ -34,15 +34,15 @@ export default function SmartCommissionPage() {
 
   const modules = [
     { title: "Multi-Tier Plans", description: "Build unlimited commission plan types — flat, tiered, split, residual — for every sales role.", image: "/images/modules/sc_multi_tier_plans.png", color: "#1e3a8a", rgb: "30,58,138" },
-    { title: "Real-Time Calculations", description: "Commissions calculated instantly as sales close — no waiting for month-end batch runs.", image: "/images/modules/intelligent_automation.png", color: "#065f46", rgb: "6,95,70" },
+    { title: "Real-Time Calculations", description: "Commissions calculated instantly as sales close — no waiting for month-end batch runs.", image: "/images/modules/intelligent_automation.webp", color: "#065f46", rgb: "6,95,70" },
     { title: "Quota Management", description: "Set, track, and report on individual and team quotas with live attainment dashboards.", image: "/images/modules/budgeting_planning_custom.png", color: "#7c2d12", rgb: "124,45,18" },
     { title: "Manager Approvals", description: "Route commission statements for manager review and approval before payout processing.", image: "/images/modules/sc_manager_approvals.png", color: "#4c1d95", rgb: "76,29,149" },
     { title: "Rep Self-Service", description: "Give every sales rep a personal portal to track their earnings, quota, and pipeline impact.", image: "/images/modules/sc_rep_self_service.png", color: "#0c4a6e", rgb: "12,74,110" },
-    { title: "ERP Integration", description: "Commission data flows directly from NetSuite sales orders — no manual imports or exports.", image: "/images/modules/general_ledger_custom.png", color: "#713f12", rgb: "113,63,18" },
+    { title: "ERP Integration", description: "Commission data flows directly from NetSuite sales orders — no manual imports or exports.", image: "/images/modules/general_ledger_custom.webp", color: "#713f12", rgb: "113,63,18" },
     { title: "Retroactive Adjustments", description: "Easily handle returns, contract amendments, and adjustments with full audit trail.", image: "/images/modules/revenue_recognition_custom.png", color: "#134e4a", rgb: "19,78,74" },
     { title: "Analytics & Reporting", description: "Built-in dashboards show plan performance, payout trends, and top-earner rankings.", image: "/images/modules/financial_reporting_custom.png", color: "#831843", rgb: "131,24,67" },
     { title: "Split Commissions", description: "Handle overlapping territories, team splits, and channel partner commissions automatically.", image: "/images/modules/sc_split_commissions.png", color: "#1e3a8a", rgb: "30,58,138" },
-    { title: "Clawbacks & Holds", description: "Automatically claw back commissions on cancelled deals or non-payments based on your rules.", image: "/images/modules/audit_reports.png", color: "#064e3b", rgb: "6,78,59" },
+    { title: "Clawbacks & Holds", description: "Automatically claw back commissions on cancelled deals or non-payments based on your rules.", image: "/images/modules/audit_reports.webp", color: "#064e3b", rgb: "6,78,59" },
     { title: "Multi-Currency", description: "Pay reps in their local currency with automatic exchange rate application at the payout date.", image: "/images/modules/gbm_multi_currency.png", color: "#78350f", rgb: "120,53,15" },
     { title: "Payroll Export", description: "One-click export of finalized commission amounts to your payroll or HR system of choice.", image: "/images/modules/gbm_payroll_integration.png", color: "#3b0764", rgb: "59,7,100" },
   ];

@@ -161,11 +161,11 @@ export default function SolutionPageTemplate({
               </p>
 
               <div className="mt-10 flex flex-wrap gap-4">
-                <Link href={cta.primaryBtnHref} className={`px-8 py-4 ${isNetSuite ? 'bg-blue-600 hover:bg-blue-700 shadow-blue-900/40' : 'bg-red-600 hover:bg-red-700 shadow-red-900/40'} text-white font-bold rounded-2xl transition shadow-xl`}>
+                <Link prefetch={false} href={cta.primaryBtnHref} className={`px-8 py-4 ${isNetSuite ? 'bg-blue-600 hover:bg-blue-700 shadow-blue-900/40' : 'bg-red-600 hover:bg-red-700 shadow-red-900/40'} text-white font-bold rounded-2xl transition shadow-xl`}>
                   {cta.primaryBtnText}
                 </Link>
                 {cta.secondaryBtnText && (
-                  <Link href={cta.secondaryBtnHref || "#"} className="px-8 py-4 bg-white/5 text-white font-bold rounded-2xl hover:bg-white/10 transition backdrop-blur-md border border-white/10">
+                  <Link prefetch={false} href={cta.secondaryBtnHref || "#"} className="px-8 py-4 bg-white/5 text-white font-bold rounded-2xl hover:bg-white/10 transition backdrop-blur-md border border-white/10">
                     {cta.secondaryBtnText}
                   </Link>
                 )}
@@ -257,7 +257,7 @@ export default function SolutionPageTemplate({
                 )}
                 {intro.linkText && intro.linkHref && (
                   <div className="pt-4">
-                    <Link href={intro.linkHref} className={`inline-flex items-center gap-2 ${isNetSuite ? 'text-blue-600' : 'text-red-600'} font-bold hover:gap-4 transition-all uppercase tracking-widest text-sm`}>
+                    <Link prefetch={false} href={intro.linkHref} className={`inline-flex items-center gap-2 ${isNetSuite ? 'text-blue-600' : 'text-red-600'} font-bold hover:gap-4 transition-all uppercase tracking-widest text-sm`}>
                       {intro.linkText} <ArrowRight size={18} />
                     </Link>
                   </div>
@@ -341,7 +341,7 @@ export default function SolutionPageTemplate({
                   <p className="text-gray-600 leading-relaxed mb-6 italic text-sm">
                     {item.description}
                   </p>
-                  <Link href={item.href} className={`font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all text-sm ${isNetSuite ? 'text-blue-600' : 'text-red-600'}`}>
+                  <Link prefetch={false} href={item.href} className={`font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all text-sm ${isNetSuite ? 'text-blue-600' : 'text-red-600'}`}>
                     Learn More <ArrowRight size={16} />
                   </Link>
                 </motion.div>
@@ -403,7 +403,7 @@ export default function SolutionPageTemplate({
                   </div>
 
                   {feature.linkHref && (
-                    <Link href={feature.linkHref} className={`mt-8 inline-flex items-center gap-2 ${isNetSuite ? 'text-blue-400 hover:text-blue-300' : 'text-red-400 hover:text-red-300'} font-bold transition group/link`}>
+                    <Link prefetch={false} href={feature.linkHref} className={`mt-8 inline-flex items-center gap-2 ${isNetSuite ? 'text-blue-400 hover:text-blue-300' : 'text-red-400 hover:text-red-300'} font-bold transition group/link`}>
                       Learn more
                       <svg className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -577,11 +577,11 @@ export default function SolutionPageTemplate({
             </h2>
 
             <div className="flex flex-wrap justify-center gap-6 relative z-10">
-              <Link href={cta.primaryBtnHref} className={`px-10 py-4 ${isNetSuite ? 'bg-blue-600 hover:bg-blue-700' : 'bg-red-600 hover:bg-red-700'} text-white font-bold rounded-2xl transition shadow-xl`}>
+              <Link prefetch={false} href={cta.primaryBtnHref} className={`px-10 py-4 ${isNetSuite ? 'bg-blue-600 hover:bg-blue-700' : 'bg-red-600 hover:bg-red-700'} text-white font-bold rounded-2xl transition shadow-xl`}>
                 {cta.primaryBtnText}
               </Link>
               {cta.secondaryBtnText && (
-                <Link href={cta.secondaryBtnHref || "#"} className="px-10 py-4 bg-white/10 text-white font-bold rounded-2xl hover:bg-white/20 transition backdrop-blur-md border border-white/10">
+                <Link prefetch={false} href={cta.secondaryBtnHref || "#"} className="px-10 py-4 bg-white/10 text-white font-bold rounded-2xl hover:bg-white/20 transition backdrop-blur-md border border-white/10">
                   {cta.secondaryBtnText}
                 </Link>
               )}

@@ -48,7 +48,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Resume Parsing",
       description: "Automatically extract candidate data from resumes and populate your database with searchable profiles.",
-      image: "/images/modules/compliance_calendar.png",
+      image: "/images/modules/compliance_calendar.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -62,7 +62,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Candidate Assessments",
       description: "Integrate with top assessment platforms to evaluate candidate skills before the first interview.",
-      image: "/images/modules/intelligent_automation.png",
+      image: "/images/modules/intelligent_automation.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -83,35 +83,35 @@ export default function ZohoRecruitPage() {
     {
       title: "Offer Customization",
       description: "Generate professional offer letters, manage approvals, and track e-signatures within the platform.",
-      image: "/images/modules/general_ledger_custom.png",
+      image: "/images/modules/general_ledger_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Advanced Analytics",
       description: "Track hiring metrics, sourcing ROI, and recruiter performance with customizable dashboards.",
-      image: "/images/modules/analytics_visual_analysis.png",
+      image: "/images/modules/analytics_visual_analysis.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Mobile App for Hiring",
       description: "Review resumes, schedule interviews, and provide feedback on-the-go with native mobile apps.",
-      image: "/images/modules/analytics_mobile_bi.png",
+      image: "/images/modules/analytics_mobile_bi.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Candidate Portal",
       description: "Provide a branded, professional experience for candidates to track their own application status.",
-      image: "/images/modules/real_time_visibility.png",
+      image: "/images/modules/real_time_visibility.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Referral Management",
       description: "Incentivize your current employees to refer top talent with an integrated referral portal.",
-      image: "/images/modules/audit_reports.png",
+      image: "/images/modules/audit_reports.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Streamlined Hiring Process",
       description: "Zoho Recruit unifies all your hiring tools into one platform, from job posting to candidate onboarding.",
-      image: "/images/people/zoho_recruit_benefit_process.png",
+      image: "/images/people/zoho_recruit_benefit_process.webp",
       points: [
         "Automated candidate tracking pipeline",
         "Centralized candidate database",
