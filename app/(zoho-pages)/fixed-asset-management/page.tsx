@@ -35,6 +35,7 @@ import {
   Sliders,
 } from "lucide-react";
 import { FAQ } from "@/app/components/home/FAQ";
+import { zohoProductSignupLinks } from "@/app/zoho/data/zohoProductSignupLinks";
 import dynamic from 'next/dynamic';
 const FooterContactForm = dynamic(() => import('@/app/components/shared/FooterContactForm'), { ssr: false });
 
@@ -790,10 +791,12 @@ export default function FixedAssetManagementPage() {
 
               <motion.div initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}>
                 <Link
-                  href="#contact-form"
+                  href={zohoProductSignupLinks.Creator}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 px-8 py-4 text-base font-semibold rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:scale-105"
                 >
-                  Get in Touch
+                  Sign in to Zoho Creator
                   <motion.span
                     animate={{ x: [0, 6, 0] }}
                     transition={{ duration: 1.2, repeat: Infinity, ease: "easeInOut" }}

@@ -34,6 +34,7 @@ const FooterContactForm = dynamic(() => import('@/app/components/shared/FooterCo
 const FAQ = dynamic(() => import("@/app/components/home/FAQ").then((mod) => mod.FAQ), { ssr: true });
 const ZohoServicesCards = dynamic(() => import("../ZohoServicesCards"), { ssr: true });
 import { getZohoProductFaqs } from "@/app/zoho/data/zohoProductFaqs";
+import { getZohoProductSignupLink } from "@/app/zoho/data/zohoProductSignupLinks";
 
 function Counter({ value }: { value: number }) {
   const { ref, inView } = useInView({ triggerOnce: false, threshold: 0.1 });
@@ -141,6 +142,7 @@ export default function ZohoSolutionTemplate({
   const [activeBenefit, setActiveBenefit] = useState(0);
 
   const productFaqs = getZohoProductFaqs(title);
+  const productSignup = getZohoProductSignupLink(title);
 
   return (
     <div className="min-h-screen selection:bg-blue-900 selection:text-white bg-white">
@@ -213,10 +215,12 @@ export default function ZohoSolutionTemplate({
 
               <div>
                 <Link
-                  href="#contact-form"
+                  href={productSignup.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 px-7 py-3.5 sm:px-9 sm:py-4 text-sm sm:text-base font-medium rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105"
                 >
-                  Get Started
+                  Sign in to Zoho {productSignup.name}
                   <span className="flex items-center">
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" />
                   </span>

@@ -293,7 +293,12 @@ export default function ZohoSolutionsClient({
                 Comprehensive Zoho solutions tailored to your unique business needs. From core CRM to advanced analytics and automation — scale with confidence on the world&apos;s most versatile cloud business suite.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}>
-                <Link href={heroCtaHref} className="inline-flex items-center gap-3 px-7 py-3.5 sm:px-9 sm:py-4 text-sm sm:text-base font-medium rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:scale-105">
+                <Link
+                  href={heroCtaHref}
+                  target={heroCtaHref.startsWith("http") ? "_blank" : undefined}
+                  rel={heroCtaHref.startsWith("http") ? "noopener noreferrer" : undefined}
+                  className="inline-flex items-center gap-3 px-7 py-3.5 sm:px-9 sm:py-4 text-sm sm:text-base font-medium rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:scale-105"
+                >
                   {heroCtaLabel} <motion.span animate={{ x: [0, 6, 0] }} transition={{ duration: 1.2, repeat: Infinity }}><ArrowRight className="w-4 h-4" /></motion.span>
                 </Link>
               </motion.div>
