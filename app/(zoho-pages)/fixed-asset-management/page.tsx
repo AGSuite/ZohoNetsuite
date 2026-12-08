@@ -796,7 +796,7 @@ export default function FixedAssetManagementPage() {
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 px-8 py-4 text-base font-semibold rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:scale-105"
                 >
-                  Sign in to Zoho Creator
+                  Sign up for Zoho Creator
                   <motion.span
                     animate={{ x: [0, 6, 0] }}
                     transition={{ duration: 1.2, repeat: Infinity, ease: "easeInOut" }}

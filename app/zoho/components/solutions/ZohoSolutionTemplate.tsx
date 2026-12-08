@@ -220,7 +220,7 @@ export default function ZohoSolutionTemplate({
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-3 px-7 py-3.5 sm:px-9 sm:py-4 text-sm sm:text-base font-medium rounded-full bg-white text-gray-900 hover:bg-gray-100 transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105"
                 >
-                  Sign in to Zoho {productSignup.name}
+                  Sign up for Zoho {productSignup.name}
                   <span className="flex items-center">
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" />
                   </span>

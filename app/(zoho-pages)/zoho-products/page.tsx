@@ -9,7 +9,7 @@ const ZohoSolutionsClient = dynamic(() => import('@/app/zoho/solutions/component
 export default function ZohoProductsPage() {
   return (
     <ZohoSolutionsClient
-      heroCtaLabel="Sign in to Zoho Products"
+      heroCtaLabel="Sign up for Zoho Products"
       heroCtaHref={ZOHO_ALL_PRODUCTS_SIGNUP_URL}
     />
   );
