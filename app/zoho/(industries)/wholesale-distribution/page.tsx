@@ -92,7 +92,7 @@ const data: IndustryPageData = {
     {
       title: "Multi-Channel Sales Sync",
       description: "Sync your bulk distribution orders, sales reps, and retail e-commerce channels with a single, central ledger using Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
   ],
   challenges: [
@@ -186,7 +186,6 @@ const data: IndustryPageData = {
 export default function ZohoWholesalePage() {
   return <ZohoIndustryTemplate data={data} />;
 }
-
 
 
 

@@ -54,14 +54,14 @@ export default function ZohoProjectsPage() {
     {
       title: "Resource Management",
       description: "Balance workloads and optimize team capacity with visual resource utilization charts and heatmaps.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
     {
       title: "Collaborative Feed",
       description: "Keep the conversation flowing with real-time updates, @mentions, and discussions centered around project work.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -110,7 +110,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Client Collaboration",
       description: "Invite clients to specific projects for better transparency, feedback, and project alignment.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

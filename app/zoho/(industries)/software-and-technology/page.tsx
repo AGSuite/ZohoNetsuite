@@ -41,7 +41,7 @@ const data: IndustryPageData = {
       title: "Subscription Lifecycle Management",
       description:
         "Manage the entire customer lifecycle — from trial to upgrade to renewal — using Zoho Subscriptions and Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
     {
       title: "Real-time SaaS Dashboards",
@@ -100,7 +100,7 @@ const data: IndustryPageData = {
       title: "Manual Subscription Billing",
       solution:
         "Zoho Subscriptions automates your recurring billing, proration, and dunning management — eliminating manual spreadsheet work.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Poor SaaS Metric Visibility",

@@ -90,7 +90,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Marketing Planner",
       description: "Plan and coordinate all your marketing efforts with a centralized calendar and shared team task boards.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },

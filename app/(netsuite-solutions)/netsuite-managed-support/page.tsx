@@ -132,7 +132,7 @@ export default function ManagedServicesPage() {
       title: "SLA-Backed Support Desk",
       description:
         "A dedicated NetSuite support team handling incidents, questions, and change requests via a structured ticketing system with defined response and resolution SLAs.",
-      image: "/images/Services/ns_ai_managed_services.png",
+      image: "/images/Services/ns_ai_managed_services.webp",
       color: "#0e7490",
       rgb: "14,116,144",
       Icon: Headphones,

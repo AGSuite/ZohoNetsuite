@@ -97,7 +97,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Reduced IT Burden",
       description: "Let our experts handle the day-to-day management of your Zoho environment, freeing up your internal IT team for other strategic initiatives.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       points: [
         "Focus on core business",
         "No internal Zoho expertise needed",

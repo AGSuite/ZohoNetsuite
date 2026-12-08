@@ -97,7 +97,7 @@ export default function ZohoMailPage() {
     {
       title: "Custom Domain Support",
       description: "Build brand trust with custom domain email addresses for everyone in your organization.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

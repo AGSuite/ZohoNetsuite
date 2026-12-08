@@ -45,7 +45,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Live Chat Engagement",
       description: "Initiate conversations with prospects at the perfect moment based on their behavior and interest level.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

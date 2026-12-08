@@ -73,7 +73,7 @@ export default function SuiteProjectProPage() {
       title: "Portfolio Management",
       description:
         "Manage multiple projects and programs across your organization with full portfolio-level visibility.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#3b5299",
       rgb: "40,65,145",
     },
@@ -81,7 +81,7 @@ export default function SuiteProjectProPage() {
       title: "Global Resource Management",
       description:
         "Optimize resources across global teams with AI-powered insights, skills matching, and real-time utilization.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#8b3a6a",
       rgb: "125,42,88",
     },

@@ -113,7 +113,7 @@ const data: IndustryPageData = {
       title: "Slow Error-Prone Client Invoicing",
       description:
         "NetSuite automates invoice generation from approved timesheets and milestones, reducing billing cycles from days to hours and virtually eliminating billing errors.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "No Client or Service Profitability Visibility",

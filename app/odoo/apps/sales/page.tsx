@@ -64,7 +64,7 @@ const benefits = [
     title: "Faster quote-to-order cycles",
     description: "Help sales teams move from customer requirements to an approved order through a structured, repeatable process.",
     points: ["Reusable quotation templates", "Digital customer acceptance", "Clear order conversion", "Fewer manual steps"],
-    image: "/images/odoo/odoo-growth-dashboard.png",
+    image: "/images/odoo/odoo-growth-dashboard.webp",
   },
   {
     title: "More consistent commercial control",

@@ -131,13 +131,13 @@ const data: IndustryPageData = {
       title: "Paper-Based Operations",
       description:
         "Manual warehouse processing is slow and error-prone. NetSuite WMS digitizes all warehouse tasks via mobile scanning.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Fragmented Supply Chain Data",
       description:
         "Lack of real-time insights into supplier performance impacts reliability. NetSuite provides vendor scorecards and global visibility.",
-      image: "/images/challenges/supply-chain.png",
+      image: "/images/challenges/supply-chain.webp",
     },
   ],
   pricingTiers: [

@@ -619,22 +619,22 @@ export default function LifeAtAGSuite() {
             transition={{ repeat: Infinity, ease: "linear", duration: 40 }}
           >
             {[
-              "/images/celebrations/1.png",
-              "/images/celebrations/2.png",
-              "/images/celebrations/3.png",
-              "/images/celebrations/4.png",
-              "/images/celebrations/5.png",
-              "/images/celebrations/6.png",
-              "/images/celebrations/7.png",
-              "/images/celebrations/diwali_collage_1.png",
-              "/images/celebrations/1.png",
-              "/images/celebrations/2.png",
-              "/images/celebrations/3.png",
-              "/images/celebrations/4.png",
-              "/images/celebrations/5.png",
-              "/images/celebrations/6.png",
-              "/images/celebrations/7.png",
-              "/images/celebrations/diwali_collage_1.png",
+              "/images/celebrations/1.webp",
+              "/images/celebrations/2.webp",
+              "/images/celebrations/3.webp",
+              "/images/celebrations/4.webp",
+              "/images/celebrations/5.webp",
+              "/images/celebrations/6.webp",
+              "/images/celebrations/7.webp",
+              "/images/celebrations/diwali_collage_1.webp",
+              "/images/celebrations/1.webp",
+              "/images/celebrations/2.webp",
+              "/images/celebrations/3.webp",
+              "/images/celebrations/4.webp",
+              "/images/celebrations/5.webp",
+              "/images/celebrations/6.webp",
+              "/images/celebrations/7.webp",
+              "/images/celebrations/diwali_collage_1.webp",
             ].map((src, i) => (
               <div key={i} className="relative h-72 md:h-80 w-[450px] rounded-3xl overflow-hidden shrink-0 shadow-xl">
                 <Image

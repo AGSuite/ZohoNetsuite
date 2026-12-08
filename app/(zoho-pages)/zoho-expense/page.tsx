@@ -54,7 +54,7 @@ export default function ZohoExpensePage() {
     {
       title: "Travel Management",
       description: "Request travels, book flights and hotels, and manage entire trip itineraries within the application workflow.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -89,7 +89,7 @@ export default function ZohoExpensePage() {
     {
       title: "Mileage Tracking",
       description: "Track trip miles accurately with GPS, Map integration, or odometer readings for precise fuel reimbursements.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },

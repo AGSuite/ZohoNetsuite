@@ -82,7 +82,7 @@ export default function ZohoFsmPage() {
     {
       title: "Customer Portal",
       description: "Allow your customers to book appointments, track technicians, and view history from a branded landing page.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },

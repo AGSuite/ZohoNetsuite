@@ -49,7 +49,7 @@ export default function SuiteSuccessPage() {
   const modules = [
     { title: "Build", description: "Establish a solid foundation with core ERP, CRM, and financials tailored to your industry from day one.", image: "/images/modules/general_ledger_custom.png", color: "#1e6fa8", rgb: "30,111,168" },
     { title: "Engage", description: "Add ecommerce, customer portals, and marketing automation to grow your reach and revenue.", image: "/images/modules/marketing_automation.png", color: "#3b5299", rgb: "59,82,153" },
-    { title: "Consume", description: "Expand functionality with project management, warehouse, and industry-specific capabilities.", image: "/images/modules/warehouse_management.png", color: "#1a7a55", rgb: "26,122,85" },
+    { title: "Consume", description: "Expand functionality with project management, warehouse, and industry-specific capabilities.", image: "/images/modules/warehouse_management.webp", color: "#1a7a55", rgb: "26,122,85" },
     { title: "Optimize", description: "Leverage advanced analytics, AI insights, and business intelligence for smarter decisions.", image: "/images/modules/financial_reporting_custom.png", color: "#7b3a8a", rgb: "123,58,138" },
     { title: "Dominate", description: "Innovate and disrupt your market with a future-proof, continuously updated cloud platform.", image: "/images/netsuiteimages/ns_digital_transformation.png", color: "#a05a18", rgb: "160,90,24" },
     { title: "Quick Implementation", description: "Pre-configured industry setups drastically reduce time-to-value and implementation risk.", image: "/images/netsuiteimages/ns_automation_dash.png", color: "#4a3a8a", rgb: "74,58,138" },

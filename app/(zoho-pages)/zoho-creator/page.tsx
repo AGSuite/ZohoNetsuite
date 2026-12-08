@@ -55,7 +55,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Deep Data Integration",
       description: "Connect your custom apps with over 600+ third-party tools and services through pre-built connectors.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },

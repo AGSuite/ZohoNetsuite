@@ -77,7 +77,7 @@ export default function ZohoOnePage() {
     {
       title: "Collaboration Tools",
       description: "Enable teams to communicate with chat, email, and meetings built into the platform.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -204,7 +204,6 @@ export default function ZohoOnePage() {
     />
   );
 }
-
 
 
 

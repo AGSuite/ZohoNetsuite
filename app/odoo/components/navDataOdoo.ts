@@ -213,7 +213,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Bring sales, finance, operations, service, and people together with Odoo.",
       href: sectionLink.apps,
       cta: "Explore Odoo apps",
-      image: "/images/odoo/odoo-growth-dashboard.png",
+      image: "/images/odoo/odoo-growth-dashboard.webp",
     },
   },
   {

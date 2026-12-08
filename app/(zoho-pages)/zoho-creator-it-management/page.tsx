@@ -41,7 +41,7 @@ export default function ZohoCreatorITManagementPage() {
     {
       title: "Incident Tracking",
       description: "Create specialized help desk and incident management tools tailored to your specific IT workflows.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

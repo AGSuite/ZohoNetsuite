@@ -43,7 +43,7 @@ export default function ZohoFlowPage() {
     {
       title: "App Connectivity",
       description: "Connect Zoho Flow with over 800+ popular apps like Slack, Shopify, Mailchimp, and Trello.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -92,7 +92,7 @@ export default function ZohoFlowPage() {
     {
       title: "Team Collaboration",
       description: "Work with your team on shared workflows and manage access with role-based permissions.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },

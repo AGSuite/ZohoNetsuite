@@ -72,7 +72,7 @@ const data: IndustryPageData = {
     {
       title: "Ad Sales & Campaign Management",
       description: "Manage direct and programmatic advertising pipelines, track ad inventory, and report campaign performance using Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
     {
       title: "Subscription & Circulation Management",
@@ -106,7 +106,7 @@ const data: IndustryPageData = {
       title: "Manual Royalty Management",
       solution:
         "Automate complex royalty calculations and payments for authors, creators, and partners using Zoho Creator custom modules.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Poor Subscription Analytics",

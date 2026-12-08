@@ -84,7 +84,7 @@ export default function PlanningPage() {
     {
       title: "Workforce Planning",
       description: "Simplify workforce planning, headcount, salary and compensation planning by aligning organizational needs with workforce priorities to ensure objectives are met.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#4a3a8a",
       rgb: "74,58,138"
     },

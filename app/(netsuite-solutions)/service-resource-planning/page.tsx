@@ -77,7 +77,7 @@ export default function NetSuiteSRPPage() {
       title: "Resource Management",
       description:
         "Optimize utilization by assigning the right people to the right projects based on skills and availability.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#3b5299",
       rgb: "40,65,145",
     },

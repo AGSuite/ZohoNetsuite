@@ -137,7 +137,7 @@ const data: IndustryPageData = {
       title: "Manual Billing Errors",
       description:
         "Manually compiling timesheets for billing is slow and error-prone. NetSuite automates the entire invoice generation process from approved time.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Spreadsheet-Based Tracking",

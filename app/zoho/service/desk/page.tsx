@@ -34,14 +34,14 @@ export default function ZohoDeskServicePage() {
     {
       title: "Guided Conversations",
       description: "Equip your agents with response suggestions and AI-powered help during live chats.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Advanced Knowledge Base",
       description: "Create an extensive help center that answers customer questions before they reach out.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },

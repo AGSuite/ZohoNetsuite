@@ -87,7 +87,7 @@ const data: IndustryPageData = {
     {
       title: "Pitch & Client Relationship Management",
       description: "Manage pitches, retainer proposals, and client communications seamlessly from onboarding to project delivery with Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
     {
       title: "Campaign ROI & Analytics",
@@ -112,7 +112,7 @@ const data: IndustryPageData = {
       title: "Manual Billing Delays",
       solution:
         "Zoho Books automates client billing by compiling timesheets and expenses into clean milestone invoices, speeding up agency cash flow.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Disconnected Client Portals",

@@ -176,7 +176,7 @@ const data: IndustryPageData = {
         "Increasing instances of digital fraud, AML requirements, and identity threats require advanced monitoring and automated detection systems.",
       solution:
         "NetSuite's audit trail, role-based access controls, and workflow-based approval processes create a robust internal control environment that reduces fraud risk and supports AML compliance.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
   ],
   pricingIntro:

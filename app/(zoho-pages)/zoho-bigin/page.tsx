@@ -62,7 +62,7 @@ export default function ZohoBiginPage() {
     {
       title: "Built-in Telephony",
       description: "Make and receive calls directly within your CRM, with automatic logging and recording features.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -97,14 +97,14 @@ export default function ZohoBiginPage() {
     {
       title: "Web Forms",
       description: "Capture leads directly from your website and funnel them automatically into your Bigin pipeline.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Team Collaboration",
       description: "Work together with your small team, share notes, and delegate tasks to move deals forward faster.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },

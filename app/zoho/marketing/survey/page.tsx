@@ -27,14 +27,14 @@ export default function ZohoSurveyPage() {
     {
       title: "Survey Creator",
       description: "Build custom surveys with a variety of question types and logical branching.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Multi-Channel Distribution",
       description: "Share surveys via email, social media, QR codes, or embed them on your website.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },

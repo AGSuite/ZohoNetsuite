@@ -152,7 +152,7 @@ const data: IndustryPageData = {
       title: "Supply Chain Volatility",
       description:
         "Fragmented supply chain visibility leads to production delays. NetSuite provides global visibility into vendor performance and lead times.",
-      image: "/images/challenges/supply-chain.png",
+      image: "/images/challenges/supply-chain.webp",
     },
     {
       title: "Manual Compliance Reporting",

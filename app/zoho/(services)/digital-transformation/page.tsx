@@ -34,7 +34,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "ERP Modernization",
       description:
         "Replace siloed legacy ERPs or spreadsheets with Zoho's unified cloud-native platform — eliminating data silos and manual reconciliations.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#1e3a8a",
       rgb: "14,50,130",
       Icon: Database,
@@ -115,7 +115,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Change Management",
       description:
         "Ensure lasting adoption with user training, executive workshops, and structured hypercare post go-live on the Zoho platform.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#7f1d1d",
       rgb: "127,29,29",
       Icon: Users,
@@ -157,7 +157,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Unified Business Cloud",
       description:
         "Eliminate silos by connecting finance, supply chain, and CRM in a single source of truth — giving teams real-time visibility.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       points: [
         "One platform (Zoho One) suite",
         "Automated cross-app data flow",
@@ -259,7 +259,7 @@ export default function ZohoDigitalTransformationPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/zohoimages/zoho-digital-transformation-latest-logo.png"
+      heroImage="/images/zohoimages/zoho-digital-transformation-latest-logo.webp"
       introImage="/images/Services/zoho_digital_transformation_overview_no_logo.webp"
       introTitle="Zoho Business Transformation Done Right."
       introDescription1="Digital transformation isn't just about software — it's about reimagining how your business operates and grows. Zoho provides the unified platform, and AGSuite provides the expertise to make it real."

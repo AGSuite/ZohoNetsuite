@@ -66,7 +66,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Brand Management",
       description: "Maintain brand consistency across all touchpoints with shared asset libraries and approval workflows.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -80,7 +80,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Team Collaboration",
       description: "Streamline marketing operations with shared workspaces, project tracking, and real-time collaboration tools.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },

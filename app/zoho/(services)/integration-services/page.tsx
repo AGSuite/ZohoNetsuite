@@ -29,7 +29,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Zoho-to-ERP Integration",
       description: "Seamlessly connect Zoho to major ERP systems like NetSuite, SAP, and Oracle for a unified financial truth.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#1e3a8a",
       rgb: "14,50,130",
       Icon: Database,
@@ -150,7 +150,7 @@ export default function ZohoIntegrationServicesPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/zohoimages/zoho-integration-latest-logo.png"
+      heroImage="/images/zohoimages/zoho-integration-latest-logo.webp"
       introImage="/images/Services/zoho_integration_services_overview.png"
       bgImage="/images/zohoimages/background/zohobg.webp"
       introTitle="Unify Your Entire Business Stack."

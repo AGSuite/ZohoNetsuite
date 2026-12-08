@@ -90,14 +90,14 @@ export default function ZohoSitesPage() {
     {
       title: "Domain Management",
       description: "Connect your own custom domain name and enjoy free SSL certificates for every website you build.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Collaboration Tools",
       description: "Invite team members to collaborate on your website design and manage their permissions with ease.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

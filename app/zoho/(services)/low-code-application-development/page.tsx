@@ -86,7 +86,7 @@ export default function ZohoLowCodePage() {
     {
       title: "Native Cloud Ecosystem",
       description: "Your custom apps are natively connected to CRM, Finance, and Marketing data within Zoho One.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       points: [
         "Access shared databases",
         "Seamless cross-app sync",

@@ -100,7 +100,7 @@ const data: IndustryPageData = {
       title: "Manual Freight Invoicing",
       solution:
         "Zoho Books automates your freight invoicing based on load completion or distance traveled, ensuring faster payments and cash flow.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "No Real-time Load Profitability",
@@ -112,7 +112,7 @@ const data: IndustryPageData = {
       title: "Disconnected Carrier Tracking",
       solution:
         "Zoho One unifies your fleet operations and financial data, ensuring that your tracking is always in sync with your billing.",
-      image: "/images/challenges/supply-chain.png",
+      image: "/images/challenges/supply-chain.webp",
     },
     {
       title: "High Operational Cost Leaks",

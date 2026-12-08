@@ -94,7 +94,7 @@ const benefits = [
     title: "Controlled product revisions with ECOs",
     description: "Protect production integrity during engineering changes through formal approval workflows, version comparisons, and effective-date scheduling.",
     points: ["BOM revision history tracking", "Structured engineering sign-offs", "Side-by-side version comparison", "Automated production updates"],
-    image: "/images/odoo/odoo-growth-dashboard.png",
+    image: "/images/odoo/odoo-growth-dashboard.webp",
   },
 ];
 

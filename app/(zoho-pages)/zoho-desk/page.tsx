@@ -48,14 +48,14 @@ export default function ZohoDeskPage() {
     {
       title: "AI Help Assistant (Zia)",
       description: "Let AI answer common tickets, tag sentiment, and alert managers to potential issues automatically.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Self-Service Portal",
       description: "Empower customers to find their own answers with a knowledge base, community forum, and help center.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -69,7 +69,7 @@ export default function ZohoDeskPage() {
     {
       title: "Agent Productivity",
       description: "Help agents work smarter with templates, canned responses, and collaborative internal discussions.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },

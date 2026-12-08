@@ -66,7 +66,7 @@ export default function ZohoSocialPage() {
     {
       title: "Collaborative Feed",
       description: "Work with your team on post approvals, shared calendars, and internal discussions on social strategies.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -115,7 +115,7 @@ export default function ZohoSocialPage() {
     {
       title: "Multi-Brand Management",
       description: "Manage multiple brands or client accounts with separate workspaces and permissions levels.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

@@ -112,7 +112,7 @@ export default function ZohoCatalystPage() {
     {
       title: "API Gateway",
       description: "Create, publish, and manage secure APIs to connect your serverless logic with any client application.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },

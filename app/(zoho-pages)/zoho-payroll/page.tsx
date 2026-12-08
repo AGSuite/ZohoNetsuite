@@ -43,14 +43,14 @@ export default function ZohoPayrollPage() {
     {
       title: "Statutory Compliance",
       description: "Stay compliant with local labor laws, PF, ESI, LWF, and PT — handled automatically based on your region.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
     {
       title: "Employee Self-Service",
       description: "Empower employees to view payslips, submit reimbursement claims, and manage tax declarations online.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -99,7 +99,7 @@ export default function ZohoPayrollPage() {
     {
       title: "Arrears & Adjustments",
       description: "Handle salary revisions, bonus payments, and backdated adjustments with absolute precision.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

@@ -41,7 +41,7 @@ export default function ZohoServicePage() {
     {
       title: "Self-Service Portal",
       description: "Empower customers with a comprehensive knowledge base and community forums.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },

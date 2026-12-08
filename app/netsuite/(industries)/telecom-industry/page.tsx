@@ -120,7 +120,7 @@ const data: IndustryPageData = {
         "Telecom pricing models are dynamic — NetSuite simplifies recurring, usage-based, and hybrid billing with automated invoicing and error-free revenue recognition.",
       solution:
         "NetSuite's advanced billing engine handles tiered, usage-based, and bundled pricing models with automated invoicing, eliminating billing errors and revenue leakage.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Fragmented OSS/BSS Systems",

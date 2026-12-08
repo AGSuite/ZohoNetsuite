@@ -63,14 +63,14 @@ export default function ZohoPeoplePlusPage() {
     {
       title: "Corporate Communication",
       description: "Keep your workforce connected with a unified social intranet to share ideas, announcements, and team achievements.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "Team Collaboration",
       description: "Foster instant communication with built-in enterprise messaging, audio/video calls, and secure file sharing.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -156,7 +156,5 @@ export default function ZohoPeoplePlusPage() {
     />
   );
 }
-
-
 
 

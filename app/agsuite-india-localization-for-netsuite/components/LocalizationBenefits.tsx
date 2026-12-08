@@ -97,7 +97,7 @@ export default function LocalizationBenefits() {
       title: "Seamless Integration",
       description:
         "The platform integrates smoothly with NetSuite, allowing your business to achieve efficient operations on a single, unified system.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       points: [
         "Native NetSuite integration",
         "Single unified system",

@@ -77,7 +77,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Team Collaboration",
       description: "Engage your team with built-in feeds, comments, and task assignments that keep everyone in sync.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -91,7 +91,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Epics & Stories",
       description: "Organize your project into large Epics and granular User Stories to maintain a clear vision of your goals.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },

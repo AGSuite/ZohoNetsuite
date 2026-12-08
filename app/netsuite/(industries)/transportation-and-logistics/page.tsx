@@ -127,7 +127,7 @@ const data: IndustryPageData = {
       title: "Complex Freight Billing Spreadsheets",
       description:
         "NetSuite automates freight billing with configurable rate tables, surcharge rules, and customer-specific contracts — eliminating manual calculations and billing disputes.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "No Real-Time Shipment Profitability",
@@ -169,7 +169,7 @@ const data: IndustryPageData = {
       title: "Lack of Real-Time Tracking",
       description:
         "Fragmeted visibility into carrier location impacts customer service. NetSuite integrates with GPS and TMS for real-time shipment visibility.",
-      image: "/images/challenges/supply-chain.png",
+      image: "/images/challenges/supply-chain.webp",
     },
   ],
   pricingTiers: [

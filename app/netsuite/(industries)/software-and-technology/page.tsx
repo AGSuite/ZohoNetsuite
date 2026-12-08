@@ -113,7 +113,7 @@ const data: IndustryPageData = {
       title: "Subscription Billing Complexity",
       description:
         "NetSuite SuiteBilling automates proration calculations, upgrade/downgrade triggers, renewal reminders, and invoice generation for all subscription models.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "No Real-Time SaaS KPI Visibility",

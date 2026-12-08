@@ -37,7 +37,7 @@ export default function CrmModules() {
     {
       title: "Contact Management",
       description: "Get a 360-degree view of your contacts, including interaction history, notes, and social media updates.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -51,7 +51,7 @@ export default function CrmModules() {
     {
       title: "Workflow Automation",
       description: "Design and implement complex business processes without writing a single line of code.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -72,7 +72,7 @@ export default function CrmModules() {
     {
       title: "Omnichannel Communication",
       description: "Connect with customers via email, phone, social media, and live chat within a single interface.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },

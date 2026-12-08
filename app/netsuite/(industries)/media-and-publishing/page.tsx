@@ -144,7 +144,7 @@ const data: IndustryPageData = {
       title: "Error-Prone Royalty Calculations",
       description:
         "NetSuite automates royalty calculations from sales and licensing data using configurable royalty schedules, generating accurate statements and payment runs on schedule.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Long, Painful Financial Close",

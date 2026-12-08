@@ -48,7 +48,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "Engagement (SalesIQ)",
       description: "Chat with visitors in real-time and track their behavior on your website to identify hot leads.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -90,14 +90,14 @@ export default function ZohoCRMPlusPage() {
     {
       title: "AI Assistant (Zia)",
       description: "Leverage Zia across all apps to predict conversions, detect anomalies, and suggest best actions.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Unified Admin Panel",
       description: "Centrally manage all your sales, marketing, and support tools from one single administrative console.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },

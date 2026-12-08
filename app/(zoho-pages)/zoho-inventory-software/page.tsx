@@ -48,7 +48,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Warehouse Management",
       description: "Manage multiple warehouses, track transfers, and pick items correctly with barcode scanning.",
-      image: "/images/modules/warehouse_management.png",
+      image: "/images/modules/warehouse_management.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },

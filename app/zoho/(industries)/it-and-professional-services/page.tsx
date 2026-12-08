@@ -64,7 +64,7 @@ const data: IndustryPageData = {
       title: "Unified Client Management",
       description:
         "Gain a 360-degree view of your clients — from initial inquiry through project delivery and ongoing support with Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
   ],
   features: [
@@ -86,7 +86,7 @@ const data: IndustryPageData = {
     {
       title: "Customer Relationship Management (CRM)",
       description: "Unify your client data and communication with Zoho CRM.",
-      image: "/images/people/zoho_crm_hero_updated.png",
+      image: "/images/people/zoho_crm_hero_updated.webp",
     },
     {
       title: "Financial Management",
@@ -99,7 +99,7 @@ const data: IndustryPageData = {
       title: "Manual Billing Cycles",
       solution:
         "Zoho Books automates your client billing based on project milestones or recorded time entries, ensuring faster payments and better cash flow.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Poor Resource Visibility",
@@ -117,7 +117,7 @@ const data: IndustryPageData = {
       title: "Complex Multi-Currency Projects",
       solution:
         "Zoho Books handles global projects with multi-currency accounting and automated bank feeds for international clients.",
-      image: "/images/challenges/supply-chain.png",
+      image: "/images/challenges/supply-chain.webp",
     },
   ],
   pricingTiers: [

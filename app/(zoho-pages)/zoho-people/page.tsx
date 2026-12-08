@@ -41,7 +41,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Attendance Management",
       description: "Track time and attendance with ease. Use geo-fencing, facial recognition, or mobile check-ins.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -69,7 +69,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Leave Management",
       description: "Automate leave applications and approvals with customizable policies and real-time balance tracking.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -207,7 +207,5 @@ export default function ZohoPeoplePage() {
     />
   );
 }
-
-
 
 

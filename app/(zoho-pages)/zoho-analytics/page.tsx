@@ -51,7 +51,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Collaborative Analytics",
       description: "Share reports securely and collaborate with your team with shared workspaces and comments.",
-      image: "/images/modules/analytics_collab.png",
+      image: "/images/modules/analytics_collab.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -65,7 +65,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Unified Data View",
       description: "Import data from over 250+ sources including CRM, finance, and marketing apps into one place.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },

@@ -41,7 +41,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Multi-Channel Sourcing",
       description: "Post jobs to 75+ job boards, social media, and your own careers page with just one click.",
-      image: "/images/modules/unified_platform.png",
+      image: "/images/modules/unified_platform.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -55,7 +55,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Interview Scheduling",
       description: "Sync with calendars, send automated invites, and collect feedback in reality-time from the hiring team.",
-      image: "/images/modules/workforce_management.png",
+      image: "/images/modules/workforce_management.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },

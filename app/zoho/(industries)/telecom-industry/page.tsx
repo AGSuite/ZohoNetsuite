@@ -100,7 +100,7 @@ const data: IndustryPageData = {
       title: "Complex Usage-Based Billing",
       solution:
         "Zoho Subscriptions handles multi-tiered and usage-based billing automatically, reducing billing errors and customer disputes.",
-      image: "/images/challenges/manual-billing.png",
+      image: "/images/challenges/manual-billing.webp",
     },
     {
       title: "Disconnected OSS/BSS and CRM",
