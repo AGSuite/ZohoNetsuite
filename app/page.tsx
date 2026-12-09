@@ -96,6 +96,19 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }}
       />
 
+      {/* Additional Google Ads destination for the main AGSuite homepage. */}
+      <Script
+        id="home-google-ads-aw-18240968697"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: `
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+            window.gtag('config', 'AW-18240968697');
+          `,
+        }}
+      />
+
       {/* Primary Semantic H1 for Search Engines */}
       <h1 className="sr-only">
         Oracle NetSuite ERP & Zoho Premium Implementation Partner | AGSuite Technologies
