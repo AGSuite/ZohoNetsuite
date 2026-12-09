@@ -3,7 +3,6 @@ import { Inter, DM_Sans } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import ClientOverlays from "./components/shared/ClientOverlays";
-import DeferredGoogleTag from "./components/shared/DeferredGoogleTag";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE_URL, SITE_NAME, orgSchema, websiteSchema, localBusinessSchema } from "./lib/seo";
 
@@ -170,7 +169,27 @@ export default function RootLayout({
   return (
     <html lang="en" dir="ltr" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
-        {/* Performance: DNS hints only; Google Tag is loaded after interaction/idle. */}
+        {/* Global Google tag: keep exactly one GA4 loader on every page. */}
+        <Script
+          id="agsuite-google-tag"
+          src="https://www.googletagmanager.com/gtag/js?id=G-FWVDJQ8Q2R"
+          strategy="beforeInteractive"
+        />
+        <Script
+          id="agsuite-google-tag-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              window.gtag = window.gtag || gtag;
+              gtag('js', new Date());
+              gtag('config', 'G-FWVDJQ8Q2R');
+              gtag('config', 'AW-10876325873');
+            `,
+          }}
+        />
+
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
         <link rel="dns-prefetch" href="https://cdn.sanity.io" />
@@ -197,7 +216,6 @@ export default function RootLayout({
       </head>
       <body className={`${inter.variable} ${dmSans.variable} antialiased`}>
         <div id="page-content">{children}</div>
-        <DeferredGoogleTag />
         <ClientOverlays />
         <SpeedInsights />
       </body>

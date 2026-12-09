@@ -3,6 +3,8 @@ export {};
 declare global {
   interface Window {
     $zoho: any;
+    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
 
     // ── Legacy form ID (26445204) ──────────────────────────────────────
     validateEmail409531000026445204: () => boolean;
