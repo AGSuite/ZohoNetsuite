@@ -39,7 +39,7 @@ export default function IndiaLocalizationLayout({
       {/* India Localization Google Tag Manager */}
       <Script
         id="india-localization-gtm"
-        src="https://www.googletagmanager.com/gtm.js?id=GTM-MJSB58RQ"
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-KRNS3FNL"
         strategy="afterInteractive"
       />
       <Script id="india-localization-gtm-init" strategy="afterInteractive">
