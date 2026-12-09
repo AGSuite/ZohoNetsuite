@@ -36,26 +36,36 @@ export default function IndiaLocalizationLayout({
 }) {
   return (
     <>
-      {/* Google Tag Manager Script */}
-      <Script id="gtm-init" strategy="lazyOnload">
+      {/* India Localization Google Tag Manager */}
+      <Script
+        id="india-localization-gtm"
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-MJSB58RQ"
+        strategy="afterInteractive"
+      />
+      <Script id="india-localization-gtm-init" strategy="afterInteractive">
         {`
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-N59NPT6F');
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = window.gtag || gtag;
+          gtag('js', new Date());
         `}
       </Script>
 
-      {/* GTM noscript */}
-      <noscript>
-        <iframe
-          src="https://www.googletagmanager.com/ns.html?id=GTM-N59NPT6F"
-          height="0"
-          width="0"
-          style={{ display: 'none', visibility: 'hidden' }}
-        />
-      </noscript>
+      {/* Additional Google Ads tag for the India Localization campaign */}
+      <Script
+        id="india-localization-google-ads"
+        src="https://www.googletagmanager.com/gtag/js?id=AW-18240968697"
+        strategy="afterInteractive"
+      />
+      <Script id="india-localization-google-ads-init" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          window.gtag = window.gtag || gtag;
+          gtag('js', new Date());
+          gtag('config', 'AW-18240968697');
+        `}
+      </Script>
 
       {children}
 

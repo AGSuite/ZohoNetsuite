@@ -15,7 +15,7 @@ export default function OdooFreeConsultationPage() {
       accent="an Odoo specialist"
       description="Start with a focused conversation about your current processes, operational challenges, and the Odoo capabilities that can support your next stage of growth."
       panelTitle="Book Your Free Consultation"
-      panelDescription="The consultation form will be integrated in this reserved space."
+      panelDescription="Share your business requirements and our Odoo team will contact you to arrange the consultation."
       steps={[
         { title: "Discovery call", description: "Understand your priorities, teams, systems, and expected outcomes." },
         { title: "Process review", description: "Identify disconnected workflows, manual effort, and improvement areas." },

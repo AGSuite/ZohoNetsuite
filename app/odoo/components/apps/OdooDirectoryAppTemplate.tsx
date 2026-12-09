@@ -359,7 +359,7 @@ export default function OdooDirectoryAppTemplate({ app }: { app: OdooAdditionalA
 
       <FAQ variant="odoo" layout="sidebar" id="faq" customFaqs={faqs} customSubtitle={`Direct answers about ${app.name}, edition fit, configuration, migration, integrations, and implementation.`} stickyTopClass="lg:top-40" />
       <section className="bg-white px-6 py-16"><div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 rounded-[2rem] bg-gradient-to-br from-[var(--app-primary)] via-slate-900 to-black px-8 py-14 text-white shadow-2xl sm:px-12 lg:flex-row lg:items-center lg:px-16"><div className="max-w-3xl"><h2 className="text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Plan a practical {app.name} rollout</h2><p className="mt-5 text-lg leading-8 text-white/70">Get a recommendation covering edition, configuration, data, integrations, risks, effort, and next steps.</p></div><Link href="#contact-form" className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#4a2944]">Request an assessment <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" /></Link></div></section>
-      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="NetSuite" contentVariant="Odoo" /></div>
+      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="Odoo" /></div>
     </div>
   );
 }

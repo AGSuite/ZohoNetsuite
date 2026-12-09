@@ -16,6 +16,7 @@ export default function OdooCareersPage() {
       description="Work with a team focused on practical business transformation across Odoo consulting, implementation, development, integration, training, and customer success."
       panelTitle="Share Your Profile"
       panelDescription="The careers application form will be integrated in this reserved space."
+      showLeadForm={false}
       steps={[
         { title: "Explore opportunities", description: "Find roles aligned with your Odoo, technology, and business skills." },
         { title: "Share your profile", description: "Tell us about your experience, interests, and career direction." },

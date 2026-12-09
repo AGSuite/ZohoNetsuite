@@ -3,7 +3,7 @@
 import React, { useState, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { CheckCircle2, Sparkles, Send, AlertCircle, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Sparkles, Send, AlertCircle } from "lucide-react";
 import { GoogleRecaptcha, GoogleRecaptchaRef } from "@/app/components/shared/GoogleRecaptcha";
 
 const INVALID_DOMAINS = /@(gmail|yahoo|outlook|live|hotmail|aol)\.[a-z]{2,}$/i;
@@ -90,7 +90,7 @@ export default function LocalizationHero() {
       const data = await res.json();
 
       if (data.status === 1) {
-        router.push("/best-cloud-based-erp-software/free-consultation/thankyou");
+        router.push("/agsuite-india-localization-for-netsuite/thank-you");
       } else {
         setErrorMessage(data.msg || "Submission failed. Please try again.");
         recaptchaRef.current?.reset();

@@ -48,7 +48,27 @@ const socialLinks = [
   },
 ];
 
-export default function LandingThankYouPage() {
+interface LandingThankYouTemplateProps {
+  confirmationLine?: string;
+  expertLine?: string;
+  steps?: string[];
+  backHref?: string;
+  backLabel?: string;
+}
+
+const defaultSteps = [
+  "Our consultant will review your requirements",
+  "You will receive a call within 1 business day",
+  "We will schedule a personalised NetSuite demo",
+];
+
+export function LandingThankYouTemplate({
+  confirmationLine = "Your free consultation request has been received.",
+  expertLine = "Our NetSuite expert will get in touch with you shortly.",
+  steps = defaultSteps,
+  backHref = "/best-cloud-based-erp-software",
+  backLabel = "Back to NetSuite ERP Page",
+}: LandingThankYouTemplateProps = {}) {
   return (
     <main className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#fff8f0]">
       <div className="absolute inset-0 bg-gradient-to-br from-[#fff3e0] via-[#fef9f0] to-[#e0f7f4]" />
@@ -72,7 +92,7 @@ export default function LandingThankYouPage() {
           Thank You!
         </motion.h1>
         <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.35 }} className="text-center text-base text-gray-500 max-w-sm mx-auto mb-4 leading-relaxed">
-          Your free consultation request has been received.<br />Our NetSuite expert will get in touch with you shortly.
+          {confirmationLine}<br />{expertLine}
         </motion.p>
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.42 }} className="max-w-md mx-auto mb-6">
           <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-sm border border-orange-100 p-5">
@@ -81,7 +101,7 @@ export default function LandingThankYouPage() {
               What Happens Next?
             </h2>
             <ul className="space-y-2">
-              {["Our consultant will review your requirements", "You will receive a call within 1 business day", "We will schedule a personalised NetSuite demo"].map((step, i) => (
+              {steps.map((step, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm text-gray-600">
                   <span className="w-5 h-5 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">{i + 1}</span>
                   {step}
@@ -103,11 +123,15 @@ export default function LandingThankYouPage() {
           </div>
         </motion.div>
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.65 }} className="flex justify-center mt-8">
-          <Link href="/best-cloud-based-erp-software" className="text-sm text-orange-600 hover:text-orange-800 font-medium underline underline-offset-2 transition-colors">
-            Back to NetSuite ERP Page
+          <Link href={backHref} className="text-sm text-orange-600 hover:text-orange-800 font-medium underline underline-offset-2 transition-colors">
+            {backLabel}
           </Link>
         </motion.div>
       </div>
     </main>
   );
+}
+
+export default function LandingThankYouPage() {
+  return <LandingThankYouTemplate />;
 }

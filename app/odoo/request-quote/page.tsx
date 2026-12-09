@@ -15,7 +15,7 @@ export default function OdooRequestQuotePage() {
       accent="built around your requirements"
       description="Share your priorities and receive a structured Odoo proposal aligned with your applications, users, integrations, data, and rollout goals."
       panelTitle="Request Your Odoo Quote"
-      panelDescription="The quotation form will be integrated in this reserved space."
+      panelDescription="Tell us what you need so our Odoo team can prepare the right scope and quotation."
       steps={[
         { title: "Scope analysis", description: "Review the processes, teams, and Odoo applications in scope." },
         { title: "Solution mapping", description: "Align standard capabilities, configuration, and required customization." },

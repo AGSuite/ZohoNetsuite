@@ -10,7 +10,7 @@ export async function sendLeadNotification(
   { platform, subjectTitle }: LeadNotificationOptions,
 ) {
   const formData = new FormData(form);
-  const usesNetSuiteForm = platform !== "Zoho";
+  const usesNetSuiteForm = platform === "NetSuite";
   const serviceField = usesNetSuiteForm ? "LEADCF166" : "LEADCF165";
   const services = formData.getAll(serviceField).map(String);
 
@@ -23,10 +23,11 @@ export async function sendLeadNotification(
     revenue: formData.get("LEADCF19"),
   };
 
-  const endpoint = usesNetSuiteForm
+  const usesNetSuiteNotification = platform === "NetSuite" || platform === "Odoo";
+  const endpoint = usesNetSuiteNotification
     ? "/api/contact/netsuite"
     : "/api/contact/zoho-notification";
-  const body = usesNetSuiteForm
+  const body = usesNetSuiteNotification
     ? {
         ...commonFields,
         service: services.join(", "),

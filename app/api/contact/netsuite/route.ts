@@ -37,7 +37,7 @@ export async function POST(request: Request) {
                     </div>
                     <h2 style="color: #001f5c; border-bottom: 2px solid #001f5c; padding-bottom: 10px;">New Website Lead</h2>
                     <p>Dear All,</p>
-                    <p>This is to inform you that a new lead has been generated from the <strong>${platform}</strong> footer form. Below are the details:</p>
+                    <p>This is to inform you that a new lead has been generated from the <strong>${platform}</strong> website form. Below are the details:</p>
                     
                     <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
                         <tr>

@@ -279,6 +279,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/odoo/our-offices",
     "/odoo/life-at-agsuite",
     "/odoo/apps",
+    "/odoo/contact",
     "/odoo/request-quote",
     "/odoo/free-consultation",
     "/odoo/support",

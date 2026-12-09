@@ -16,6 +16,7 @@ import {
   Hospital,
   Layers3,
   LifeBuoy,
+  Mail,
   RefreshCw,
   Rocket,
   Store,
@@ -72,7 +73,7 @@ const sectionLink = {
   services: "/odoo#services",
   industries: "/odoo#industries",
   insights: "/odoo/case-studies",
-  contact: "/odoo/request-quote",
+  contact: "/odoo/contact",
 };
 
 const odooAppLink = (label: string, logoSlug: string, routeSlug = logoSlug): OdooNavLink => ({
@@ -288,6 +289,7 @@ export const navItemsOdoo: OdooNavSection[] = [
     bannerDescription: "Tell us what you want your business systems to do better.",
     viewAllHref: sectionLink.contact,
     children: [
+      { label: "Contact Us", href: "/odoo/contact", description: "Connect with our Odoo consulting team.", icon: Mail },
       { label: "Request Quote", href: "/odoo/request-quote", description: "Get a project estimate aligned with your requirements.", icon: FileText },
       { label: "Free Consultation", href: "/odoo/free-consultation", description: "Discuss your goals with an Odoo specialist.", icon: HeartHandshake },
       { label: "Odoo Support", href: "/odoo/support", description: "Get functional and technical help for your platform.", icon: LifeBuoy },

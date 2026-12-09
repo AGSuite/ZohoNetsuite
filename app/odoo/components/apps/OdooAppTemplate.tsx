@@ -288,7 +288,7 @@ export default function OdooAppTemplate({
       </section>
 
       <div id="contact-form" className="scroll-mt-40">
-        <FooterContactForm platform="NetSuite" contentVariant="Odoo" />
+        <FooterContactForm platform="Odoo" />
       </div>
     </div>
   );

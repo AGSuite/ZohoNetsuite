@@ -8,6 +8,7 @@ import Script from "next/script";
 import { Briefcase, Building2, Heart, Target } from "lucide-react";
 import MultiSelectDropdown from "./MultiSelectDropdown";
 import { sendLeadNotification } from "@/app/lib/leadSubmission";
+import { getBusinessEmailValidationMessage } from "@/app/lib/businessEmail";
 
 function FooterStatCard({ item }: { item: any; index?: number }) {
   return (
@@ -37,39 +38,57 @@ function FooterStatCard({ item }: { item: any; index?: number }) {
 }
 
 interface FooterContactFormProps {
-  platform: 'NetSuite' | 'Zoho';
+  platform: 'NetSuite' | 'Zoho' | 'Odoo';
   contentVariant?: 'Odoo';
+  embedded?: boolean;
+  subjectTitle?: string;
 }
 
-export default function FooterContactForm({ platform, contentVariant }: FooterContactFormProps) {
+export default function FooterContactForm({ platform, contentVariant, embedded = false, subjectTitle }: FooterContactFormProps) {
   const router = useRouter();
   const [isClient, setIsClient] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   const isNetSuite = platform === 'NetSuite';
-  const isOdooContent = contentVariant === 'Odoo';
+  const isOdooContent = platform === 'Odoo' || contentVariant === 'Odoo';
 
-  const config = useMemo(() => (isNetSuite
+  const config = useMemo(() => (isOdooContent
     ? {
+        formId: "webform409531000052651062",
+        formName: "WebToLeads409531000052651062",
+        xnQsjsdp: "fb3ee7ffc8b9396fe8e6b4a67130bc0508083fc62bcac6aea4c31c44b814019f",
+        xmIwtLD: "6d7f4001be12c3e01e65237ab46190bb2bbcbc944e153697e4b347672bb528e8bd9a5f3fe0032ebaa9762daedac103fe",
+        serviceFieldName: "LEADCF165",
+        serviceLabel: "Odoo Services *",
+        serviceDefault: "-Select Odoo Service-",
+        serviceOptions: [
+          "Odoo Consulting",
+          "Odoo Implementation",
+          "Odoo Customization",
+          "Odoo Integration",
+          "Odoo Data Migration",
+          "Odoo Version Upgrade",
+          "Odoo Training & Adoption",
+          "Odoo Managed Support",
+        ],
+        analyticsUrl: "https://crm.zohopublic.in/crm/WebFormAnalyticsServeServlet?rid=bff5430d9587f932e40965090004f354b11fef8fe595357f4468e61d76bf602022005302e732a8df9adaf9d446eb6294gidc175f89eb8e53c409c5282eedda9779343be77b2e06a83f4b9cfdd9d68bcad72gid34e4e25c617c7768acb6ae09d0ed8dca8a46c442431bdd1bc8e7ec6182bb61fcgid8eb57660ec6243ead481f2027b5cda74dcf4cb043f74ee7ee959f9e99e943d2e&tw=3bd74c854047440c42516ddb656f3240e861538f504da11ab60d3a93a5f810e1&version=v2",
+        validateFuncName: "checkMandatory409531000052651062",
+        validateEmailFuncName: "validateEmail409531000052651062",
+        recapId: embedded ? "recap409531000052651062_embedded" : "recap409531000052651062_footer",
+        recapErrId: embedded ? "recapErr409531000052651062_embedded" : "recapErr409531000052651062_footer",
+        recapCallbackName: embedded ? "rccallback409531000052651062_embedded" : "rccallback409531000052651062_footer",
+        reCapAlertFuncName: embedded ? "reCaptchaAlert409531000052651062_embedded" : "reCaptchaAlert409531000052651062_footer",
+        recapSiteKey: "6LeWKowtAAAAACYRbbynrmgj7_9Oiqz-QvTAEZb7",
+      }
+    : isNetSuite ? {
         formId: "webform409531000047791096",
         formName: "WebToLeads409531000047791096",
         xnQsjsdp: "e79cbdec5c6e5b7d7f71b6fd074e22822590c7d5f2b4c7d541bbbb65cad7c1e9",
         xmIwtLD: "07822c70b4131fef446a0a686c99d5195d6d6ddfa0431c1f0eeb3f080cc03771374f84de08a3fd4604be9855603d3099",
         serviceFieldName: "LEADCF166",
-        serviceLabel: isOdooContent ? "Odoo Services *" : "NetSuite Services *",
-        serviceDefault: isOdooContent ? "-Select Odoo Service-" : "-Select NetSuite Service-",
-        serviceOptions: isOdooContent
-          ? [
-              "Odoo Consulting",
-              "Odoo Implementation",
-              "Odoo Customization",
-              "Odoo Integration",
-              "Odoo Data Migration",
-              "Odoo Version Upgrade",
-              "Odoo Training & Adoption",
-              "Odoo Managed Support",
-            ]
-          : [
+        serviceLabel: "NetSuite Services *",
+        serviceDefault: "-Select NetSuite Service-",
+        serviceOptions: [
               "NetSuite Licenses",
               "NetSuite Implementation",
               "New Subsidiary Implementation",
@@ -114,7 +133,7 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
         recapCallbackName: "rccallback409531000047791049_footer_zoho",
         reCapAlertFuncName: "reCaptchaAlert409531000047791049_footer_zoho",
         recapSiteKey: "6LeWKowtAAAAACYRbbynrmgj7_9Oiqz-QvTAEZb7",
-      }), [isNetSuite, isOdooContent]);
+      }), [embedded, isNetSuite, isOdooContent]);
 
   const [returnUrl, setReturnUrl] = useState('https://www.agsuite.tech/thank-you');
 
@@ -138,10 +157,9 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
       for (let i = 0; i < emailFld.length; i++) {
         const emailVal = (emailFld[i] as HTMLInputElement).value;
         if ((emailVal.replace(/^\s+|\s+$/g, '')).length !== 0) {
-          const atpos = emailVal.indexOf('@');
-          const dotpos = emailVal.lastIndexOf('.');
-          if (atpos < 1 || dotpos < atpos + 2 || dotpos + 2 >= emailVal.length) {
-            alert('Please enter a valid email address.');
+          const validationMessage = getBusinessEmailValidationMessage(emailVal);
+          if (validationMessage) {
+            alert(validationMessage);
             (emailFld[i] as HTMLInputElement).focus();
             return false;
           }
@@ -268,17 +286,22 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
         </>
       )}
 
-      <section id="contact-form" className="relative pt-2 pb-6 sm:pt-3 sm:pb-8 lg:pt-4 lg:pb-10 min-h-[calc(100vh-80px)] flex items-start justify-center bg-[#0a0a0a] overflow-hidden scroll-mt-20">
-        <div className="absolute top-0 left-0 w-[900px] h-[900px] bg-blue-500/30 rounded-full blur-[150px] -translate-x-1/3 -translate-y-1/3 pointer-events-none" />
-        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-purple-500/25 rounded-full blur-[140px] translate-x-1/3 -translate-y-1/3 pointer-events-none" />
+      <section
+        id={embedded ? undefined : "contact-form"}
+        className={embedded
+          ? "relative w-full bg-transparent"
+          : "relative pt-2 pb-6 sm:pt-3 sm:pb-8 lg:pt-4 lg:pb-10 min-h-[calc(100vh-80px)] flex items-start justify-center bg-[#0a0a0a] overflow-hidden scroll-mt-20"}
+      >
+        {!embedded && <div className="absolute top-0 left-0 w-[900px] h-[900px] bg-blue-500/30 rounded-full blur-[150px] -translate-x-1/3 -translate-y-1/3 pointer-events-none" />}
+        {!embedded && <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-purple-500/25 rounded-full blur-[140px] translate-x-1/3 -translate-y-1/3 pointer-events-none" />}
 
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="rounded-3xl bg-[#0d0d0d]/80 backdrop-blur-2xl border border-white/10 shadow-2xl overflow-hidden">
-            <div className="absolute inset-0 bg-white/5 rounded-3xl pointer-events-none" />
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-0 items-stretch">
+        <div className={embedded ? "relative z-10 w-full" : "relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6"}>
+          <div className={embedded ? "overflow-visible bg-transparent" : "rounded-3xl bg-[#0d0d0d]/80 backdrop-blur-2xl border border-white/10 shadow-2xl overflow-hidden"}>
+            {!embedded && <div className="absolute inset-0 bg-white/5 rounded-3xl pointer-events-none" />}
+            <div className={embedded ? "relative z-10 block" : "relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-0 items-stretch"}>
 
               {/* Left Side - Platform Content */}
-              <div className="p-5 sm:p-7 lg:p-8 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-white/10 bg-gradient-to-br from-blue-950/40 via-purple-950/20 to-transparent">
+              {!embedded && <div className="p-5 sm:p-7 lg:p-8 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-white/10 bg-gradient-to-br from-blue-950/40 via-purple-950/20 to-transparent">
                 <div className="relative z-10 flex flex-col justify-between h-full space-y-4">
                   <div>
                     <motion.h2
@@ -325,10 +348,10 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
                     ))}
                   </div>
                 </div>
-              </div>
+              </div>}
 
               {/* Right Side - Form */}
-              <div className="p-4 sm:p-5 lg:p-6 bg-white flex flex-col justify-center">
+              <div className={embedded ? "bg-white pt-5 flex flex-col justify-center" : "p-4 sm:p-5 lg:p-6 bg-white flex flex-col justify-center"}>
                 <motion.div
                   initial={{ opacity: 0, x: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
@@ -356,9 +379,9 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
                     </motion.div>
                   ) : (
                     <>
-                      <div className="mb-3">
-                        <h3 className="text-2xl sm:text-3xl font-black bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent tracking-tight">Let’s Get Started !!</h3>
-                      </div>
+                      {!embedded && <div className="mb-3">
+                        <h3 className="text-2xl sm:text-3xl font-black bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600 bg-clip-text text-transparent tracking-tight">Let&apos;s Get Started!</h3>
+                      </div>}
 
                       <div id="crmWebToEntityForm" className="crmWebToEntityForm">
                         <form
@@ -377,11 +400,11 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
                             try {
                               await sendLeadNotification(targetForm, {
                                 platform: isOdooContent ? "Odoo" : isNetSuite ? "NetSuite" : "Zoho",
-                                subjectTitle: isOdooContent
+                                subjectTitle: subjectTitle || (isOdooContent
                                   ? "Odoo Contact Us Form Enquiry"
                                   : isNetSuite
                                     ? "NetSuite Contact Us Form Enquiry"
-                                    : "Zoho Contact Us Form Enquiry",
+                                    : "Zoho Contact Us Form Enquiry"),
                               });
                               targetForm.submit();
                             } catch {
@@ -409,29 +432,29 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
 
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <div>
-                              <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Name <span className="text-red-500">*</span></label>
+                              <label htmlFor="Last_Name" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Name <span className="text-red-500">*</span></label>
                               <input type="text" id="Last_Name" name="Last Name" maxLength={80} required className="w-full bg-gray-50 border border-blue-100 focus:border-blue-500 rounded-lg px-3 py-2 text-gray-900 outline-none text-xs transition-all shadow-xs" placeholder="John Doe" suppressHydrationWarning />
                             </div>
                             <div>
-                              <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Email <span className="text-red-500">*</span></label>
+                              <label htmlFor="Email" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Email <span className="text-red-500">*</span></label>
                               <input type="text" id="Email" data-ftype="email" name="Email" maxLength={100} autoComplete="off" required className="w-full bg-gray-50 border border-blue-100 focus:border-blue-500 rounded-lg px-3 py-2 text-gray-900 outline-none text-xs transition-all shadow-xs" placeholder="john@company.com" suppressHydrationWarning />
                             </div>
                           </div>
 
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <div>
-                              <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Role <span className="text-red-500">*</span></label>
+                              <label htmlFor="Designation" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Role <span className="text-red-500">*</span></label>
                               <input type="text" id="Designation" name="Designation" maxLength={100} required className="w-full bg-gray-50 border border-blue-100 focus:border-blue-500 rounded-lg px-3 py-2 text-gray-900 outline-none text-xs transition-all shadow-xs" placeholder="Manager" suppressHydrationWarning />
                             </div>
                             <div>
-                              <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Mobile <span className="text-red-500">*</span></label>
+                              <label htmlFor="Mobile" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Mobile <span className="text-red-500">*</span></label>
                               <input type="text" id="Mobile" name="Mobile" maxLength={30} required className="w-full bg-gray-50 border border-blue-100 focus:border-blue-500 rounded-lg px-3 py-2 text-gray-900 outline-none text-xs transition-all shadow-xs" placeholder="+91 9876543210" suppressHydrationWarning />
                             </div>
                           </div>
 
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <div>
-                              <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Company Name <span className="text-red-500">*</span></label>
+                              <label htmlFor="Company" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">Company Name <span className="text-red-500">*</span></label>
                               <input type="text" id="Company" name="Company" maxLength={200} required className="w-full bg-gray-50 border border-blue-100 focus:border-blue-500 rounded-lg px-3 py-2 text-gray-900 outline-none text-xs transition-all shadow-xs" placeholder="Company Inc." suppressHydrationWarning />
                             </div>
                             <div>
@@ -493,7 +516,7 @@ export default function FooterContactForm({ platform, contentVariant }: FooterCo
                           </div>
 
                           <div>
-                            <label className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">How We Can Help You <span className="text-red-500">*</span></label>
+                            <label htmlFor="LEADCF123" className="block text-gray-700 text-[10px] font-bold uppercase tracking-wider mb-1">How We Can Help You <span className="text-red-500">*</span></label>
                             <textarea
                               id="LEADCF123"
                               name="LEADCF123"

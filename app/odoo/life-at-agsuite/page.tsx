@@ -653,7 +653,7 @@ export default function LifeAtAGSuite() {
       {/* ─────────────────────────────────────────────────────────
           CONTACT SECTION (CTA)
       ────────────────────────────────────────────────────────── */}
-      <FooterContactForm platform="NetSuite" contentVariant="Odoo" />
+      <FooterContactForm platform="Odoo" />
     </div>
   );
 }

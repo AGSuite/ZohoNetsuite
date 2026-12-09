@@ -15,7 +15,7 @@ export default function OdooSupportPage() {
       accent="reliable and improving"
       description="Get structured functional and technical assistance for Odoo configuration, workflows, integrations, upgrades, user adoption, and day-to-day platform requirements."
       panelTitle="Request Odoo Support"
-      panelDescription="The support request form will be integrated in this reserved space."
+      panelDescription="Describe your Odoo support requirement and our team will review the request."
       steps={[
         { title: "Issue assessment", description: "Capture the affected process, users, environment, and business impact." },
         { title: "Priority review", description: "Classify the request and confirm the most appropriate response path." },

@@ -6,6 +6,7 @@ const footerLinks = [
   { label: "Our services", href: "/odoo#services" },
   { label: "Industries", href: "/odoo#industries" },
   { label: "Implementation approach", href: "/odoo#approach" },
+  { label: "Contact us", href: "/odoo/contact" },
 ];
 
 export default function OdooFooter() {

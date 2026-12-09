@@ -144,7 +144,7 @@ export default function OdooServiceTemplate({ service }: { service: OdooServiceC
 
       <section className="bg-white px-6 py-16"><div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#714b67] via-[#54304e] to-[#1e101c] px-8 py-14 text-white shadow-2xl sm:px-12 lg:px-16"><div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-violet-400/25 blur-3xl" /><div className="relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center"><div className="max-w-3xl"><p className="text-sm font-black uppercase tracking-[0.2em] text-violet-200">Move forward with confidence</p><h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">Ready to discuss {service.name}?</h2><p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">Get a practical recommendation shaped around your processes, systems, data, users, and business goals.</p></div><Link href="#contact-form" className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#4a2944] transition hover:bg-violet-50">Start a conversation <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" /></Link></div></div></section>
 
-      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="NetSuite" contentVariant="Odoo" /></div>
+      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="Odoo" /></div>
     </div>
   );
 }

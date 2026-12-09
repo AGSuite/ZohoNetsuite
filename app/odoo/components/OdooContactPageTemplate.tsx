@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, CircleDot, Sparkles } from "lucide-react";
+import FooterContactForm from "@/app/components/shared/FooterContactForm";
 
 interface OdooContactPageTemplateProps {
   eyebrow: string;
@@ -10,6 +11,7 @@ interface OdooContactPageTemplateProps {
   panelDescription: string;
   steps: Array<{ title: string; description: string }>;
   benefits: string[];
+  showLeadForm?: boolean;
 }
 
 export default function OdooContactPageTemplate({
@@ -21,6 +23,7 @@ export default function OdooContactPageTemplate({
   panelDescription,
   steps,
   benefits,
+  showLeadForm = true,
 }: OdooContactPageTemplateProps) {
   return (
     <div className="min-h-screen bg-white">
@@ -47,15 +50,20 @@ export default function OdooContactPageTemplate({
             </div>
           </div>
 
-          <div className="relative min-h-[560px] rounded-3xl border border-violet-100/80 bg-white p-7 text-slate-900 shadow-[0_28px_80px_rgba(0,0,0,.35)] sm:p-8">
+          <div id="contact-form" className="relative min-h-[560px] scroll-mt-28 rounded-3xl border border-violet-100/80 bg-white p-7 text-slate-900 shadow-[0_28px_80px_rgba(0,0,0,.35)] sm:p-8">
             <div className="absolute inset-x-0 top-0 h-1.5 rounded-t-3xl bg-gradient-to-r from-[#714b67] via-violet-500 to-teal-400" />
             <h2 className="text-2xl font-extrabold tracking-tight text-[#3d2138]">{panelTitle}</h2>
             <p className="mt-2 max-w-lg text-sm leading-6 text-slate-500">{panelDescription}</p>
 
-            {/* FORM INTEGRATION SLOT
-                This reserved area is intentionally empty. Add the approved Odoo/CRM
-                form component here later without changing the page layout. */}
-            <div data-form-slot="odoo-contact" className="min-h-[430px]" aria-hidden="true" />
+            {showLeadForm ? (
+              <FooterContactForm
+                platform="Odoo"
+                embedded
+                subjectTitle={`${panelTitle} - Website Enquiry`}
+              />
+            ) : (
+              <div data-form-slot="odoo-careers" className="min-h-[430px]" aria-hidden="true" />
+            )}
           </div>
         </div>
       </section>

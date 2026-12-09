@@ -1010,7 +1010,7 @@ export default function AboutUsClient() {
         </section>
       </LazySection>
 
-      <FooterContactForm platform="NetSuite" contentVariant="Odoo" />
+      <FooterContactForm platform="Odoo" />
     </>
   );
 }

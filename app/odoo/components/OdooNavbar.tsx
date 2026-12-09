@@ -103,7 +103,7 @@ export default function OdooNavbar() {
         <div className="flex items-center justify-end gap-3">
           <div className="group relative hidden xl:block">
             <div className="absolute -inset-0.5 animate-pulse rounded-xl bg-gradient-to-r from-[#714b67] via-[#8b5cf6] to-[#c084fc] opacity-70 blur-sm transition group-hover:opacity-100" />
-            <Link prefetch={false} href="/odoo#apps" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-extrabold text-slate-900 shadow-lg transition hover:scale-105">
+            <Link prefetch={false} href="/odoo/apps/artificial-intelligence" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-extrabold text-slate-900 shadow-lg transition hover:scale-105">
               <Sparkles className="h-4 w-4 text-violet-600" />
               <span className="bg-gradient-to-r from-[#714b67] via-violet-600 to-purple-700 bg-clip-text text-transparent">Odoo AI &amp; Automation</span>
             </Link>
@@ -111,8 +111,8 @@ export default function OdooNavbar() {
 
           <div className="group relative hidden lg:block">
             <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-[#714b67] to-violet-600 opacity-50 blur-md transition duration-500 group-hover:opacity-90" />
-            <Link prefetch={false} href="/odoo/request-quote" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
-              Request Demo <ArrowRight className="h-4 w-4" />
+            <Link prefetch={false} href="/odoo/contact" className="relative flex items-center gap-2 whitespace-nowrap rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white xl:px-6">
+              Contact Us <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -132,7 +132,7 @@ export default function OdooNavbar() {
       {mobileOpen && (
         <div id="odoo-mobile-menu" className="fixed inset-0 top-20 z-40 overflow-y-auto bg-white px-5 pb-10 pt-5 lg:hidden">
           <div className="mx-auto max-w-2xl space-y-3">
-            <Link prefetch={false} href="/odoo#apps" onClick={() => setMobileOpen(false)} className="flex w-full items-center justify-center gap-2 rounded-xl border border-violet-100 bg-violet-50 px-5 py-3 text-sm font-extrabold text-[#714b67]">
+            <Link prefetch={false} href="/odoo/apps/artificial-intelligence" onClick={() => setMobileOpen(false)} className="flex w-full items-center justify-center gap-2 rounded-xl border border-violet-100 bg-violet-50 px-5 py-3 text-sm font-extrabold text-[#714b67]">
               <Sparkles className="h-4 w-4" /> Odoo AI &amp; Automation
             </Link>
 
@@ -197,8 +197,8 @@ export default function OdooNavbar() {
               );
             })}
 
-            <Link prefetch={false} href="/odoo/request-quote" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
-              Request an Odoo Demo <ArrowRight className="h-4 w-4" />
+            <Link prefetch={false} href="/odoo/contact" onClick={() => setMobileOpen(false)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 font-bold text-white">
+              Contact Us <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>

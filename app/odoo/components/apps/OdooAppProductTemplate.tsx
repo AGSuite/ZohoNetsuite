@@ -253,7 +253,7 @@ export default function OdooAppProductTemplate({
       <FAQ variant="odoo" layout="sidebar" id="faq" customFaqs={faqs} customSubtitle={`Direct answers about ${appName}, edition fit, implementation, migration, integration, and ongoing support.`} stickyTopClass="lg:top-40" />
 
       <section className="bg-white px-6 py-16"><div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-[var(--app-primary)] via-slate-900 to-black px-8 py-14 text-white shadow-2xl sm:px-12 lg:px-16"><div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-violet-400/25 blur-3xl" /><div className="relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center"><div className="max-w-3xl"><Image src={appLogo} alt="" width={54} height={54} className="h-12 w-12 rounded-xl bg-white p-1.5" /><h2 className="mt-5 text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">Is {appName} the right fit for your process?</h2><p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">Get a scoped recommendation covering edition, applications, data, integrations, implementation effort, risks, and next steps.</p></div><Link href="#contact-form" className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#4a2944] transition hover:bg-violet-50">Request an Odoo assessment <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" /></Link></div></div></section>
-      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="NetSuite" contentVariant="Odoo" /></div>
+      <div id="contact-form" className="scroll-mt-40"><FooterContactForm platform="Odoo" /></div>
     </div>
   );
 }

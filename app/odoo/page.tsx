@@ -207,7 +207,7 @@ export default async function OdooHomePage() {
 
       <FAQ variant="odoo" layout="sidebar" id="faq" />
 
-      <FooterContactForm platform="NetSuite" contentVariant="Odoo" />
+      <FooterContactForm platform="Odoo" />
     </div>
   );
 }

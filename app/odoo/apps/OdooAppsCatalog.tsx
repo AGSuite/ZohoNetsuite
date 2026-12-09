@@ -332,7 +332,7 @@ export default function OdooAppsCatalog() {
       </section>
 
       <div id="contact-form" className="scroll-mt-28">
-        <FooterContactForm platform="NetSuite" contentVariant="Odoo" />
+        <FooterContactForm platform="Odoo" />
       </div>
     </div>
   );
