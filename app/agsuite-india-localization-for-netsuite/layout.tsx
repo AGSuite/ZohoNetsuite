@@ -37,19 +37,20 @@ export default function IndiaLocalizationLayout({
   return (
     <>
       {/* India Localization Google Tag Manager */}
+      <Script id="india-localization-gtm-init" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            'gtm.start': new Date().getTime(),
+            event: 'gtm.js'
+          });
+        `}
+      </Script>
       <Script
         id="india-localization-gtm"
         src="https://www.googletagmanager.com/gtm.js?id=GTM-KRNS3FNL"
         strategy="afterInteractive"
       />
-      <Script id="india-localization-gtm-init" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          window.gtag = window.gtag || gtag;
-          gtag('js', new Date());
-        `}
-      </Script>
 
       {/* Additional Google Ads tag for the India Localization campaign */}
       <Script
