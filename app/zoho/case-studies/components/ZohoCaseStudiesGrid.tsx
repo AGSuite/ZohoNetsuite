@@ -364,10 +364,25 @@ const allCaseStudies: CaseStudy[] = [
         recipientEmail: "shivam@agsuitetech.com",
         ctaEnabled: true,
         showCaseStudyLabel: true
+    },
+    {
+        id: 28,
+        title: "Streamlining Accounting & Inventory Management with Zoho",
+        description: "Implementing Zoho Books and Zoho Inventory to streamline accounting, centralize financial and inventory records, manage multiple warehouse locations, and improve sales-purchase operations through integrated business processes and historical data migration from Tally.",
+        image: "/images/benefits/wholesale_multi_location_inventory.webp",
+        pdfUrl: "/heron-design-and-distribution-zoho-case-study.pdf",
+        company: "Zoho for Industrial Equipment Distribution",
+        clientName: "Heron Design & Distribution",
+        industry: "Industrial Equipment Distribution",
+        tags: ["Zoho Industrial Equipment Distribution"],
+        recipientEmail: "shivam@agsuitetech.com",
+        ctaEnabled: true,
+        showCaseStudyLabel: true
     }
 ];
 
 const orderedCaseStudies = [
+    ...allCaseStudies.filter((study) => study.id === 28),
     ...allCaseStudies.filter((study) => study.id === 27),
     ...allCaseStudies.filter((study) => study.id === 20),
     ...allCaseStudies.filter((study) => study.id === 13),
@@ -383,7 +398,7 @@ const orderedCaseStudies = [
     ...allCaseStudies.filter((study) => study.id === 17),
     ...allCaseStudies.filter((study) => study.id === 15),
     ...allCaseStudies.filter((study) => study.id === 16),
-    ...allCaseStudies.filter((study) => Boolean(study.pdfUrl) && ![27, 20, 13, 23, 14, 19, 18, 21, 24, 22, 25, 26, 17, 15, 16].includes(study.id)),
+    ...allCaseStudies.filter((study) => Boolean(study.pdfUrl) && ![28, 27, 20, 13, 23, 14, 19, 18, 21, 24, 22, 25, 26, 17, 15, 16].includes(study.id)),
     ...allCaseStudies.filter((study) => !study.pdfUrl),
 ];
 

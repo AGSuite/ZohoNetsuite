@@ -439,6 +439,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: '/heron-design-and-distribution-zoho-case-study.pdf',
+        destination: 'https://kstiyvw2rekcbxpz.public.blob.vercel-storage.com/Zoho%20Case%20Studies/Heron_Design_and_Distribution_Zoho_Case_Study%20%281%29.pdf',
+      },
+      {
         source: '/connecting-property-management-operations-through-zoho-crm-and-wordpress-integration.pdf',
         destination: 'https://kstiyvw2rekcbxpz.public.blob.vercel-storage.com/Zoho%20Case%20Studies/Connecting%20Property%20Management%20Operations%20Through%20Zoho%20CRM%20and%20WordPress%20Integration.pdf',
       },
