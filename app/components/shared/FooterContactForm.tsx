@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { motion, useMotionValue, useTransform, animate } from "framer-motion";
 import Image from "next/image";
@@ -48,6 +48,8 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
   const router = useRouter();
   const [isClient, setIsClient] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [loadScripts, setLoadScripts] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
 
   const isNetSuite = platform === 'NetSuite';
   const isOdooContent = platform === 'Odoo' || contentVariant === 'Odoo';
@@ -237,6 +239,8 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
       }
     };
 
+    if (!loadScripts) return;
+
     let attempts = 0;
     const interval = setInterval(() => {
       attempts++;
@@ -248,11 +252,11 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
       if ((window as any).grecaptcha && (window as any).grecaptcha.render) {
         renderRecaptcha();
       }
-      if (attempts > 60) clearInterval(interval);
+      if (attempts > 200) clearInterval(interval);
     }, 100);
-  }, [platform, isNetSuite, config]);
+    return () => clearInterval(interval);
+  }, [platform, isNetSuite, config, loadScripts]);
 
-  const [loadScripts, setLoadScripts] = useState(false);
   useEffect(() => {
     if (!isClient) return;
     const observer = new IntersectionObserver((entries) => {
@@ -261,7 +265,7 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
         observer.disconnect();
       }
     }, { rootMargin: '600px' });
-    const target = document.getElementById('contact-form');
+    const target = sectionRef.current;
     if (target) observer.observe(target);
     return () => observer.disconnect();
   }, [isClient]);
@@ -273,10 +277,11 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
       {loadScripts && (
         <>
           <Script
-            src="https://www.google.com/recaptcha/api.js"
+            id="google-recaptcha-script"
+            src="https://www.google.com/recaptcha/api.js?render=explicit"
             async
             defer
-            strategy="lazyOnload"
+            strategy="afterInteractive"
           />
           <Script
             id={`wf_anal_${platform}`}
@@ -287,6 +292,7 @@ export default function FooterContactForm({ platform, contentVariant, embedded =
       )}
 
       <section
+        ref={sectionRef}
         id={embedded ? undefined : "contact-form"}
         className={embedded
           ? "relative w-full bg-transparent"

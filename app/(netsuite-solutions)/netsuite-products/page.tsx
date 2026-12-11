@@ -18,6 +18,27 @@ export const metadata: Metadata = buildMetadata({
   twitterData1: "26 minutes",
 });
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "AGSuite Technologies",
+  url: "https://www.agsuitetech.com/netsuite-products",
+  logo: "https://www.agsuitetech.com/images/logos/agsuite-logo.webp",
+  description:
+    "AGSuite Technologies offers a comprehensive range of Oracle NetSuite products and cloud-based ERP solutions, including NetSuite ERP, Accounting, CRM, OneWorld, SuiteAnalytics, SuiteCommerce, Planning & Budgeting, and India Localization. Explore intelligent business management solutions that help organizations automate operations, improve financial visibility, streamline workflows, ensure compliance, and accelerate digital transformation.",
+  telephone: "09461046161",
+  email: "contact@agsuitetech.com",
+};
+
 export default function NetSuiteProductsPage() {
-  return <NetSuiteSolutionsClient />;
+  return (
+    <>
+      <script
+        id="netsuite-products-organization-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <NetSuiteSolutionsClient />
+    </>
+  );
 }
