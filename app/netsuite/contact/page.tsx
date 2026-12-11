@@ -415,7 +415,7 @@ export default function ContactPage() {
                 className="mb-5"
               >
                 <Image
-                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.png"
+                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp"
                   alt="NetSuite Partner"
                   width={220}
                   height={64}

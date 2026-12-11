@@ -14,17 +14,17 @@ const publicDir = path.resolve(__dirname, "../public");
 
 const images = [
   // NSHeroSlider images (non-webp)
-  "images/Dashboard/indian localization 2 dashboard.jpg",
-  "images/Dashboard/mca_compliance_illustration.png",
-  "images/Dashboard/planing and budgeting 2 dashboard.jpg",
-  "images/Dashboard/netsuite Ai dashboard enhanced-Photoroom.png",
-  "images/lap/netsuite_cfo_consolidation_dashboard.png",
-  "images/lap/happy_cfo_netsuite_office.png",
-  "images/lap/netsuite_cfo_predictive_cashflow.png",
+  "images/Dashboard/indian localization 2 dashboard.webp",
+  "images/Dashboard/mca_compliance_illustration.webp",
+  "images/Dashboard/planing and budgeting 2 dashboard.webp",
+  "images/Dashboard/netsuite Ai dashboard enhanced-Photoroom.webp",
+  "images/lap/netsuite_cfo_consolidation_dashboard.webp",
+  "images/lap/happy_cfo_netsuite_office.webp",
+  "images/lap/netsuite_cfo_predictive_cashflow.webp",
   "images/lap/netsuitelap2.png",
   // Next AI page images (non-webp)
-  "images/lap/netsuite_ai_hero.png",
-  "images/lap/netsuite_cfo_ai_dashboard.png",
+  "images/lap/netsuite_ai_hero.webp",
+  "images/lap/netsuite_cfo_ai_dashboard.webp",
 ];
 
 async function convert() {

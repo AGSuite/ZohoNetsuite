@@ -89,14 +89,14 @@ export default function ZohoFsmPage() {
     {
       title: "Field Quoting & Billing",
       description: "Generate quotes and invoices on-site directly from the work order and accept digital payments instantly.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Service Contracts (SLA)",
       description: "Manage complex service level agreements and ensure your priority clients always get the fastest response.",
-      image: "/images/modules/fixed_assets_custom.png",
+      image: "/images/modules/fixed_assets_custom.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -110,7 +110,7 @@ export default function ZohoFsmPage() {
     {
       title: "Route Optimization",
       description: "Cut down on fuel costs and travel time with intelligent routing and live traffic integration.",
-      image: "/images/modules/supply_chain.png",
+      image: "/images/modules/supply_chain.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -127,7 +127,7 @@ export default function ZohoFsmPage() {
     {
       title: "Optimized Field Operations",
       description: "Zoho FSM turns your field service into a profit center. Maximize every technician's day and reduce total operational costs.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Reduce travel time by over 25%",
         "Increase daily job completion counts",
@@ -138,7 +138,7 @@ export default function ZohoFsmPage() {
     {
       title: "Empowered Field Technicians",
       description: "Give your team the tools they deserve. A dedicated mobile app handles everything from job context to billing on-site.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Native offline mobile app support",
         "Access equipment manuals and history",
@@ -160,7 +160,7 @@ export default function ZohoFsmPage() {
     {
       title: "Integrated Business Flows",
       description: "Your field service should never be a silo. Zoho FSM syncs natively with CRM, Inventory, and Accounting.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Seamless lead-to-work order flow",
         "Real-time parts inventory sync",

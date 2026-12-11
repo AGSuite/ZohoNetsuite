@@ -76,7 +76,7 @@ function EventsSection() {
                                 "/images/Events/5th-anniversary/5thaniversary-2.webp",
                                 "/images/Events/5th-anniversary/5thaniversary-3.webp",
                                 "/images/Events/5th-anniversary/5thaniversary-4.webp",
-                                "/images/Events/5th-anniversary/5thaniversary-5.jpg",
+                                "/images/Events/5th-anniversary/5thaniversary-5.webp",
                                 "/images/Events/5th-anniversary/5thaniversary-6.webp",
                                 "/images/Events/5th-anniversary/5thaniversary-1.webp",
                                 "/images/Events/5th-anniversary/5thaniversary-2.webp",

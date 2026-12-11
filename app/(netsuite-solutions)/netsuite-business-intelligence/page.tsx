@@ -78,7 +78,7 @@ export default function NetSuiteBIPage() {
       title: "Real-Time Dashboards",
       description:
         "Fully customizable role-based dashboards with live KPI tiles, charts, and reminders — updated in real time without any manual refresh.",
-      image: "/images/netsuiteimages/ns_visibility_dash.png",
+      image: "/images/netsuiteimages/ns_visibility_dash.webp",
       color: "#1e8a9e",
       rgb: "14,108,130",
     },
@@ -86,7 +86,7 @@ export default function NetSuiteBIPage() {
       title: "Advanced Reporting",
       description:
         "Drag-and-drop report builder with 200+ pre-built financial, sales, and operational templates ready to use out of the box.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#3b5299",
       rgb: "40,65,145",
     },
@@ -94,7 +94,7 @@ export default function NetSuiteBIPage() {
       title: "SuiteAnalytics Workbench",
       description:
         "Explore and analyze data with an interactive pivot table engine, visual chart builder, and saved dataset queries.",
-      image: "/images/modules/budgeting_planning_custom.png",
+      image: "/images/modules/budgeting_planning_custom.webp",
       color: "#8b3a6a",
       rgb: "125,42,88",
     },
@@ -102,7 +102,7 @@ export default function NetSuiteBIPage() {
       title: "KPI Tracking",
       description:
         "Define and monitor key performance indicators with automated threshold alerts and color-coded scorecards for every team.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -134,7 +134,7 @@ export default function NetSuiteBIPage() {
       title: "Mobile Analytics",
       description:
         "Access dashboards, reports, and KPI alerts on any iOS or Android device — stay connected to business performance from anywhere.",
-      image: "/images/netsuiteimages/ns_low_code_dev.png",
+      image: "/images/netsuiteimages/ns_low_code_dev.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -150,7 +150,7 @@ export default function NetSuiteBIPage() {
       title: "Operational Reports",
       description:
         "Combine data from multiple NetSuite modules into a single operational view — projects, HR, purchasing, and logistics together.",
-      image: "/images/netsuiteimages/ns_automation_dash.png",
+      image: "/images/netsuiteimages/ns_automation_dash.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -158,7 +158,7 @@ export default function NetSuiteBIPage() {
       title: "Scheduled Reporting",
       description:
         "Schedule any report or snapshot to be automatically generated and emailed to stakeholders daily, weekly, or monthly.",
-      image: "/images/modules/period_close_custom.png",
+      image: "/images/modules/period_close_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -166,7 +166,7 @@ export default function NetSuiteBIPage() {
       title: "Custom Visualizations",
       description:
         "Create bespoke bar, line, funnel, scatter, and heat-map charts — then embed them on any dashboard or report layout.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -176,37 +176,37 @@ export default function NetSuiteBIPage() {
     {
       title: "Real-Time Business Insights",
       description: "Monitor KPIs and financial metrics live — without waiting for batch reports or manual data pulls from disconnected systems.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: ["Live KPI tile dashboards", "Instant drill-down to transactions", "Role-specific access for every team", "Scheduled report delivery to inbox"],
     },
     {
       title: "Self-Service Analytics",
       description: "Empower every business user to build their own reports and visualizations — no IT ticket required.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
       points: ["Drag-and-drop report builder", "200+ pre-built templates", "Pivot tables and chart builder", "Shareable saved views across teams"],
     },
     {
       title: "Predictive Intelligence",
       description: "Leverage AI and machine learning to forecast trends, surface anomalies, and identify opportunities before competitors do.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
       points: ["AI-driven revenue forecasting", "Cash flow projection models", "Anomaly detection in real time", "Trend-based demand planning"],
     },
     {
       title: "Unified Data Platform",
       description: "Eliminate data silos by connecting finance, sales, inventory, and HR in a single analytics source of truth.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: ["Single source of truth across modules", "Cross-functional consolidated reports", "Eliminate manual spreadsheet merges", "Real-time sync — no data lag"],
     },
     {
       title: "Mobile & Remote Access",
       description: "Stay connected to business performance from any device — get notified when critical KPIs breach thresholds.",
-      image: "/images/benefits/benefit_sc_omnichannel.png",
+      image: "/images/benefits/benefit_sc_omnichannel.webp",
       points: ["Full dashboard access on iOS & Android", "Push alerts for KPI thresholds", "Offline report caching", "Responsive design for all screens"],
     },
     {
       title: "Enterprise-Grade Security",
       description: "Control exactly who sees which reports and data with field-level permissions and comprehensive audit trails.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: ["Role-based report access controls", "Field-level data security", "Full audit trails for report access", "SOC 2 certified platform infrastructure"],
     },
   ];
@@ -305,7 +305,7 @@ export default function NetSuiteBIPage() {
                 {/* Main image */}
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
                   <Image
-                    src="/images/hero/business_intelligence_hero.png"
+                    src="/images/hero/business_intelligence_hero.webp"
                     alt="NetSuite Business Intelligence Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"
@@ -434,7 +434,7 @@ export default function NetSuiteBIPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/business intelligence 2.jpg"
+                    src="/images/Dashboard/business intelligence 2.webp"
                     alt="NetSuite Business Intelligence Analytics Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

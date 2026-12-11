@@ -34,7 +34,7 @@ export default function ZohoSitesPage() {
     {
       title: "Visual Page Builder",
       description: "Build beautiful, responsive websites with a simple drag-and-drop interface. No coding required.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -76,14 +76,14 @@ export default function ZohoSitesPage() {
     {
       title: "Analytics Integration",
       description: "Track visitor behavior and website performance with native Zoho Analytics and Google Analytics support.",
-      image: "/images/modules/gbm_global_reporting.png",
+      image: "/images/modules/gbm_global_reporting.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Forms & Popups",
       description: "Capture leads and engage visitors with customizable forms, surveys, and promotional popups.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -104,7 +104,7 @@ export default function ZohoSitesPage() {
     {
       title: "Social Media Sync",
       description: "Pull in your social media feeds or automatically post website updates to your social networks.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -121,7 +121,7 @@ export default function ZohoSitesPage() {
     {
       title: "Stunning Visual Presence",
       description: "Create a world-class website that captures your brand's essence and wows your visitors from the very first click.",
-      image: "/images/benefits/benefit_crm_marketing_roi.png",
+      image: "/images/benefits/benefit_crm_marketing_roi.webp",
       points: [
         "Modern, high-conversion layouts",
         "Pixel-perfect design control",
@@ -132,7 +132,7 @@ export default function ZohoSitesPage() {
     {
       title: "Frictionless Web Scaling",
       description: "As your business grows, your website scales with you. No need to worry about hosting, security, or performance limits.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: [
         "Enterprise-grade cloud hosting",
         "Scales to handle peak traffic",
@@ -143,7 +143,7 @@ export default function ZohoSitesPage() {
     {
       title: "Marketing-Ready Architecture",
       description: "Your website is your best salesperson. Zoho Sites is built to help you capture leads and convert them into customers.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Native CRM lead capture sync",
         "Built-in landing page builder",
@@ -179,7 +179,7 @@ export default function ZohoSitesPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/lap/lap2.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-sites-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-sites-dashboard.webp"
       heroCard1={{
         title: "Zero Coding Required",
         subtitle: "Build premium sites with ease.",

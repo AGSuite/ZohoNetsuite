@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "AGSuite Technologies delivers Zoho Low-Code Development solutions to build custom apps faster, automate workflows, and scale business operations efficiently.",
   path: "/zoho/low-code-application-development",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoLowCodeApplicationDevelopmentLayout({

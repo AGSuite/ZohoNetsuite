@@ -27,7 +27,7 @@ export default function ZohoCampaignsPage() {
     {
       title: "Email Marketing",
       description: "Design beautiful, responsive emails with an easy-to-use drag-and-drop editor.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -94,7 +94,7 @@ export default function ZohoCampaignsPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/lap/lap1.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.webp"
       heroCard1={{
         title: "Send with Precision",
         subtitle: "Reach the right inbox, every time.",

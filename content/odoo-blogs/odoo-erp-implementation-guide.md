@@ -8,7 +8,7 @@
 - **SEO title:** Odoo ERP Implementation Guide: Process and Checklist
 - **SEO description:** Plan a successful Odoo ERP implementation with a practical guide to scope, timelines, costs, migration, testing, training, go-live, and support.
 - **Keywords:** Odoo ERP implementation, Odoo implementation guide, Odoo implementation partner, Odoo implementation process, Odoo ERP migration, Odoo consulting
-- **Featured image:** `/images/odoo/blogs/odoo-erp-implementation-guide.png`
+- **Featured image:** `/images/odoo/blogs/odoo-erp-implementation-guide.webp`
 - **Image alt text:** Business team planning an Odoo ERP implementation across finance, CRM, inventory, manufacturing, and analytics
 
 # Odoo ERP Implementation Guide: Process, Timeline, Costs, and Checklist

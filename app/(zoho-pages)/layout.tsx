@@ -26,18 +26,18 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/zoho`,
     images: [
       {
-        url: `${SITE_URL}/images/og/og-zoho.jpg`,
+        url: `${SITE_URL}/images/og/og-zoho.webp`,
         width: 1200,
         height: 630,
         alt: "Zoho Solutions by AGSuite",
-        type: "image/jpeg",
+        type: "image/webp",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     site: "@AGSuiteTech",
-    images: [{ url: `${SITE_URL}/images/og/og-zoho.jpg`, alt: "Zoho Solutions" }],
+    images: [{ url: `${SITE_URL}/images/og/og-zoho.webp`, alt: "Zoho Solutions" }],
   },
 };
 

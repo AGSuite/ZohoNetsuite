@@ -35,7 +35,7 @@ export default function NetSuiteFooter() {
                         {/* NetSuite Partner Badge */}
                         <div className="mb-6">
                             <Image
-                                src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.png"
+                                src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp"
                                 alt="NetSuite Partner"
                                 width={180}
                                 height={60}

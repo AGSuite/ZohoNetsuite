@@ -41,7 +41,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "Omnichannel Support (Desk)",
       description: "Integrate customer support directly with your sales data for a complete customer lifecycle view.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "The Ultimate CX Platform",
       description: "Break down the wall between sales, marketing, and support. Zoho CRM Plus provides a unified platform to deliver exceptional customer experiences.",
-      image: "/images/zoho-crm-plus-benefits/cx-platform.png",
+      image: "/images/zoho-crm-plus-benefits/cx-platform.webp",
       points: [
         "Unify every stage of the customer journey",
         "Seamless data flow between sales and support",
@@ -132,7 +132,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "Unbeatable Team Productivity",
       description: "Empower your teams to work together. From marketing handoffs to support escalations, everything happens on one platform.",
-      image: "/images/zoho-crm-plus-benefits/team-productivity.png",
+      image: "/images/zoho-crm-plus-benefits/team-productivity.webp",
       points: [
         "Eliminate app switching and context loss",
         "Shared customer context for all teams",
@@ -143,7 +143,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "Data-Driven CX Decisions",
       description: "Measure what matters. With cross-app analytics, you can see exactly how marketing spend or support quality impacts your sales line.",
-      image: "/images/zoho-crm-plus-benefits/data-decisions.png",
+      image: "/images/zoho-crm-plus-benefits/data-decisions.webp",
       points: [
         "Unified dashboards for CX metrics",
         "Closed-loop attribution from click to close",
@@ -154,7 +154,7 @@ export default function ZohoCRMPlusPage() {
     {
       title: "Simplified Administration",
       description: "Stop managing individual apps. CRM Plus gives you one place to manage users, security, and billing for your entire customer suite.",
-      image: "/images/zoho-crm-plus-benefits/admin.png",
+      image: "/images/zoho-crm-plus-benefits/admin.webp",
       points: [
         "One admin console for 8 powerful apps",
         "Unified user management and SSO",

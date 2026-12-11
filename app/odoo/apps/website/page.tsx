@@ -106,7 +106,7 @@ const benefits = [
       "Image alt-tag management",
       "Structured schema markup",
     ],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Manage all content without IT",
@@ -142,7 +142,7 @@ const benefits = [
       "Event registration pages",
       "eCommerce storefront link",
     ],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

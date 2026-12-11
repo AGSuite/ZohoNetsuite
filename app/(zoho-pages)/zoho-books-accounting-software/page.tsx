@@ -34,7 +34,7 @@ export default function ZohoBooksPage() {
     {
       title: "Invoicing",
       description: "Create professional invoices, set up recurring billing, and get paid faster with online payment gateways.",
-      image: "/images/modules/e_invoicing.png",
+      image: "/images/modules/e_invoicing.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -48,14 +48,14 @@ export default function ZohoBooksPage() {
     {
       title: "Expense Tracking",
       description: "Record and categorize business expenses, upload receipts, and stay on top of your spending effortlessly.",
-      image: "/images/modules/expense_management_custom.png",
+      image: "/images/modules/expense_management_custom.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Banking",
       description: "Connect your bank accounts, fetch statements automatically, and reconcile transactions in seconds.",
-      image: "/images/modules/bank_reconciliation_custom.png",
+      image: "/images/modules/bank_reconciliation_custom.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -69,28 +69,28 @@ export default function ZohoBooksPage() {
     {
       title: "GST & Tax Compliance",
       description: "Automatically calculate taxes, generate GST-compliant invoices, and file returns with ease.",
-      image: "/images/modules/gst_management.png",
+      image: "/images/modules/gst_management.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Purchase Orders",
       description: "Create and send purchase orders, track deliveries, and convert them into bills seamlessly.",
-      image: "/images/modules/procurement.png",
+      image: "/images/modules/procurement.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Financial Reporting",
       description: "Gain insights with over 50+ financial reports, including P&L, balance sheets, and cash flow statements.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Client Portal",
       description: "Give your clients a secure space to view invoices, make payments, and discuss estimates.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -111,7 +111,7 @@ export default function ZohoBooksPage() {
     {
       title: "Multi-Currency support",
       description: "Record transactions in multiple currencies and handle global business operations with automated exchange rates.",
-      image: "/images/modules/gbm_multi_currency.png",
+      image: "/images/modules/gbm_multi_currency.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoBooksPage() {
     {
       title: "End-to-End Accounting",
       description: "Manage every aspect of your finances from one place. Zoho Books connects your sales, purchases, and banking into a single source of truth.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: [
         "Unified view of cash flow and health",
         "Direct integration with CRM and Inventory",
@@ -132,7 +132,7 @@ export default function ZohoBooksPage() {
     {
       title: "Automated Workflows",
       description: "Eliminate manual data entry and repetitive tasks. Set up rules to automate invoicing, reminders, and payment processing.",
-      image: "/images/benefits/zoho_books_benefit_automation.png",
+      image: "/images/benefits/zoho_books_benefit_automation.webp",
       points: [
         "Schedule professional recurring invoices",
         "Automated payment reminders for clients",
@@ -154,7 +154,7 @@ export default function ZohoBooksPage() {
     {
       title: "Global Tax Compliance",
       description: "Stay compliant wherever you do business. Zoho Books handles GST, VAT, and other local taxes automatically based on your region.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: [
         "Automatic GST calculation and filing",
         "E-invoicing and E-way bill generation",

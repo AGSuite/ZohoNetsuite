@@ -41,7 +41,7 @@ export default function ZohoDeskPage() {
     {
       title: "Omnichannel Support",
       description: "Engage with customers on email, phone, live chat, social media, and WhatsApp without switching tabs.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -132,7 +132,7 @@ export default function ZohoDeskPage() {
     {
       title: "Efficiency at Scale",
       description: "Scale your support team without increasing headcount. Automate the low-value tasks and let your agents focus on critical resolutions.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Automated routing and skill-based assignment",
         "Pre-built templates and canned responses",
@@ -143,7 +143,7 @@ export default function ZohoDeskPage() {
     {
       title: "Happier Customers",
       description: "Provide the fast, accurate, and multi-channel support that your customers expect. Reduce churn by delivering excellence consistently.",
-      image: "/images/people/zoho_desk_benefit_happier_customers.png",
+      image: "/images/people/zoho_desk_benefit_happier_customers.webp",
       points: [
         "Support on email, chat, social, and phone",
         "Transparent ticket status for customers",
@@ -178,7 +178,7 @@ export default function ZohoDeskPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_solutions_hero_person.png"
+      heroImage="/images/people/zoho_solutions_hero_person.webp"
       whatIsImage="/images/zoho-dashboards/zoho-desk.webp"
       heroCard1={{
         title: "Omnichannel Support",

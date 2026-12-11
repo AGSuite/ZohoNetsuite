@@ -62,7 +62,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Unified Database",
       description: "Manage all your business data in a secure, relational database designed to scale with your apps.",
-      image: "/images/modules/analytics_data_prep.png",
+      image: "/images/modules/analytics_data_prep.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -76,14 +76,14 @@ export default function ZohoCreatorPage() {
     {
       title: "BI & Analytics",
       description: "Build interactive dashboards and detailed reports to visualize the data captured in your custom apps.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Multi-Persona Portals",
       description: "Create secure portals for your customers, partners, and vendors with tailored views and access.",
-      image: "/images/modules/vendor_statement.png",
+      image: "/images/modules/vendor_statement.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -111,7 +111,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Serverless Functions",
       description: "Execute complex backend logic and integrate with external systems using reliable serverless functions.",
-      image: "/images/modules/supply_chain.png",
+      image: "/images/modules/supply_chain.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -132,7 +132,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Unmatched Flexibility",
       description: "Build the exact application your business needs. No compromised features, no 'off-the-shelf' limitations — just perfect fit.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Tailor-made modules and field sets",
         "Visual builders for forms and logic",
@@ -143,7 +143,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Seamless Connectivity",
       description: "Your custom apps don't live in a silo. Zoho Creator acts as the glue that connects your entire business tech stack effortlessly.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Built-in connectors for 600+ apps",
         "Robust APIs for custom integrations",
@@ -154,7 +154,7 @@ export default function ZohoCreatorPage() {
     {
       title: "Enterprise Reliability",
       description: "Scale from a single app to a company-wide ecosystem. Zoho Creator provides the performance and security that large organizations demand.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "Reliable cloud infrastructure and uptime",
         "Fine-grained access and data security",
@@ -179,7 +179,7 @@ export default function ZohoCreatorPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_analytics_hero.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-creator-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-creator-dashboard.webp"
       pricingInfo={{
         description: "Choose a plan that fits your development scale and user base. Unleash the power of custom applications today.",
         plans: [

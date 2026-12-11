@@ -26,7 +26,7 @@ const caseStudies: CaseStudy[] = [
         id: 2,
         title: "Zoho for Business Consulting & Services Industry Sector",
         description: "A leading managed consulting provider streamlines its client management and service delivery.",
-        image: "/images/case-studies/cs_consulting_operations.png",
+        image: "/images/case-studies/cs_consulting_operations.webp",
         company: "Business Consulting",
         industry: "Business Consulting & Services",
         recipientEmail: "shivam@agsuitetech.com"
@@ -35,7 +35,7 @@ const caseStudies: CaseStudy[] = [
         id: 3,
         title: "Zoho for Financial Services",
         description: "Modernizing financial operations with an automated approach to data gathering and analysis.",
-        image: "/images/case-studies/cs_financial_services_office.png",
+        image: "/images/case-studies/cs_financial_services_office.webp",
         company: "Financial Services",
         industry: "Financial Services",
         recipientEmail: "shivam@agsuitetech.com"

@@ -49,21 +49,21 @@ export default function ZohoSprintsPage() {
     {
       title: "Backlog Management",
       description: "Prioritize your user stories and manage your product backlog effectively to ensure you're always working on high-value tasks.",
-      image: "/images/modules/supply_chain.png",
+      image: "/images/modules/supply_chain.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Agile Reports",
       description: "Monitor your team's progress with Burndown, Burnup, and Velocity charts to identify bottlenecks and optimize performance.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
     {
       title: "Timesheets",
       description: "Track the time spent on every task and story across your sprints for accurate billing and resource planning.",
-      image: "/images/modules/period_close_custom.png",
+      image: "/images/modules/period_close_custom.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -122,7 +122,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Unmatched Team Agility",
       description: "Empower your team to adapt quickly to changing requirements and deliver high-quality software faster than ever.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "True agile planning and execution",
         "Visual progress tracking for all",
@@ -155,7 +155,7 @@ export default function ZohoSprintsPage() {
     {
       title: "Seamless Project Ecosystem",
       description: "Integrate Zoho Sprints with your favorite tools to create a truly connected agile development environment.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Native Zoho Projects integration",
         "Connect with GitHub and Bitbucket",

@@ -82,7 +82,7 @@ const data: IndustryPageData = {
     {
       title: "Cloud-Based Solutions",
       description: "Offering cloud-based software and technology solutions that provide flexibility, accessibility, and scalability to businesses.",
-      image: "/images/people/zoho_one_hero.jpg",
+      image: "/images/people/zoho_one_hero.webp",
     },
     {
       title: "Global Business Management",

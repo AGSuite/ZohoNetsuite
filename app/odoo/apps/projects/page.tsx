@@ -76,7 +76,7 @@ const benefits = [
     title: "Live project profitability control",
     description: "Never wait until project completion to find out if you made a profit. Compare logged timesheet costs and supplier expenses against revenue in real time.",
     points: ["Real-time labor cost tracking", "Vendor expense attribution", "Live gross margin visibility", "Budget vs. actual variance"],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Automated project-to-invoice billing",
@@ -94,7 +94,7 @@ const benefits = [
     title: "Enhanced client communication & trust",
     description: "Provide clients with transparent self-service access to milestone progress, approved deliverables, and project discussions.",
     points: ["Dedicated client portal", "Collaborative task discussions", "Digital document sharing", "Faster sign-offs & approvals"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

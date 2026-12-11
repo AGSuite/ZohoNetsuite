@@ -117,7 +117,7 @@ export default function NetSuiteConnectorPage() {
         "Multi-GSTIN & multi-state support",
       ],
       link: "/india-localization-for-netsuite",
-      image: "/images/Dashboard/indian localization 2 dashboard.jpg",
+      image: "/images/Dashboard/indian localization 2 dashboard.webp",
       icon: IndianRupee,
       tag: "Compliance",
       color: "blue",
@@ -135,7 +135,7 @@ export default function NetSuiteConnectorPage() {
         "Payroll export & manager approval workflow",
       ],
       link: "/smart-commission-app",
-      image: "/images/Dashboard/smart commision dashboard.jpg",
+      image: "/images/Dashboard/smart commision dashboard.webp",
       icon: DollarSign,
       tag: "Revenue",
       color: "blue",
@@ -153,7 +153,7 @@ export default function NetSuiteConnectorPage() {
         "SuiteScript & configuration backup",
       ],
       link: "/netsuite-data-backup-solution",
-      image: "/images/Dashboard/netsuite data backup dashboard.jpg",
+      image: "/images/Dashboard/netsuite data backup dashboard.webp",
       icon: ShieldCheck,
       tag: "Security",
       color: "blue",
@@ -171,7 +171,7 @@ export default function NetSuiteConnectorPage() {
         "Multi-marketplace support",
       ],
       link: "/amazon-netsuite-connector",
-      image: "/images/Dashboard/Amazon netsuite connector dashboard.jpg",
+      image: "/images/Dashboard/Amazon netsuite connector dashboard.webp",
       icon: ShoppingBag,
       tag: "Connector",
       color: "blue",
@@ -189,7 +189,7 @@ export default function NetSuiteConnectorPage() {
         "Refund & fulfilment automation",
       ],
       link: "/shopify-netsuite-connector",
-      image: "/images/Dashboard/shopify connector dashboard.jpg",
+      image: "/images/Dashboard/shopify connector dashboard.webp",
       icon: ShoppingCart,
       tag: "Connector",
       color: "blue",
@@ -207,7 +207,7 @@ export default function NetSuiteConnectorPage() {
         "Configurable product sync",
       ],
       link: "/magento-2-netsuite-connector",
-      image: "/images/Dashboard/Magento Connector Dashboard.jpg",
+      image: "/images/Dashboard/Magento Connector Dashboard.webp",
       icon: Layers,
       tag: "Connector",
       color: "blue",
@@ -225,7 +225,7 @@ export default function NetSuiteConnectorPage() {
         "SuiteTalk & REST API expertise",
       ],
       link: "/netsuite/contact",
-      image: "/images/Dashboard/netsuite_erp_dashboard_realistic.png",
+      image: "/images/Dashboard/netsuite_erp_dashboard_realistic.webp",
       icon: Code,
       tag: "Custom",
       color: "blue",
@@ -289,7 +289,7 @@ export default function NetSuiteConnectorPage() {
             <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 1.0, delay: 0.4 }} className="relative hidden lg:flex items-center justify-center" style={{ minHeight: 460 }}>
               <div className="relative w-[88%] ml-auto">
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/netsuiteimages/Netsuiteaddonheroimg.jpeg" alt="NetSuite Add-Ons and Connectors" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
+                  <Image src="/images/netsuiteimages/Netsuiteaddonheroimg.webp" alt="NetSuite Add-Ons and Connectors" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 }} className="absolute bottom-4 left-4 right-4 bg-white rounded-xl px-4 py-3.5 shadow-xl flex items-center gap-3">
                     <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style={{ background: 'linear-gradient(135deg,#1e3a8a,#2563eb)' }}><Layers className="w-5 h-5 text-white" /></div>
@@ -369,7 +369,7 @@ export default function NetSuiteConnectorPage() {
                 className="flex items-center justify-center rounded-2xl"
                 style={{ minHeight: 340 }}
               >
-                <Image src="/images/netsuiteimages/netsuiteaddonsecondsec.jpeg" alt="NetSuite Add-Ons and Connectors" width={1400} height={900} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw" className="w-full h-auto rounded-xl object-contain border-4 border-indigo-200 shadow-2xl shadow-indigo-900/20" priority />
+                <Image src="/images/netsuiteimages/netsuiteaddonsecondsec.webp" alt="NetSuite Add-Ons and Connectors" width={1400} height={900} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw" className="w-full h-auto rounded-xl object-contain border-4 border-indigo-200 shadow-2xl shadow-indigo-900/20" priority />
               </motion.div>
               <motion.div
                 initial={{ opacity: 0, x: isMobile ? 0 : 30 }}
@@ -634,7 +634,7 @@ export default function NetSuiteConnectorPage() {
               >
                 <div className="relative w-full h-64 sm:h-72 lg:h-80">
                   <Image
-                    src="/images/netsuiteimages/addons/addons_hero.png"
+                    src="/images/netsuiteimages/addons/addons_hero.webp"
                     alt="How Are Add-Ons Priced"
                     fill
                     className="object-cover object-center transform hover:scale-105 transition-transform duration-500"

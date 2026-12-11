@@ -94,7 +94,7 @@ const benefits = [
     title: "Workflows that scale with you",
     description: "Adapt stages, permissions, activities, fields, and integrations as your sales process and operating model evolve.",
     points: ["Configurable stages", "Role-based access", "Custom fields and rules", "Integration-ready platform"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

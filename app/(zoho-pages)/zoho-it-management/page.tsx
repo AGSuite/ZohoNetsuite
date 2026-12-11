@@ -55,7 +55,7 @@ export default function ZohoITManagementPage() {
     {
       title: "Security & Compliance",
       description: "Ensure enterprise-grade security with vulnerability assessments and automated compliance audits.",
-      image: "/images/zoho-mail-modules/secure-email.png",
+      image: "/images/zoho-mail-modules/secure-email.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -104,14 +104,14 @@ export default function ZohoITManagementPage() {
     {
       title: "Network Security (NetFlow)",
       description: "Analyze network traffic patterns and identify potential security threats before they impact operations.",
-      image: "/images/modules/gst_validation.png",
+      image: "/images/modules/gst_validation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Strategic IT BI",
       description: "Gain actionable insights into your IT performance with powerful analytics and custom reporting.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoITManagementPage() {
     {
       title: "Unified IT Operations",
       description: "Eliminate tool sprawl and data silos. Zoho IT Management provides a single platform to manage your entire IT ecosystem.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Single source for IT operations",
         "Consistent security policies",
@@ -132,7 +132,7 @@ export default function ZohoITManagementPage() {
     {
       title: "Proactive Issue Resolution",
       description: "Identify and resolve IT issues before they impact your business operations and employee productivity.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Real-time alerts and monitoring",
         "Automated incident workflows",
@@ -143,7 +143,7 @@ export default function ZohoITManagementPage() {
     {
       title: "Hardened Security Posture",
       description: "Protect your organization from evolving cyber threats with integrated security and compliance management.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "Automated patch management",
         "Vulnerability assessment tools",
@@ -154,7 +154,7 @@ export default function ZohoITManagementPage() {
     {
       title: "Maximized IT ROI",
       description: "Optimize your IT spend and improve service delivery with powerful analytics and efficient workflows.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Detailed IT asset tracking",
         "Optimized cloud resource usage",
@@ -178,8 +178,8 @@ export default function ZohoITManagementPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/lap/dt_system_integration_1780919102768.png"
-      whatIsImage="/images/zoho-dashboards/zoho-it-mgmt-dashboard.png"
+      heroImage="/images/lap/dt_system_integration_1780919102768.webp"
+      whatIsImage="/images/zoho-dashboards/zoho-it-mgmt-dashboard.webp"
       heroCard1={{
         title: "100% Security",
         subtitle: "Integrated compliance and protection.",

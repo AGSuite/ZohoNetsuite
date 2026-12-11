@@ -241,7 +241,7 @@ export default function ZohoServicesClient() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/people/zoho_solutions_hero_person.png"
+                    src="/images/people/zoho_solutions_hero_person.webp"
                     alt="Zoho Specialist Services"
                     fill
                     className="object-cover object-top"

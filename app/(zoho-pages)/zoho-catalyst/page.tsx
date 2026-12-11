@@ -42,7 +42,7 @@ export default function ZohoCatalystPage() {
     {
       title: "NoSQL Database",
       description: "A secure, scalable, and schema-less database designed for high-performance applications.",
-      image: "/images/modules/analytics_data_prep.png",
+      image: "/images/modules/analytics_data_prep.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -56,7 +56,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Authentication",
       description: "Integrated user management and authentication services with support for multiple providers.",
-      image: "/images/zoho-mail-modules/secure-email.png",
+      image: "/images/zoho-mail-modules/secure-email.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -70,7 +70,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Smart Objects",
       description: "Simplify complex data operations with intelligent data models and automated relationships.",
-      image: "/images/modules/accounts_receivable_custom.png",
+      image: "/images/modules/accounts_receivable_custom.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -84,7 +84,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Event Listeners",
       description: "Trigger functions automatically in response to events from various Zoho and third-party services.",
-      image: "/images/modules/gst_validation.png",
+      image: "/images/modules/gst_validation.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -122,7 +122,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Focus on Code, Not Infra",
       description: "Catalyst handles all the heavy lifting of infrastructure management, from provisioning and scaling to security and patching.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Zero server maintenance",
         "Automated resource scaling",
@@ -133,7 +133,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Extreme Operational Speed",
       description: "Build and deploy mission-critical applications at the speed of your ideas. Reduce your time-to-market significantly.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "Instant function deployments",
         "Pre-built authentication & DB",
@@ -144,7 +144,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Enterprise-Grade Reliability",
       description: "Your applications run on Zoho's world-class cloud infrastructure, ensuring high availability and robust security.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "99.9% infrastructure uptime",
         "End-to-end data encryption",
@@ -155,7 +155,7 @@ export default function ZohoCatalystPage() {
     {
       title: "Zero-Waste Pricing",
       description: "Pay only for what you use. No upfront costs, no minimum commitments — just transparent, execution-based billing.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Millions of free executions/month",
         "Pay-as-you-go model",
@@ -180,7 +180,7 @@ export default function ZohoCatalystPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_catalyst_hero.svg"
-      whatIsImage="/images/zoho-dashboards/zoho-catalyst-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-catalyst-dashboard.webp"
       heroCard1={{
         title: "10x Faster Dev",
         subtitle: "Zero server management overhead.",

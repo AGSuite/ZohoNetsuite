@@ -57,49 +57,49 @@ export default function IndiaLocalizationClient() {
     {
       title: "GST Advanced Features",
       description: "GSTIN Validation and GSTR 2B Reconciliation within NetSuite. Ensure your tax filings are accurate and your vendors are compliant with real-time validation and automated reconciliation tools.",
-      image: "/images/modules/gst_validation.png",
+      image: "/images/modules/gst_validation.webp",
       rgb: "6,95,70"
     },
     {
       title: "Streamlined TDS Compliance",
       description: "Our platform streamlines TDS management through customized setup of company, subsidiary and vendor details. It automates TDS calculations per government rules and vendor types for accuracy and compliance. The platform manages threshold limits and PAN rules, generates Form 26Q, and enables automatic GL posting to designated accounts.",
-      image: "/images/modules/tds_compliance.png",
+      image: "/images/modules/tds_compliance.webp",
       rgb: "124,45,18"
     },
     {
       title: "TDS Advanced Features",
       description: "TDS on Vendor PrePayment, TDS Challan, TXT File Generation for eTDS Return, 194Q & 206(1H). Handle complex TDS scenarios with automated processes for prepayments and statutory file generation.",
-      image: "/images/modules/tds_advanced.png",
+      image: "/images/modules/tds_advanced.webp",
       rgb: "76,29,149"
     },
     {
       title: "Auto TCS Calculation",
       description: "TCS details setup on company/subsidiary, TCS detail setup on Customer records. Automatic tax calculation of TCS based on government rules, automatic GL posting in specific TCS Accounts. TCS Report: Form 27EQ.",
-      image: "/images/modules/tcs_calculation.png",
+      image: "/images/modules/tcs_calculation.webp",
       rgb: "12,74,110"
     },
     {
       title: "E-Invoicing",
       description: "Integrates NetSuite with E-invoice Portal via our GSP Partner. Invoices created in NetSuite are validated and sent to E-invoice Portal in JSON Format via APIs. IRN and QR Code is generated and received back to NetSuite automatically. QR code is printed on existing invoice PDF.",
-      image: "/images/modules/e_invoicing.png",
+      image: "/images/modules/e_invoicing.webp",
       rgb: "113,63,18"
     },
     {
       title: "E-Way Bill",
       description: "NetSuite Integration with E-Way Bill Portal. E-Way Bill Registration, EBN Generation, receipt and store on the invoice record in NetSuite. Print E-Way Bill PDF, support B2B, B2C, Export, Error Handling and detailed Reports.",
-      image: "/images/modules/eway_bill.png",
+      image: "/images/modules/eway_bill.webp",
       rgb: "19,78,74"
     },
     {
       title: "Vendor Statement",
       description: "Easily generate detailed vendor statements, enabling clear visibility into outstanding balances, transaction history, and payment schedules, enhancing transparency and vendor relations.",
-      image: "/images/modules/vendor_statement.png",
+      image: "/images/modules/vendor_statement.webp",
       rgb: "131,24,67"
     },
     {
       title: "MSME Reporting",
       description: "Access streamlined reporting tailored for MSME compliance, facilitating accurate tracking and timely submissions in accordance with regulatory standards for small and medium-sized enterprises.",
-      image: "/images/modules/msme_reporting.png",
+      image: "/images/modules/msme_reporting.webp",
       rgb: "30,58,138"
     },
     {
@@ -153,17 +153,17 @@ export default function IndiaLocalizationClient() {
     {
       title: "Compliance Complexity",
       description: "India Localization for NetSuite simplifies compliance by providing a customizable, cloud-based solution tailored to meet the specific GST and TDS requirements of Indian businesses.",
-      image: "/images/netsuiteimages/india_tax_compliance_complexity.png"
+      image: "/images/netsuiteimages/india_tax_compliance_complexity.webp"
     },
     {
       title: "Data Accuracy and Compliance Risk",
       description: "India Localization for NetSuite automates tax calculations and transaction identification, reducing the risk of inaccuracies and ensuring compliance with regulatory requirements.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png"
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp"
     },
     {
       title: "Scalability and Adaptability",
       description: "India Localization for NetSuite offers scalability and flexibility to accommodate the changing needs of businesses, allowing them to seamlessly adjust to new GST and TDS regulations and scale their operations without disruption.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png"
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp"
     }
   ];
 
@@ -272,7 +272,7 @@ export default function IndiaLocalizationClient() {
             >
               <div className="relative w-full h-full flex items-center justify-center p-4">
                 <Image
-                  src="/images/Dashboard/indian localization 2 dashboard.jpg"
+                  src="/images/Dashboard/indian localization 2 dashboard.webp"
                   alt="NetSuite India Localization Solution Dashboard"
                   width={900}
                   height={600}

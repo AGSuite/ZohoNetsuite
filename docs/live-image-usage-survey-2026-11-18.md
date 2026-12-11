@@ -12,7 +12,7 @@ One proposed candidate is still used by a production page and must be kept:
 
 | Image | Live page | Status | Action |
 |---|---|---|---|
-| `public/images/Services/zoho_digital_transformation_overview.png` | `https://www.agsuitetech.com/zoho/digital-transformation` | Referenced by the live page | Keep until the new WebP replacement is deployed and the live page is rechecked |
+| `public/images/Services/zoho_digital_transformation_overview.webp` | `https://www.agsuitetech.com/zoho/digital-transformation` | Referenced by the live page | Keep until the new WebP replacement is deployed and the live page is rechecked |
 
 The current working tree changes this page to:
 

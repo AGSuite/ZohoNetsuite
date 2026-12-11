@@ -219,7 +219,7 @@ export default function NSLeadMagnet() {
         {/* Map Background Overlay */}
         <div className="absolute inset-0 opacity-[0.07] mix-blend-overlay pointer-events-none overflow-hidden select-none">
           <Image
-            src="/images/Background/world-map-light.png"
+            src="/images/Background/world-map-light.webp"
             alt="World Map Background"
             fill
             priority

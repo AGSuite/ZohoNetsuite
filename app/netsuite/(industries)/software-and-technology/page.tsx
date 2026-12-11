@@ -14,7 +14,7 @@ const data: IndustryPageData = {
   heroTitle: "NetSuite for Software & Technology Industries",
   heroDescription:
     "Scale your SaaS, software, or tech industry with a cloud ERP built for subscription revenue, ASC 606 compliance, and rapid growth. NetSuite is the platform of choice for 8,000+ software industries worldwide.",
-  heroImage: "/images/hero/industry_software_hero.png",
+  heroImage: "/images/hero/industry_software_hero.webp",
   heroCardTitle: "SaaS & Software ERP Platform",
   heroCardSub: "Subscriptions · ARR · Revenue Recognition · Billing",
   heroTopCardTitle: "8,000+ Software Industries",
@@ -48,58 +48,58 @@ const data: IndustryPageData = {
       title: "Subscription Billing & Management",
       description:
         "Automate complex subscription billing — monthly, annual, usage-based, and hybrid. Manage upgrades, downgrades, cancellations, and renewals with automated billing schedules.",
-      image: "/images/benefits/benefit_crm_quote_to_cash.png",
+      image: "/images/benefits/benefit_crm_quote_to_cash.webp",
     },
     {
       title: "SaaS Metrics & ARR/MRR Dashboards",
       description:
         "Real-time dashboards for ARR, MRR, churn, NRR, CAC, and LTV — giving your finance and leadership team the metrics that matter for SaaS growth.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
     },
     {
       title: "Revenue Recognition (ASC 606)",
       description:
         "Automate ASC 606 / IFRS 15 compliant revenue recognition schedules for multi-element arrangements, term licences, and subscription contracts — without spreadsheets.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
     },
     {
       title: "Global Multi-Currency Operations",
       description:
         "Support global customers with 190+ currency handling, automated FX revaluation, and multi-subsidiary consolidation — ideal for tech industries expanding internationally.",
-      image: "/images/benefits/benefit_gbm_currency.png",
+      image: "/images/benefits/benefit_gbm_currency.webp",
     },
     {
       title: "Unified CRM & ERP",
       description:
         "Seamlessly connect sales with finance. From lead-to-quote to order-to-cash, everything lives in one system, eliminating manual data re-entry and sync errors.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
     },
   ],
   features: [
     {
       title: "Customized Solutions",
       description: "Tailored software and technology services to meet the unique needs and requirements of businesses.",
-      image: "/images/Services/ns_service_low_code_new.png",
+      image: "/images/Services/ns_service_low_code_new.webp",
     },
     {
       title: "Integration Features",
       description: "Ensuring smooth integration with existing systems and platforms to ensure compatibility and seamless operation",
-      image: "/images/Services/ns_service_integration_new.png",
+      image: "/images/Services/ns_service_integration_new.webp",
     },
     {
       title: "Cloud-Based Solutions",
       description: "Offering cloud-based software and technology solutions that provide flexibility, accessibility, and scalability to businesses.",
-      image: "/images/Services/ns_service_digital_transformation_new.png",
+      image: "/images/Services/ns_service_digital_transformation_new.webp",
     },
     {
       title: "Global Business Management",
       description: "Seamlessly manage multiple currencies and reporting as your business expands.",
-      image: "/images/Services/ns_service_managed_new.png",
+      image: "/images/Services/ns_service_managed_new.webp",
     },
     {
       title: "Automated Professional Services",
       description: "Maximize resource allocation, elevate on-time delivery, and streamline project accounting.",
-      image: "/images/Services/ns_service_training_new.png",
+      image: "/images/Services/ns_service_training_new.webp",
     },
   ],
   challenges: [

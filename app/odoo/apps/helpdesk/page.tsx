@@ -118,7 +118,7 @@ const benefits = [
       "Satisfaction trend analytics",
       "Proactive follow-up on low scores",
     ],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
   {
     title: "Reduced agent workload with self-service",

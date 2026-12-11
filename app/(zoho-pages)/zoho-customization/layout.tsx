@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
     "AGSuite Technologies delivers Zoho CRM Customization and Zoho Customization Services to automate workflows, enhance CRM performance, and accelerate growth.",
   path: "/zoho-customization",
   canonicalUrl: "https://www.agsuitetech.com/zoho-customization",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoCustomizationLayout({

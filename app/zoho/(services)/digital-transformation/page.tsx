@@ -61,7 +61,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Unified Integration",
       description:
         "Connect Zoho to your ERP, e-commerce, or third-party platforms via Zoho Flow and custom API-led connections.",
-      image: "/images/Services/zoho_srv_integration_new.jpg",
+      image: "/images/Services/zoho_srv_integration_new.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: GitMerge,
@@ -88,7 +88,7 @@ export default function ZohoDigitalTransformationPage() {
       title: "Custom App Dev",
       description:
         "Build bespoke business applications using Zoho Creator — perfectly tailored to your unique industry requirements.",
-      image: "/images/Services/zoho_srv_low_code_new.jpg",
+      image: "/images/Services/zoho_srv_low_code_new.webp",
       color: "#1a4365",
       rgb: "26,67,101",
       Icon: Code2,

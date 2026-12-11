@@ -10,5 +10,5 @@ export const metadata: Metadata = buildMetadata({
   keywords: page.keywords,
   category: page.category,
   publishedTime: page.publishedTime,
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });

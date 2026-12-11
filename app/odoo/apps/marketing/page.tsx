@@ -106,7 +106,7 @@ const benefits = [
       "Purchase history targeting",
       "Lifecycle-stage campaigns",
     ],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Attribute revenue directly to campaigns",
@@ -142,7 +142,7 @@ const benefits = [
       "GDPR data request tools",
       "Suppression list management",
     ],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

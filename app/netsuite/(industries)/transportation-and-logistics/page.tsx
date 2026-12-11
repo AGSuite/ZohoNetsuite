@@ -14,12 +14,12 @@ const data: IndustryPageData = {
   heroTitle: "NetSuite for Transportation & Logistics",
   heroDescription:
     "Gain end-to-end visibility across your logistics network. NetSuite connects fleet management, freight billing, warehouse operations, and financials in one cloud platform — helping you deliver on time, every time.",
-  heroImage: "/images/hero/industry_transport_hero.png",
+  heroImage: "/images/hero/industry_transport_hero.webp",
   heroCardTitle: "Logistics & Transport ERP",
   heroCardSub: "Fleet · Freight · Warehouse · Financials",
   heroTopCardTitle: "Trusted Across Logistics Sectors",
   heroTopCardSub: "3PL · Freight · Last-Mile · Courier",
-  introImage: "/images/netsuiteimages/ns_realtime_visibility.png",
+  introImage: "/images/netsuiteimages/ns_realtime_visibility.webp",
   introTitle: "Connect Operations, Costs, and Performance in Real Time",
   introDescription:
     "Transportation and logistics companies need accurate, real-time information to keep operations running efficiently and profitably. Disconnected systems often limit visibility into costs, customer billing, resource utilization, and overall business performance.",
@@ -43,7 +43,7 @@ const data: IndustryPageData = {
       title: "Automated Freight Billing & Invoicing",
       description:
         "Streamline complex billing processes with fuel adjustments, accessorial surcharges, and lane rates, and auto-apply customer contract rules to resolve billing disputes.",
-      image: "/images/netsuiteimages/ns_automation_efficiency.png",
+      image: "/images/netsuiteimages/ns_automation_efficiency.webp",
       points: [
         "Automate multi-lane and contract-specific billing rules.",
         "Include dynamic fuel index surcharges and extra stop charges.",
@@ -54,7 +54,7 @@ const data: IndustryPageData = {
       title: "Accurate Shipment & Lane Profitability",
       description:
         "Calculate gross margins per shipment, driver, route, or customer in real-time, giving operations teams the insights needed to maximize logistics efficiency.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png",
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp",
       points: [
         "Analyze real-time gross margin by freight lane.",
         "Allocate fleet overhead and driver salaries directly to trips.",
@@ -65,7 +65,7 @@ const data: IndustryPageData = {
       title: "Optimized Fleet Cost & Maintenance",
       description:
         "Track vehicle maintenance history, asset depreciation, and fuel card transactions per vehicle to control fleet expenses and reduce breakdowns.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       points: [
         "Schedule preventive maintenance based on actual vehicle mileage.",
         "Audit fuel card usage against odometer readings to reduce leakage.",
@@ -76,7 +76,7 @@ const data: IndustryPageData = {
       title: "Third-Party Carrier & 3PL Integration",
       description:
         "Manage subcontracted shipments, spot-quotes, and carrier rates while automating carrier invoice reconciliation (3-way match) within NetSuite.",
-      image: "/images/netsuiteimages/ns_low_code_dev.png",
+      image: "/images/netsuiteimages/ns_low_code_dev.webp",
       points: [
         "Unify carrier spot-quote bidding and contract rates.",
         "Automate carrier AP invoice matching against dispatch records.",
@@ -87,7 +87,7 @@ const data: IndustryPageData = {
       title: "Unified TMS and ERP Environment",
       description:
         "Eliminate data silos by integrating your Transport Management System (TMS) directly with NetSuite ERP for consolidated financials.",
-      image: "/images/netsuiteimages/ns_integration_services.png",
+      image: "/images/netsuiteimages/ns_integration_services.webp",
       points: [
         "Sync shipments, routes, and billing from TMS to NetSuite.",
         "Consolidate financials across multiple entities or logistics hubs.",
@@ -99,17 +99,17 @@ const data: IndustryPageData = {
     {
       title: "Fleet & Asset Management",
       description: "Manage tractor and trailer records, driver profiles, safety logs, and preventative maintenance schedules natively connected to financials.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
     },
     {
       title: "Freight Pricing & Rate Engine",
       description: "Define multi-dimensional rate matrices by lane, customer contract, equipment type, zone-to-zone tables, and accessory fees.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png",
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp",
     },
     {
       title: "Dispatch & Route Optimization",
       description: "Integrate dispatch schedules, load planning, and optimized routes with NetSuite to improve tractor utility and decrease empty miles.",
-      image: "/images/netsuiteimages/ns_rapid_scaling.png",
+      image: "/images/netsuiteimages/ns_rapid_scaling.webp",
     },
     {
       title: "Subcontractor & Carrier Management",
@@ -119,7 +119,7 @@ const data: IndustryPageData = {
     {
       title: "Real-time Shipment & Cargo Tracking",
       description: "Track shipment milestones (in-transit, out for delivery, arrived) with direct integrations to GPS tracking, TMS, and mobile POD portals.",
-      image: "/images/netsuiteimages/ns_training_services.png",
+      image: "/images/netsuiteimages/ns_training_services.webp",
     },
   ],
   challenges: [

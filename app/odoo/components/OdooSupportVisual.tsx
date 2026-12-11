@@ -29,7 +29,7 @@ export const OdooSupportVisual: React.FC<OdooSupportVisualProps> = ({
         <div className="relative rounded-2xl sm:rounded-3xl p-2 sm:p-2.5 bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-[0_25px_65px_-12px_rgba(113,75,103,0.22)] overflow-visible">
           <div className="relative overflow-hidden rounded-xl sm:rounded-2xl border border-slate-200/80 bg-slate-900 aspect-[16/9]">
             <Image
-              src="/images/people/people_using_odoo.jpg"
+              src="/images/people/people_using_odoo.webp"
               alt="Business team actively collaborating and using Odoo ERP"
               fill
               priority

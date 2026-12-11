@@ -106,7 +106,7 @@ const benefits = [
       "Loyalty rewards program",
       "Cross-sell sidebar blocks",
     ],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Seamless B2B wholesale operations",
@@ -142,7 +142,7 @@ const benefits = [
       "Customer lifetime value tracking",
       "Accounting auto-reconciliation",
     ],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

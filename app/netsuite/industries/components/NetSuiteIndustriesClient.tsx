@@ -85,7 +85,7 @@ export default function NetSuiteIndustriesClient() {
         "SaaS metrics & reporting",
       ],
       link: "/netsuite/software-and-technology",
-      image: "/images/industries/software-tech-main.png",
+      image: "/images/industries/software-tech-main.webp",
       icon: Code,
       tag: "Technology",
     },
@@ -136,7 +136,7 @@ export default function NetSuiteIndustriesClient() {
         "Financial reporting & analysis",
       ],
       link: "/netsuite/advertising-and-digital-marketing-agencies",
-      image: "/images/industries/marketing.jpg",
+      image: "/images/industries/marketing.webp",
       icon: Megaphone,
       tag: "Agencies",
     },
@@ -188,7 +188,7 @@ export default function NetSuiteIndustriesClient() {
       ],
       link: "/netsuite/transportation-and-logistics",
       image:
-        "/images/industries/logistics_transport_hologram.jpg",
+        "/images/industries/logistics_transport_hologram.webp",
       icon: Map,
       tag: "Logistics",
     },
@@ -377,7 +377,7 @@ export default function NetSuiteIndustriesClient() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/industries/netsuite-industries-hero-v2.png"
+                    src="/images/industries/netsuite-industries-hero-v2.webp"
                     alt="Oracle NetSuite Industries"
                     fill
                     className="object-cover object-center"
@@ -483,7 +483,7 @@ export default function NetSuiteIndustriesClient() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/industries/netsuite-industry-operations-v2.png"
+                src="/images/industries/netsuite-industry-operations-v2.webp"
                 alt="Built Around the Way Your Industry Operates"
                 width={560}
                 height={380}

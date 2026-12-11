@@ -52,35 +52,35 @@ export default function ZohoLifeAtAGSuite() {
     {
       name: "Ankur Goyal",
       title: "Founder & CEO",
-      image: "/images/people/Ankur.png",
+      image: "/images/people/Ankur-from-png.webp",
       linkedin: "https://www.linkedin.com/in/ankurgoyal2/",
       bio: "Visionary leader driving AGSuite's strategic vision with 25+ years in enterprise technology solutions."
     },
     {
       name: "Rajat Goyal",
       title: "Director",
-      image: "/images/people/Rajat.png",
+      image: "/images/people/Rajat.webp",
       linkedin: "https://www.linkedin.com/in/rajat-goyal-9007a6101/",
       bio: "Strategic business leader specializing in operational excellence and global expansion initiatives."
     },
     {
       name: "Nikhil Jain",
       title: "CTO",
-      image: "/images/people/Nikhil.png",
+      image: "/images/people/Nikhil.webp",
       linkedin: "https://www.linkedin.com/in/nikhil-jain-193a3b80/",
       bio: "Technology innovator leading AGSuite's technical strategy and cloud architecture excellence."
     },
     {
       name: "Shailesh Punse",
       title: "Head of Sales & Marketing",
-      image: "/images/people/Shailesh.png",
+      image: "/images/people/Shailesh-from-png.webp",
       linkedin: "https://www.linkedin.com/in/shailesh-punse-79771413/",
       bio: "Driving global revenue growth and strategic partnerships with 25+ years of cross-industry expertise."
     },
     {
       name: "Mayuri More",
       title: "Project Delivery Manager",
-      image: "/images/people/Mayuri.png",
+      image: "/images/people/Mayuri.webp",
       linkedin: "https://www.linkedin.com/in/mayuri-more-58770733/",
       bio: "Over 12 years of experience leading complex cloud migrations and delivery frameworks with agile execution."
     }
@@ -92,7 +92,7 @@ export default function ZohoLifeAtAGSuite() {
       year: "2024",
       description:
         "Recognized as one of the fastest-growing Cloud ERP and SaaS solution providers in India.",
-      image: "/images/awards/partnerofyear.png",
+      image: "/images/awards/partnerofyear.webp",
       icon: Trophy,
     },
     {
@@ -100,7 +100,7 @@ export default function ZohoLifeAtAGSuite() {
       year: "2023",
       description:
         "Awarded for excellence in delivering Zoho enterprise cloud implementations globally.",
-      image: "/images/awards/Partner_of_the_Year.png",
+      image: "/images/awards/Partner_of_the_Year.webp",
       icon: Star,
     },
     {
@@ -108,7 +108,7 @@ export default function ZohoLifeAtAGSuite() {
       year: "2023",
       description:
         "Honored for our proprietary Zoho integrations, pushing the boundaries of cloud business technology.",
-      image: "/images/awards/Netsuitepartneraward.png",
+      image: "/images/awards/Netsuitepartneraward.webp",
       icon: Zap,
     },
   ];
@@ -314,13 +314,13 @@ export default function ZohoLifeAtAGSuite() {
                   "/images/Events/5th-anniversary/5thaniversary-2.webp",
                   "/images/Events/5th-anniversary/5thaniversary-3.webp",
                   "/images/Events/5th-anniversary/5thaniversary-4.webp",
-                  "/images/Events/5th-anniversary/5thaniversary-5.jpg",
+                  "/images/Events/5th-anniversary/5thaniversary-5.webp",
                   "/images/Events/5th-anniversary/5thaniversary-6.webp",
                   "/images/Events/5th-anniversary/5thaniversary-1.webp",
                   "/images/Events/5th-anniversary/5thaniversary-2.webp",
                   "/images/Events/5th-anniversary/5thaniversary-3.webp",
                   "/images/Events/5th-anniversary/5thaniversary-4.webp",
-                  "/images/Events/5th-anniversary/5thaniversary-5.jpg",
+                  "/images/Events/5th-anniversary/5thaniversary-5.webp",
                   "/images/Events/5th-anniversary/5thaniversary-6.webp",
                 ].map((src, i) => (
                   <div key={i} className="relative h-full w-96 rounded-3xl overflow-hidden shrink-0 group">
@@ -386,22 +386,22 @@ export default function ZohoLifeAtAGSuite() {
                 transition={{ repeat: Infinity, ease: "linear", duration: 60 }}
               >
                 {[
-                  "/images/Events/Netsuite-event/1773125723452.jpg",
-                  "/images/Events/Netsuite-event/1773125723553.jpg",
-                  "/images/Events/Netsuite-event/1773125723811.jpg",
-                  "/images/Events/Netsuite-event/1773125724814.jpg",
-                  "/images/Events/Netsuite-event/1773125725136.jpg",
-                  "/images/Events/Netsuite-event/1773125725296.jpg",
-                  "/images/Events/Netsuite-event/1773125725321.jpg",
-                  "/images/Events/Netsuite-event/1773125735436.jpg",
-                  "/images/Events/Netsuite-event/1773125723452.jpg",
-                  "/images/Events/Netsuite-event/1773125723553.jpg",
-                  "/images/Events/Netsuite-event/1773125723811.jpg",
-                  "/images/Events/Netsuite-event/1773125724814.jpg",
-                  "/images/Events/Netsuite-event/1773125725136.jpg",
-                  "/images/Events/Netsuite-event/1773125725296.jpg",
-                  "/images/Events/Netsuite-event/1773125725321.jpg",
-                  "/images/Events/Netsuite-event/1773125735436.jpg",
+                  "/images/Events/Netsuite-event/1773125723452.webp",
+                  "/images/Events/Netsuite-event/1773125723553.webp",
+                  "/images/Events/Netsuite-event/1773125723811.webp",
+                  "/images/Events/Netsuite-event/1773125724814.webp",
+                  "/images/Events/Netsuite-event/1773125725136.webp",
+                  "/images/Events/Netsuite-event/1773125725296.webp",
+                  "/images/Events/Netsuite-event/1773125725321.webp",
+                  "/images/Events/Netsuite-event/1773125735436.webp",
+                  "/images/Events/Netsuite-event/1773125723452.webp",
+                  "/images/Events/Netsuite-event/1773125723553.webp",
+                  "/images/Events/Netsuite-event/1773125723811.webp",
+                  "/images/Events/Netsuite-event/1773125724814.webp",
+                  "/images/Events/Netsuite-event/1773125725136.webp",
+                  "/images/Events/Netsuite-event/1773125725296.webp",
+                  "/images/Events/Netsuite-event/1773125725321.webp",
+                  "/images/Events/Netsuite-event/1773125735436.webp",
                 ].map((src, i) => (
                   <div key={i} className="relative h-full w-96 rounded-3xl overflow-hidden shrink-0 group">
                     <Image
@@ -427,22 +427,22 @@ export default function ZohoLifeAtAGSuite() {
                 transition={{ repeat: Infinity, ease: "linear", duration: 60 }}
               >
                 {[
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-1-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-2-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-3-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-4-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-5-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-6-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-7-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-8-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-1-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-2-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-3-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-4-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-5-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-6-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-7-600x400.jpg",
-                  "/images/Events/indian-taxation/india-taxation-summit-2023-8-600x400.jpg",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-1-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-2-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-3-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-4-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-5-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-6-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-7-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-8-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-1-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-2-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-3-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-4-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-5-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-6-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-7-600x400.webp",
+                  "/images/Events/indian-taxation/india-taxation-summit-2023-8-600x400.webp",
                 ].map((src, i) => (
                   <div key={i} className="relative h-full w-96 rounded-3xl overflow-hidden shrink-0 group">
                     <Image

@@ -62,55 +62,55 @@ export default function AccountingSoftwarePage() {
   ];
 
   const modules = [
-    { title: "General Ledger", description: "Real-time P&L, balance sheets, multi-dimensional chart of accounts, and automated journal entries for a single source of financial truth.", image: "/images/modules/acct_general_ledger.png", color: "#1e8a9e", rgb: "14,108,130" },
-    { title: "Accounts Payable", description: "Automate purchase invoices, vendor payments, and approval workflows — eliminating manual processing and reducing payment errors.", image: "/images/modules/acct_accounts_payable.png", color: "#3b5299", rgb: "40,65,145" },
-    { title: "Accounts Receivable", description: "Accelerate cash collection with automated billing, dunning, and payment matching from a single dashboard.", image: "/images/modules/acct_accounts_receivable.png", color: "#1a7a55", rgb: "18,108,72" },
-    { title: "Fixed Asset Management", description: "Track asset lifecycle with automated depreciation schedules, revaluations, and disposal with full audit trails.", image: "/images/modules/fixed_assets_custom.png", color: "#8b3a6a", rgb: "125,42,88" },
-    { title: "Tax Management", description: "Handle multi-jurisdiction tax automatically — VAT, GST, sales tax — with built-in compliance and filing-ready reports.", image: "/images/modules/tax_management_custom.png", color: "#a05a18", rgb: "145,75,18" },
-    { title: "Financial Reporting", description: "Generate real-time P&L, cash flow, and balance sheet statements. Schedule reports to be delivered automatically to stakeholders.", image: "/images/modules/financial_reporting_custom.png", color: "#4a3a8a", rgb: "65,45,130" },
-    { title: "Bank Reconciliation", description: "Auto-match bank transactions with NetSuite records, flag discrepancies, and close the books faster every period.", image: "/images/modules/bank_reconciliation_custom.png", color: "#1a6080", rgb: "20,88,115" },
-    { title: "Multi-Currency", description: "Transact in 190+ currencies with live exchange rates, automated revaluations, and consolidated multi-entity reporting.", image: "/images/modules/multi_currency_custom.png", color: "#6a2575", rgb: "95,30,105" },
-    { title: "Revenue Recognition", description: "Automate ASC 606 / IFRS 15 compliant revenue recognition schedules tied directly to contracts and delivery milestones.", image: "/images/modules/revenue_recognition_custom.png", color: "#154e8a", rgb: "18,68,130" },
-    { title: "Budgeting & Planning", description: "Build rolling forecasts, compare actuals vs. budget in real time, and drill into variances at any level of the organisation.", image: "/images/modules/budgeting_planning_custom.png", color: "#1a6545", rgb: "20,95,60" },
-    { title: "Expense Management", description: "Capture, approve, and reimburse employee expenses with policy controls, receipt capture, and automatic GL coding.", image: "/images/modules/expense_management_custom.png", color: "#8a2a3a", rgb: "130,35,48" },
-    { title: "Period Close Checklist", description: "Standardise and automate month-end tasks with role-based checklists, status tracking, and one-click period locking.", image: "/images/modules/period_close_custom.png", color: "#0f4e8a", rgb: "12,68,130" },
+    { title: "General Ledger", description: "Real-time P&L, balance sheets, multi-dimensional chart of accounts, and automated journal entries for a single source of financial truth.", image: "/images/modules/acct_general_ledger.webp", color: "#1e8a9e", rgb: "14,108,130" },
+    { title: "Accounts Payable", description: "Automate purchase invoices, vendor payments, and approval workflows — eliminating manual processing and reducing payment errors.", image: "/images/modules/acct_accounts_payable.webp", color: "#3b5299", rgb: "40,65,145" },
+    { title: "Accounts Receivable", description: "Accelerate cash collection with automated billing, dunning, and payment matching from a single dashboard.", image: "/images/modules/acct_accounts_receivable.webp", color: "#1a7a55", rgb: "18,108,72" },
+    { title: "Fixed Asset Management", description: "Track asset lifecycle with automated depreciation schedules, revaluations, and disposal with full audit trails.", image: "/images/modules/fixed_assets_custom.webp", color: "#8b3a6a", rgb: "125,42,88" },
+    { title: "Tax Management", description: "Handle multi-jurisdiction tax automatically — VAT, GST, sales tax — with built-in compliance and filing-ready reports.", image: "/images/modules/tax_management_custom.webp", color: "#a05a18", rgb: "145,75,18" },
+    { title: "Financial Reporting", description: "Generate real-time P&L, cash flow, and balance sheet statements. Schedule reports to be delivered automatically to stakeholders.", image: "/images/modules/financial_reporting_custom.webp", color: "#4a3a8a", rgb: "65,45,130" },
+    { title: "Bank Reconciliation", description: "Auto-match bank transactions with NetSuite records, flag discrepancies, and close the books faster every period.", image: "/images/modules/bank_reconciliation_custom.webp", color: "#1a6080", rgb: "20,88,115" },
+    { title: "Multi-Currency", description: "Transact in 190+ currencies with live exchange rates, automated revaluations, and consolidated multi-entity reporting.", image: "/images/modules/multi_currency_custom.webp", color: "#6a2575", rgb: "95,30,105" },
+    { title: "Revenue Recognition", description: "Automate ASC 606 / IFRS 15 compliant revenue recognition schedules tied directly to contracts and delivery milestones.", image: "/images/modules/revenue_recognition_custom.webp", color: "#154e8a", rgb: "18,68,130" },
+    { title: "Budgeting & Planning", description: "Build rolling forecasts, compare actuals vs. budget in real time, and drill into variances at any level of the organisation.", image: "/images/modules/budgeting_planning_custom.webp", color: "#1a6545", rgb: "20,95,60" },
+    { title: "Expense Management", description: "Capture, approve, and reimburse employee expenses with policy controls, receipt capture, and automatic GL coding.", image: "/images/modules/expense_management_custom.webp", color: "#8a2a3a", rgb: "130,35,48" },
+    { title: "Period Close Checklist", description: "Standardise and automate month-end tasks with role-based checklists, status tracking, and one-click period locking.", image: "/images/modules/period_close_custom.webp", color: "#0f4e8a", rgb: "12,68,130" },
   ];
 
   const benefits = [
     {
       title: "Accelerated Period Close",
       description: "Reduce month-end close from weeks to days with automated reconciliations, journal templates, and parallel close workflows that eliminate bottlenecks.",
-      image: "/images/benefits/benefit_automated_close.png",
+      image: "/images/benefits/benefit_automated_close.webp",
       points: ["Automated bank and intercompany reconciliation", "Parallel close across multiple entities", "Real-time close status dashboard", "Standardised checklists with sign-off controls"]
     },
     {
       title: "Real-Time Financial Visibility",
       description: "Access live P&L, balance sheet, and cash flow data from any device — no more waiting for batch reports or manual spreadsheet consolidation.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: ["Configurable CFO & finance dashboards", "Live KPIs without manual data pulls", "Drill-down from summary to transaction", "Scheduled reports delivered to inboxes"]
     },
     {
       title: "Global Compliance & Tax",
       description: "Stay audit-ready across every jurisdiction with built-in VAT, GST, and sales-tax engines, and country-specific chart-of-accounts templates.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: ["190+ currency support with auto revaluation", "Multi-GAAP reporting (IFRS, US GAAP, local)", "SOX, SOC 1 & SOC 2 certified controls", "Country-specific statutory reporting"]
     },
     {
       title: "Intelligent Automation",
       description: "Take humans out of the loop for repetitive, rules-based accounting tasks — freeing your finance team to focus on analysis and strategy.",
-      image: "/images/benefits/benefit_intelligent_automation.png",
+      image: "/images/benefits/benefit_intelligent_automation.webp",
       points: ["Automated AP/AR matching and posting", "Rules-based journal entries and allocations", "Revenue recognition on auto-pilot (ASC 606)", "AI-driven anomaly detection in transactions"]
     },
     {
       title: "Scalable Chart of Accounts",
       description: "Start with your current structure and grow without limits — add subsidiaries, segments, and new dimensions in minutes without any re-implementation.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: ["Unlimited segments and custom dimensions", "Multi-entity consolidation built-in", "Add new subsidiaries in minutes", "Handles millions of transactions seamlessly"]
     },
     {
       title: "Audit-Ready Security",
       description: "Protect financial data with enterprise-grade controls, detailed audit trails, and role-based access that ensure only the right people see the right numbers.",
-      image: "/images/benefits/benefit_audit_ready_security.png",
+      image: "/images/benefits/benefit_audit_ready_security.webp",
       points: ["Full transaction-level audit trail", "Role-based access with field-level security", "Multi-factor authentication built-in", "Immutable period locks to prevent back-dating"]
     },
   ];
@@ -200,7 +200,7 @@ export default function AccountingSoftwarePage() {
                 {/* Main image — smaller, rounded */}
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
                   <Image
-                    src="/images/hero/netsuite_cloud_accounting_office.png"
+                    src="/images/hero/netsuite_cloud_accounting_office.webp"
                     alt="NetSuite Cloud Accounting Software"
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"
@@ -329,7 +329,7 @@ export default function AccountingSoftwarePage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/accounting and planing dashboard.jpg"
+                    src="/images/Dashboard/accounting and planing dashboard.webp"
                     alt="NetSuite Cloud Accounting Financial Management Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

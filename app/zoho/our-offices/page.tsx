@@ -208,7 +208,7 @@ export default function ZohoOfficesPage() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/aboutus/zoho_office_hero.png"
+                    src="/images/aboutus/zoho_office_hero.webp"
                     alt="AGSuite Zoho Offices"
                     fill
                     className="object-cover object-center"

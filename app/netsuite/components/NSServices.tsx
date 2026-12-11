@@ -22,7 +22,7 @@ const services: ServiceItem[] = [
     title: "Digital Transformation",
     heading: "",
     description: "Modernize your business with our strategic digital transformation roadmap.",
-    bgImage: "/images/Services/ns_service_digital_transformation_new.png",
+    bgImage: "/images/Services/ns_service_digital_transformation_new.webp",
     href: "/netsuite/digital-transformation",
     icon: (
       <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -34,7 +34,7 @@ const services: ServiceItem[] = [
     title: "Integration Services",
     heading: "",
     description: "Seamlessly connect NetSuite with your entire tech ecosystem via robust APIs.",
-    bgImage: "/images/Services/ns_service_integration_new.png",
+    bgImage: "/images/Services/ns_service_integration_new.webp",
     href: "/netsuite-integration",
     icon: (
       <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -46,7 +46,7 @@ const services: ServiceItem[] = [
     title: "Training Services",
     heading: "",
     description: "Upskill your team with expert-led NetSuite training to maximize platform adoption.",
-    bgImage: "/images/Services/ns_service_training_new.png",
+    bgImage: "/images/Services/ns_service_training_new.webp",
     href: "/netsuite/training-services",
     icon: (
       <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -59,7 +59,7 @@ const services: ServiceItem[] = [
     title: "Low-Code Development",
     heading: "",
     description: "Build custom SuiteApps and extend your ERP faster with minimal coding.",
-    bgImage: "/images/Services/ns_service_low_code_new.png",
+    bgImage: "/images/Services/ns_service_low_code_new.webp",
     href: "/netsuite/low-code-application-development",
     icon: (
       <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -71,7 +71,7 @@ const services: ServiceItem[] = [
     title: "Managed Services",
     heading: "",
     description: "End-to-end support and dedicated management for smooth NetSuite operations.",
-    bgImage: "/images/Services/ns_service_managed_new.png",
+    bgImage: "/images/Services/ns_service_managed_new.webp",
     href: "/netsuite-managed-support",
     icon: (
       <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor">

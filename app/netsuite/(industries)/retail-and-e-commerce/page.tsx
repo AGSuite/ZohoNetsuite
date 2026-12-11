@@ -14,7 +14,7 @@ const data: IndustryPageData = {
   heroTitle: "NetSuite for Retail & E-Commerce",
   heroDescription:
     "Power your omnichannel retail operation from a single cloud platform. NetSuite connects your online store, physical locations, inventory, and financials — giving customers a seamless experience everywhere they shop.",
-  heroImage: "/images/hero/industry_retail_hero.png",
+  heroImage: "/images/hero/industry_retail_hero.webp",
   heroCardTitle: "Unified Omnichannel Retail ERP",
   heroCardSub: "POS · E-Commerce · Inventory · Financials",
   heroTopCardTitle: "Trusted by 500+ Retailers",
@@ -43,7 +43,7 @@ const data: IndustryPageData = {
       title: "Omnichannel Unified Experience",
       description:
         "Bridge the gap between physical retail (POS) and digital e-commerce storefronts, presenting a single customer profile and real-time inventory.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       points: [
         "Unified POS & e-commerce database",
         "Consistent pricing & promotions online/in-store",
@@ -54,7 +54,7 @@ const data: IndustryPageData = {
       title: "Real-Time Inventory Synchronization",
       description:
         "Avoid overselling and stockouts with automated replenishment rules and cross-channel inventory visibility across all locations.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
       points: [
         "Multi-location inventory tracking",
         "Automatic safety stock alerts",
@@ -65,7 +65,7 @@ const data: IndustryPageData = {
       title: "Automated Fulfillment & Order Routes",
       description:
         "Optimize shipping costs and speeds using advanced order routing (ship-from-store, buy-online-pickup-in-store, drop-ship).",
-      image: "/images/netsuiteimages/Servicesimg/process_automation.png",
+      image: "/images/netsuiteimages/Servicesimg/process_automation.webp",
       points: [
         "Intelligent routing rules",
         "BOPIS & click-and-collect support",
@@ -76,7 +76,7 @@ const data: IndustryPageData = {
       title: "Data-Driven Merchandising & Analytics",
       description:
         "Leverage robust BI tools to uncover SKU profitability, category performance, and customer lifetime value.",
-      image: "/images/netsuiteimages/Servicesimg/data_analytics.png",
+      image: "/images/netsuiteimages/Servicesimg/data_analytics.webp",
       points: [
         "Real-time channel profitability dashboards",
         "Slow-moving SKU identification alerts",
@@ -87,7 +87,7 @@ const data: IndustryPageData = {
       title: "Elastic Peak Season Scalability",
       description:
         "Scale transaction processing elastically to handle high holiday traffic (e.g. Black Friday Cyber Monday) without system lag.",
-      image: "/images/netsuiteimages/ns_rapid_scaling.png",
+      image: "/images/netsuiteimages/ns_rapid_scaling.webp",
       points: [
         "Cloud-native SaaS infrastructure",
         "High-volume transaction processing",
@@ -99,27 +99,27 @@ const data: IndustryPageData = {
     {
       title: "SuiteCommerce & Web Storefronts",
       description: "Build responsive, SEO-friendly B2C and B2B shopping portals native to NetSuite, eliminating sync middleware.",
-      image: "/images/netsuiteimages/ns_digital_transformation.png",
+      image: "/images/netsuiteimages/ns_digital_transformation.webp",
     },
     {
       title: "Smart Inventory & Replenishment",
       description: "Gain global visibility into stock across warehouses, retail locations, and transit paths with automated purchasing triggers.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png",
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp",
     },
     {
       title: "Omnichannel Order Management (OMS)",
       description: "Automatically orchestrate order workflows from cart to delivery, routing orders dynamically to the optimal warehouse.",
-      image: "/images/netsuiteimages/ns_automation_efficiency.png",
+      image: "/images/netsuiteimages/ns_automation_efficiency.webp",
     },
     {
       title: "Marketplace & CRM Integration",
       description: "Connect natively with major channels like Shopify, Amazon, and eBay while tracking marketing campaigns and loyalty.",
-      image: "/images/netsuiteimages/ns_integration_services.png",
+      image: "/images/netsuiteimages/ns_integration_services.webp",
     },
     {
       title: "Automated Retail Accounting & Audit",
       description: "Streamline daily sales audits, automate payment gateway reconciliation, and close books quickly with automated transaction flows.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png",
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp",
     },
   ],
   challenges: [

@@ -82,7 +82,7 @@ const benefits = [
     title: "Stronger cash flow & faster collections",
     description: "Shorten Days Sales Outstanding (DSO) through automated invoice delivery, embedded digital payment links, and scheduled dunning reminders.",
     points: ["Automated follow-up emails", "Embedded digital pay buttons", "Integrated customer portal", "Real-time aging analysis"],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Built-in statutory compliance & auditability",
@@ -94,7 +94,7 @@ const benefits = [
     title: "Enterprise scalability for multi-entity businesses",
     description: "Easily onboard new branches, global subsidiaries, and regional entities with consolidated reporting and inter-company reconciliation.",
     points: ["Multi-subsidiary architecture", "Automated inter-company journals", "Consolidated group reporting", "Centralized treasury oversight"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

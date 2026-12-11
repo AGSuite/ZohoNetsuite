@@ -22,7 +22,7 @@ const services: ServiceItem[] = [
     title: "Digital Transformation",
     heading: "",
     description: "Modernize your business for the digital age with our strategic transformation roadmap.",
-    bgImage: "/images/zoho-services/srv_digital_transformation_v5.png",
+    bgImage: "/images/zoho-services/srv_digital_transformation_v5.webp",
     href: "/zoho/digital-transformation",
     icon: (
       <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -34,7 +34,7 @@ const services: ServiceItem[] = [
     title: "Integration Services",
     heading: "",
     description: "Seamlessly connect Zoho with your entire ecosystem via robust API-led integrations.",
-    bgImage: "/images/zoho-services/srv_integration_v5.png",
+    bgImage: "/images/zoho-services/srv_integration_v5.webp",
     href: "/zoho-integration",
     icon: (
       <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -46,7 +46,7 @@ const services: ServiceItem[] = [
     title: "Training Services",
     heading: "",
     description: "Upskill your team with expert-led Zoho training to maximise platform adoption.",
-    bgImage: "/images/zoho-services/srv_training_v5.png",
+    bgImage: "/images/zoho-services/srv_training_v5.webp",
     href: "/zoho-training-services",
     icon: (
       <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -59,7 +59,7 @@ const services: ServiceItem[] = [
     title: "Low-Code Application Development",
     heading: "",
     description: "Build powerful custom applications with Zoho Creator and extend your business faster.",
-    bgImage: "/images/zoho-services/srv_low_code.png",
+    bgImage: "/images/zoho-services/srv_low_code.webp",
     href: "/zoho/low-code-application-development",
     icon: (
       <svg className="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor">

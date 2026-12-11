@@ -175,7 +175,7 @@ export default function ZohoSolutionsClient({
         "Engagement analytics",
       ],
       link: "/zoho-social-media-management",
-      image: "/images/zoho-dashboards/zoho-social-dashboard.png",
+      image: "/images/zoho-dashboards/zoho-social-dashboard.webp",
       icon: Share2,
       tag: "Marketing",
     },
@@ -191,7 +191,7 @@ export default function ZohoSolutionsClient({
         "Predictive forecasting",
       ],
       link: "/zoho-analytics",
-      image: "/images/zoho-dashboards/zoho-analytics-dashboard.png",
+      image: "/images/zoho-dashboards/zoho-analytics-dashboard.webp",
       icon: PieChart,
       tag: "BI",
     },
@@ -223,7 +223,7 @@ export default function ZohoSolutionsClient({
         "Centralized team storage",
       ],
       link: "/zoho-workplace",
-      image: "/images/zoho-dashboards/zoho-workplace-dashboard.png",
+      image: "/images/zoho-dashboards/zoho-workplace-dashboard.webp",
       icon: Globe2,
       tag: "Workplace",
     },
@@ -306,7 +306,7 @@ export default function ZohoSolutionsClient({
             <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 1.0, delay: 0.4 }} className="relative hidden lg:flex items-center justify-center" style={{ minHeight: 460 }}>
               <div className="relative w-[88%] ml-auto">
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/people/zoho_solutions_hero_person.png" alt="Zoho Business Solutions" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, 50vw" />
+                  <Image src="/images/people/zoho_solutions_hero_person.webp" alt="Zoho Business Solutions" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, 50vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 }} className="absolute bottom-4 left-4 right-4 bg-white rounded-xl px-4 py-3.5 shadow-xl flex items-center gap-3">
                     <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style={{ background: 'linear-gradient(135deg,#003580,#0044cc)' }}><Database className="w-5 h-5 text-white" /></div>
@@ -354,7 +354,7 @@ export default function ZohoSolutionsClient({
                 className="flex items-center justify-center rounded-2xl"
                 style={{ minHeight: 340 }}
               >
-                <Image src="/images/zoho_suite_graphic_v3.jpg" alt="Zoho Enterprise Platform" width={560} height={380} className="w-full h-auto rounded-xl object-contain border-2 border-indigo-100 shadow-xl" priority />
+                <Image src="/images/zoho_suite_graphic_v3.webp" alt="Zoho Enterprise Platform" width={560} height={380} className="w-full h-auto rounded-xl object-contain border-2 border-indigo-100 shadow-xl" priority />
               </motion.div>
               <motion.div
                 initial={{ opacity: 0, y: isMobile ? 0 : 20 }}

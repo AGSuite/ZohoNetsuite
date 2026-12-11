@@ -30,7 +30,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Data Preparation",
       description: "Clean, transform, and enrich your data with automated self-service data preparation tools.",
-      image: "/images/modules/analytics_data_prep.png",
+      image: "/images/modules/analytics_data_prep.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -72,14 +72,14 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Self-Service BI",
       description: "Empower every team member to explore data and find answers without relying on IT.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "White Labeling",
       description: "Rebrand Zoho Analytics as your own solution for clients with custom logos, domains, and styling.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -128,7 +128,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "AI-Powered Business Intelligence",
       description: "Go beyond basic reporting. Use Zia, our AI assistant, to get automated insights and predict future outcomes.",
-      image: "/images/people/zoho_analytics_benefit_ai.png",
+      image: "/images/people/zoho_analytics_benefit_ai.webp",
       points: [
         "Ask Zia questions in natural language",
         "Automated anomaly detection and alerts",
@@ -150,7 +150,7 @@ export default function ZohoAnalyticsPage() {
     {
       title: "Secure & Scalable Analytics",
       description: "Protect your data while scaling your analytics as your company grows. Enterprise-grade security is built-in.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "Granular role-based access control",
         "GDPR and SOC2 Type II compliance",
@@ -175,7 +175,7 @@ export default function ZohoAnalyticsPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_analytics_hero.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-analytics-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-analytics-dashboard.webp"
       heroCard1={{
         title: "250+ Data Sources",
         subtitle: "Unify data from popular cloud apps.",

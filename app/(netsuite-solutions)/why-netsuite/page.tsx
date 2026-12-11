@@ -76,23 +76,23 @@ export default function WhyNetsuitePage() {
       description: "NetSuite is uniquely positioned to take advantage of all the best that Oracle has to offer. From using the latest hardware and database technology in Oracle Cloud Infrastructure (OCI) data centers, to leveraging Oracle AI services and partnerships, to tailoring Oracle's enterprise-grade applications and technologies for NetSuite customers, there's no other solution provider that can deliver the same level of value and ROI.",
       icon: Layers,
       rgb: "202,138,4",
-      image: "/images/Dashboard/oracle_infrastructure_dashboard.png"
+      image: "/images/Dashboard/oracle_infrastructure_dashboard.webp"
     },
     {
       title: "Continued innovation",
       description: "With automatic updates that bring enhancements and new features to all customers twice a year, NetSuite is not a static solution. You're always on the latest technology and never falling behind. It continually advances to help you keep up with the evolving demands of your organization so you can run your business better and be ready for what's next.",
       icon: TrendingUp,
       rgb: "220,38,38",
-      image: "/images/Dashboard/innovation_analytics_dashboard.png"
+      image: "/images/Dashboard/innovation_analytics_dashboard.webp"
     }
   ];
 
   const adaptability = [
     { title: "True cloud", description: "As the world's first cloud company, NetSuite was born in and built for the cloud. This means all our customers are on the same version of the software and automatically receive biannual updates. Additionally, NetSuite runs on the global network of Oracle Cloud Infrastructure (OCI) cloud regions you can easily scale up with increasing volumes of data and bigger workloads without impacting performance.", image: "/images/benefits/benefit_sc_security_scale.webp", icon: Cloud },
-    { title: "Unite your data", description: "Stop wasting time compiling data and reports. NetSuite brings together financial and operational data for a single, comprehensive, and real-time view of your company's performance. AI technologies can then use this data from the suite to simplify business tasks and uncover insights that drive better decision-making.", image: "/images/benefits/benefit_unified_platform.png", icon: LineChart },
-    { title: "Fine tune built-in best practices", description: "NetSuite offers hundreds of prebuilt workflows based on best practices gleaned from tens of thousands of implementations. It also makes it easy for business users to configure these templates to suit their unique business needs.", image: "/images/benefits/benefit_gbm_processes.png", icon: Settings },
-    { title: "Customizations to suit your business", description: "Extend and optimize core NetSuite functionality leveraging industry-standard tools and technologies to manage change and automate each stage of your DevOps lifecycle.", image: "/images/benefits/benefit_automated_close.png", icon: Wrench },
-    { title: "Power of partners", description: "Connect, integrate, and extend NetSuite with hundreds of certified SuiteApp solutions provided by our vast network of partners.", image: "/images/benefits/benefit_sc_b2b_b2c.png", icon: Network },
+    { title: "Unite your data", description: "Stop wasting time compiling data and reports. NetSuite brings together financial and operational data for a single, comprehensive, and real-time view of your company's performance. AI technologies can then use this data from the suite to simplify business tasks and uncover insights that drive better decision-making.", image: "/images/benefits/benefit_unified_platform.webp", icon: LineChart },
+    { title: "Fine tune built-in best practices", description: "NetSuite offers hundreds of prebuilt workflows based on best practices gleaned from tens of thousands of implementations. It also makes it easy for business users to configure these templates to suit their unique business needs.", image: "/images/benefits/benefit_gbm_processes.webp", icon: Settings },
+    { title: "Customizations to suit your business", description: "Extend and optimize core NetSuite functionality leveraging industry-standard tools and technologies to manage change and automate each stage of your DevOps lifecycle.", image: "/images/benefits/benefit_automated_close.webp", icon: Wrench },
+    { title: "Power of partners", description: "Connect, integrate, and extend NetSuite with hundreds of certified SuiteApp solutions provided by our vast network of partners.", image: "/images/benefits/benefit_sc_b2b_b2c.webp", icon: Network },
   ];
 
   const successPriority = [
@@ -177,7 +177,7 @@ export default function WhyNetsuitePage() {
               className="relative hidden lg:flex items-center justify-center" style={{ minHeight: 460 }}>
               <div className="relative w-[88%] ml-auto">
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/hero/netsuite_hero_v2.png" alt="Why NetSuite" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover object-center" priority />
+                  <Image src="/images/hero/netsuite_hero_v2.webp" alt="Why NetSuite" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover object-center" priority />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.6 }}
                     className="absolute bottom-4 left-4 right-4 bg-white rounded-xl px-4 py-3.5 shadow-xl flex items-center gap-3">
@@ -247,7 +247,7 @@ export default function WhyNetsuitePage() {
               className="relative flex items-center justify-center rounded-3xl overflow-hidden shadow-2xl border border-gray-100 min-h-[400px]"
             >
               <Image
-                src="/images/Dashboard/netsuite_erp_dashboard_realistic.png"
+                src="/images/Dashboard/netsuite_erp_dashboard_realistic.webp"
                 alt="What Is NetSuite Dashboard"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

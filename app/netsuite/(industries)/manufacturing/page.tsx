@@ -14,12 +14,12 @@ const data: IndustryPageData = {
   heroTitle: "Build the Future of Your Factory Floor with NetSuite",
   heroDescription:
     "Streamline discrete manufacturing, tighten supply chains, and gain real-time visibility with the #1 cloud ERP built for modern manufacturers.",
-  heroImage: "/images/hero/industry_manufacturing_hero.png",
+  heroImage: "/images/hero/industry_manufacturing_hero.webp",
   heroCardTitle: "Shop Floor Control",
   heroCardSub: "Production · Inventory · Financials · Supply Chain",
   heroTopCardTitle: "Trusted by 1,000+ Manufacturers",
   heroTopCardSub: "Certified · Cloud-Native · SuiteCloud",
-  introImage: "/images/netsuiteimages/ns_endtoend_management.png",
+  introImage: "/images/netsuiteimages/ns_endtoend_management.webp",
   introTitle: "Purpose-Built ERP for Modern Manufacturers",
   introDescription:
     "Manufacturing businesses face relentless pressure — rising costs, supply chain volatility, complex compliance, and the need for real-time data. NetSuite's cloud manufacturing ERP provides a single, unified system that connects every process from production planning to financial close.",
@@ -38,7 +38,7 @@ const data: IndustryPageData = {
       title: "Production Planning & Scheduling",
       description:
         "Plan and schedule production runs, manage work orders, track machine utilization, and optimize shop floor throughput — all from a single NetSuite dashboard.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       points: [
         "Create drag-and-drop production schedules natively.",
         "Gain real-time capacity and routing visibility.",
@@ -49,7 +49,7 @@ const data: IndustryPageData = {
       title: "Multi-Location Inventory Management",
       description:
         "Real-time inventory visibility across all warehouses. Manage raw materials, WIP, and finished goods with bin-level tracking and automated replenishment.",
-      image: "/images/netsuiteimages/ns_global_business.png",
+      image: "/images/netsuiteimages/ns_global_business.webp",
       points: [
         "Track inventory levels across global multi-depot sites.",
         "Automate replenishment triggers based on lead times.",
@@ -60,7 +60,7 @@ const data: IndustryPageData = {
       title: "Quality Management & Compliance",
       description:
         "Define quality standards, automate inspection workflows, track defect rates, and ensure ISO/GMP compliance natively inside NetSuite.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png",
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp",
       points: [
         "Set strict quality check parameters for raw materials.",
         "Enforce in-process inspections on the production line.",
@@ -71,7 +71,7 @@ const data: IndustryPageData = {
       title: "Supply Chain Visibility",
       description:
         "Connect with suppliers, manage purchase orders, track deliveries, and get real-time landed cost visibility across your entire supply chain.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
       points: [
         "Achieve complete visibility of incoming raw material runs.",
         "Trace product landed costs including freight and tariffs.",
@@ -82,7 +82,7 @@ const data: IndustryPageData = {
       title: "Shop Floor Mobility",
       description:
         "Give your team real-time access to work orders and quality checklists via mobile. Capture production data instantly and reduce paper-based errors on the factory floor.",
-      image: "/images/netsuiteimages/ns_rapid_scaling.png",
+      image: "/images/netsuiteimages/ns_rapid_scaling.webp",
       points: [
         "Deliver electronic work instructions to operators.",
         "Record labor and scrap metrics in real time via mobile.",
@@ -94,27 +94,27 @@ const data: IndustryPageData = {
     {
       title: "Work Order & Assembly Management",
       description: "Automate raw material allocation, create work order travelers, release assemblies, and track work-in-progress costs in real-time.",
-      image: "/images/netsuiteimages/ns_automation_efficiency.png",
+      image: "/images/netsuiteimages/ns_automation_efficiency.webp",
     },
     {
       title: "Multi-Level Bill of Materials (BOM)",
       description: "Establish and trace complex hierarchical parts lists, routing instructions, phantom components, and alternate revision configurations.",
-      image: "/images/netsuiteimages/ns_integration_services.png",
+      image: "/images/netsuiteimages/ns_integration_services.webp",
     },
     {
       title: "Materials Requirement Planning (MRP)",
       description: "Balance supply and demand inputs, forecast future stock needs, and generate automated purchase and production schedule recommendations.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png",
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp",
     },
     {
       title: "Shop Floor Control & MES Integration",
       description: "Capture labor runtimes, machine performance, scrap counts, and line operations status using simple, tablet-friendly operators panels.",
-      image: "/images/netsuiteimages/ns_low_code_dev.png",
+      image: "/images/netsuiteimages/ns_low_code_dev.webp",
     },
     {
       title: "Quality Inspections & Auditing",
       description: "Enforce inspect-on-receipt routines, log custom quality records, manage quarantine queues, and audit safety workflows natively.",
-      image: "/images/netsuiteimages/ns_training_services.png",
+      image: "/images/netsuiteimages/ns_training_services.webp",
     },
   ],
   challenges: [

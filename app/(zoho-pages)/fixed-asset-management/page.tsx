@@ -81,7 +81,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-blue-100 to-indigo-100 text-blue-700 border-blue-200/80",
       shadowHover: "hover:shadow-blue-500/10",
       checkColor: "text-blue-600",
-      image: "/images/assets/asset_tracker_dashboard.png"
+      image: "/images/assets/asset_tracker_dashboard.webp"
     },
     {
       title: "Real-Time Visibility",
@@ -97,7 +97,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-teal-100 to-emerald-100 text-teal-700 border-teal-200/80",
       shadowHover: "hover:shadow-teal-500/10",
       checkColor: "text-teal-600",
-      image: "/images/assets/auditor_dashboard_mobile.png"
+      image: "/images/assets/auditor_dashboard_mobile.webp"
     },
     {
       title: "QR-code-Based Accuracy",
@@ -113,7 +113,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-purple-100 to-violet-100 text-purple-700 border-purple-200/80",
       shadowHover: "hover:shadow-purple-500/10",
       checkColor: "text-purple-600",
-      image: "/images/assets/asset_qr_barcode_master.png"
+      image: "/images/assets/asset_qr_barcode_master.webp"
     },
     {
       title: "Automated Depreciation Calculation",
@@ -129,7 +129,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-amber-100 to-orange-100 text-amber-700 border-amber-200/80",
       shadowHover: "hover:shadow-amber-500/10",
       checkColor: "text-amber-600",
-      image: "/images/assets/depreciation_dashboard.png"
+      image: "/images/assets/depreciation_dashboard.webp"
     },
     {
       title: "Audit Readiness",
@@ -145,7 +145,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-rose-100 to-red-100 text-rose-700 border-rose-200/80",
       shadowHover: "hover:shadow-rose-500/10",
       checkColor: "text-rose-600",
-      image: "/images/assets/audit_trail_overview.png"
+      image: "/images/assets/audit_trail_overview.webp"
     },
     {
       title: "Service Due Control",
@@ -161,7 +161,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-yellow-100 to-amber-100 text-amber-800 border-yellow-200/80",
       shadowHover: "hover:shadow-yellow-500/10",
       checkColor: "text-amber-600",
-      image: "/images/assets/preventive_maintenance.png"
+      image: "/images/assets/preventive_maintenance.webp"
     },
     {
       title: "Alerts & Notifications",
@@ -177,7 +177,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-indigo-100 to-blue-100 text-indigo-700 border-indigo-200/80",
       shadowHover: "hover:shadow-indigo-500/10",
       checkColor: "text-indigo-600",
-      image: "/images/assets/audit_trail_history.png"
+      image: "/images/assets/audit_trail_history.webp"
     },
     {
       title: "Improved Accountability",
@@ -193,7 +193,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-cyan-100 to-blue-100 text-cyan-700 border-cyan-200/80",
       shadowHover: "hover:shadow-cyan-500/10",
       checkColor: "text-cyan-600",
-      image: "/images/assets/fixed_asset_register.png"
+      image: "/images/assets/fixed_asset_register.webp"
     },
     {
       title: "Customizable & Scalable",
@@ -225,7 +225,7 @@ export default function FixedAssetManagementPage() {
       iconBg: "bg-gradient-to-br from-emerald-100 to-teal-100 text-emerald-700 border-emerald-200/80",
       shadowHover: "hover:shadow-emerald-500/10",
       checkColor: "text-emerald-600",
-      image: "/images/zoho-dashboards/zoho-analytics-dashboard.png"
+      image: "/images/zoho-dashboards/zoho-analytics-dashboard.webp"
     }
   ];
 
@@ -246,7 +246,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/asset_tracker_dashboard.png",
+          src: "/images/assets/asset_tracker_dashboard.webp",
           alt: "Asset Lifecycle Management & Machine Dashboard",
           caption: "AGS Asset Tracker 360 — Dashboard & Machine Allocation Overview"
         }
@@ -268,7 +268,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/auditor_dashboard_mobile.png",
+          src: "/images/assets/auditor_dashboard_mobile.webp",
           alt: "Mobile Auditor Dashboard Interface",
           caption: "Mobile Auditor Dashboard — On-the-Go Physical Verification Screen",
           isMobile: true
@@ -291,7 +291,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/asset_category_distribution.png",
+          src: "/images/assets/asset_category_distribution.webp",
           alt: "Asset Category Distribution Chart",
           caption: "Asset Category Distribution — Class & Block Allocation"
         }
@@ -329,7 +329,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/fixed_asset_register.png",
+          src: "/images/assets/fixed_asset_register.webp",
           alt: "Fixed Asset Register Table",
           caption: "Centralized Fixed Asset Register — Detailed Asset Value Schedule"
         }
@@ -351,12 +351,12 @@ export default function FixedAssetManagementPage() {
       twoImages: true,
       images: [
         {
-          src: "/images/assets/audit_trail_overview.png",
+          src: "/images/assets/audit_trail_overview.webp",
           alt: "Asset Overview & QR Tag Details",
           caption: "Image 1: Asset Details & QR Tag Overview"
         },
         {
-          src: "/images/assets/audit_trail_history.png",
+          src: "/images/assets/audit_trail_history.webp",
           alt: "Asset Activity History Timeline",
           caption: "Image 2: Asset Timeline & User Activity History"
         }
@@ -378,7 +378,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/asset_qr_barcode_master.png",
+          src: "/images/assets/asset_qr_barcode_master.webp",
           alt: "Asset Master with Barcodes & QR Codes",
           caption: "Asset Master — Line-Item Barcode & QR Code Tagging View"
         }
@@ -400,7 +400,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/preventive_maintenance.png",
+          src: "/images/assets/preventive_maintenance.webp",
           alt: "Asset Maintenance Dashboard",
           caption: "Asset Maintenance Dashboard — Status & Planned Service Schedule"
         }
@@ -422,7 +422,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/advanced_global_search.png",
+          src: "/images/assets/advanced_global_search.webp",
           alt: "Advanced Global Search Interface",
           caption: "Advanced Global Search — Instant Cross-Module Record Lookup"
         }
@@ -444,7 +444,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/zoho_integrations.png",
+          src: "/images/assets/zoho_integrations.webp",
           alt: "Zoho Books & Zoho People Integrations",
           caption: "System Integrations — Automated Accounting & HR Synchronization"
         }
@@ -466,7 +466,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/asset_category_distribution.png",
+          src: "/images/assets/asset_category_distribution.webp",
           alt: "Custom Asset Analytics & Reports",
           caption: "Custom Reports & Category Distribution Analytics View"
         }
@@ -488,7 +488,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/asset_tracker_dashboard.png",
+          src: "/images/assets/asset_tracker_dashboard.webp",
           alt: "No-Code Workflow Builder Platform",
           caption: "Zoho Creator Low-Code Platform Architecture"
         }
@@ -510,7 +510,7 @@ export default function FixedAssetManagementPage() {
       twoImages: false,
       images: [
         {
-          src: "/images/assets/auditor_dashboard_mobile.png",
+          src: "/images/assets/auditor_dashboard_mobile.webp",
           alt: "Mobile Asset Management Interface",
           caption: "Mobile-Based Application — Real-Time Field Synchronization",
           isMobile: true
@@ -624,7 +624,7 @@ export default function FixedAssetManagementPage() {
         "Disposal & write-off approval workflows",
         "Complete historical chain of custody",
       ],
-      image: "/images/Dashboard/fixed_asset_management_dashboard.png",
+      image: "/images/Dashboard/fixed_asset_management_dashboard.webp",
     },
     {
       title: "Statutory Tax & Regulatory Compliance",
@@ -636,7 +636,7 @@ export default function FixedAssetManagementPage() {
         "Block of assets classification for tax reporting",
         "Audit-ready trail for external auditors",
       ],
-      image: "/images/Dashboard/fixed_asset_management_dashboard.png",
+      image: "/images/Dashboard/fixed_asset_management_dashboard.webp",
     },
     {
       title: "Proactive Service & Preventive Maintenance",
@@ -648,7 +648,7 @@ export default function FixedAssetManagementPage() {
         "Warranty and insurance policy management",
         "Downtime reduction and equipment longevity",
       ],
-      image: "/images/Dashboard/fixed_asset_management_dashboard.png",
+      image: "/images/Dashboard/fixed_asset_management_dashboard.webp",
     },
   ];
 
@@ -817,7 +817,7 @@ export default function FixedAssetManagementPage() {
             >
               <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/60 border border-white/10 group">
                 <Image
-                  src="/images/assets/fixed_asset_hero.jpg"
+                  src="/images/assets/fixed_asset_hero.webp"
                   alt="Person using Fixed Asset Management software on laptop"
                   width={700}
                   height={500}
@@ -893,7 +893,7 @@ export default function FixedAssetManagementPage() {
               className="relative rounded-2xl overflow-hidden shadow-xl border border-gray-200 bg-white p-3"
             >
               <Image
-                src="/images/Dashboard/fixed_asset_management_dashboard.png"
+                src="/images/Dashboard/fixed_asset_management_dashboard.webp"
                 alt="Zoho Creator Fixed Asset Management Dashboard"
                 width={700}
                 height={500}
@@ -1064,10 +1064,10 @@ export default function FixedAssetManagementPage() {
                           <Image
                             src={
                               depreciationSubTab === 'dashboard'
-                                ? "/images/assets/depreciation_dashboard.png"
+                                ? "/images/assets/depreciation_dashboard.webp"
                                 : depreciationSubTab === 'company'
-                                ? "/images/assets/depreciation_company_act.png"
-                                : "/images/assets/depreciation_income_tax.png"
+                                ? "/images/assets/depreciation_company_act.webp"
+                                : "/images/assets/depreciation_income_tax.webp"
                             }
                             alt="Depreciation Management Interface"
                             width={800}
@@ -1076,10 +1076,10 @@ export default function FixedAssetManagementPage() {
                             onClick={() =>
                               setSelectedImage(
                                 depreciationSubTab === 'dashboard'
-                                  ? "/images/assets/depreciation_dashboard.png"
+                                  ? "/images/assets/depreciation_dashboard.webp"
                                   : depreciationSubTab === 'company'
-                                  ? "/images/assets/depreciation_company_act.png"
-                                  : "/images/assets/depreciation_income_tax.png"
+                                  ? "/images/assets/depreciation_company_act.webp"
+                                  : "/images/assets/depreciation_income_tax.webp"
                               )
                             }
                           />
@@ -1087,10 +1087,10 @@ export default function FixedAssetManagementPage() {
                             onClick={() =>
                               setSelectedImage(
                                 depreciationSubTab === 'dashboard'
-                                  ? "/images/assets/depreciation_dashboard.png"
+                                  ? "/images/assets/depreciation_dashboard.webp"
                                   : depreciationSubTab === 'company'
-                                  ? "/images/assets/depreciation_company_act.png"
-                                  : "/images/assets/depreciation_income_tax.png"
+                                  ? "/images/assets/depreciation_company_act.webp"
+                                  : "/images/assets/depreciation_income_tax.webp"
                               )
                             }
                             className="absolute bottom-4 right-4 px-3 py-1.5 rounded-lg bg-black/80 text-white text-xs font-medium flex items-center gap-1.5 backdrop-blur-md hover:bg-black transition-colors"

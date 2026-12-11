@@ -64,7 +64,7 @@ export default function ZohoFlowPage() {
     {
       title: "Multi-Step Flows",
       description: "Build sophisticated multi-step workflows that branch based on conditions and handle complex sequences.",
-      image: "/images/modules/supply_chain.png",
+      image: "/images/modules/supply_chain.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -78,7 +78,7 @@ export default function ZohoFlowPage() {
     {
       title: "Variables & Data Mapping",
       description: "Map data between different apps effortlessly using dynamic variables and transform them as needed.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -106,7 +106,7 @@ export default function ZohoFlowPage() {
     {
       title: "Dynamic Connections",
       description: "Manage multiple accounts for the same app and switch between them dynamically in your flows.",
-      image: "/images/modules/multi_currency_custom.png",
+      image: "/images/modules/multi_currency_custom.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -123,7 +123,7 @@ export default function ZohoFlowPage() {
     {
       title: "Unified App Ecosystem",
       description: "Zoho Flow bridges the gap between your disparate applications, creating a seamless and automated business environment.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Connect 800+ apps in minutes",
         "Centralized automation hub",
@@ -134,7 +134,7 @@ export default function ZohoFlowPage() {
     {
       title: "Unmatched Operational Speed",
       description: "Automate repetitive data transfers and business logic, freeing your team to focus on high-value strategic work.",
-      image: "/images/people/zoho_flow_benefit_speed.png",
+      image: "/images/people/zoho_flow_benefit_speed.webp",
       points: [
         "50% faster workflow creation",
         "Eliminate manual data entry",
@@ -145,7 +145,7 @@ export default function ZohoFlowPage() {
     {
       title: "Scalable Business Logic",
       description: "As your business grows, Zoho Flow scales with you. Handle millions of executions and complex multi-app sequences.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Handle high-volume data flows",
         "Complex branching and logic",
@@ -156,7 +156,7 @@ export default function ZohoFlowPage() {
     {
       title: "Complete Data Accuracy",
       description: "Ensure that data stays consistent across all your tools. Avoid the errors that come with manual updates and copies.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "99.9% reliable data transfers",
         "Error handling and auto-retry",
@@ -181,7 +181,7 @@ export default function ZohoFlowPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_flow_hero.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-flow-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-flow-dashboard.webp"
       heroCard1={{
         title: "800+ Integrations",
         subtitle: "Connect all your business apps.",

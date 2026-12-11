@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/aboutus/global_office_hero.png",
+        url: "/images/aboutus/global_office_hero.webp",
         alt: "AGSuite Technologies global offices",
       },
     ],

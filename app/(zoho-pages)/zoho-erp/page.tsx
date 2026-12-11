@@ -34,7 +34,7 @@ export default function ZohoERPPage() {
     {
       title: "Finance & Accounting",
       description: "Manage your accounts, invoices, and expenses with ease while ensuring local tax compliance.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1e8a9e",
       rgb: "14,108,130",
     },
@@ -104,7 +104,7 @@ export default function ZohoERPPage() {
       title: "Cost-Effective Innovation",
       description:
         "Get enterprise-grade capabilities without the enterprise price tag. Achieve a higher ROI with lower TCO.",
-      image: "/images/modules/gst_management.png",
+      image: "/images/modules/gst_management.webp",
       points: [
         "Transparent, pay-as-you-go pricing",
         "Minimal IT overhead with cloud-native suite",
@@ -128,7 +128,7 @@ export default function ZohoERPPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_erp_hero.jpg"
+      heroImage="/images/people/zoho_erp_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-erp-updated-dashboard.webp"
       heroCard1={{
         title: "50+ Apps",

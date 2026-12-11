@@ -228,7 +228,7 @@ export default function OdooOfficesPage() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/aboutus/global_office_hero.png"
+                    src="/images/aboutus/global_office_hero.webp"
                     alt="AGSuite Global Offices"
                     fill
                     className="object-cover object-center"

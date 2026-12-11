@@ -53,7 +53,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Custom API Development",
       description: "Our developers build bespoke REST and SOAP connectors for legacy or niche external systems.",
-      image: "/images/ai/integration_custom_rest_soap_apis.jpg",
+      image: "/images/ai/integration_custom_rest_soap_apis.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: GitMerge,
@@ -86,7 +86,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Scalable Architecture",
       description: "We build integrations using lightweight, API-led architecture that grows with your business complexity.",
-      image: "/images/ai/integration_middleware_orchestration.jpg",
+      image: "/images/ai/integration_middleware_orchestration.webp",
       points: [
         "Future-proof API layers",
         "Minimal system overhead",
@@ -97,7 +97,7 @@ export default function ZohoIntegrationServicesPage() {
     {
       title: "Automated Error Handling",
       description: "Our integrations come with built-in retry mechanisms and alert systems to ensure data consistency even during downtime.",
-      image: "/images/ai/integration_edi_integration.jpg",
+      image: "/images/ai/integration_edi_integration.webp",
       points: [
         "Proactive failure alerts",
         "Automatic retry logic",

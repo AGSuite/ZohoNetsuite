@@ -50,7 +50,7 @@ export default function OdooFooter() {
             <p className="text-sm leading-relaxed text-gray-400">Your trusted partner for Odoo consulting, implementation, customization, integration, migration, training, and support.</p>
 
             <div className="mt-6">
-              <Image src="/images/logos/odoo-logo.png" alt="Odoo" width={180} height={60} className="h-12 w-auto object-contain brightness-0 invert opacity-90" />
+              <Image src="/images/logos/odoo-logo.webp" alt="Odoo" width={180} height={60} className="h-12 w-auto object-contain brightness-0 invert opacity-90" />
             </div>
 
             <div className="mt-6 flex gap-3">

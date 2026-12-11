@@ -70,37 +70,37 @@ export default function NetSuiteERPPage() {
     {
       title: "Unified Platform",
       description: "Consolidate every department on a single cloud platform, eliminating data silos and manual reconciliation.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: ["One source of truth across Finance, HR, CRM & Supply Chain", "Eliminate duplicate data entry across systems", "Real-time sync between all departments", "Single login for your entire organisation"]
     },
     {
       title: "Real-Time Visibility",
       description: "Access critical business metrics instantly with live dashboards and customisable reports.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: ["Configurable role-based dashboards", "Live KPIs without manual data pulls", "Drill-down from summary to transaction level", "Automated scheduled reports delivered to inboxes"]
     },
     {
       title: "Scalable Architecture",
       description: "Start lean and grow without limits — NetSuite scales with your headcount, geography, and transaction volume.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: ["Add subsidiaries and currencies in minutes", "Multi-entity consolidation built-in", "No infrastructure upgrades required", "Handles millions of transactions seamlessly"]
     },
     {
       title: "Cost Efficiency",
       description: "Automate repetitive tasks and eliminate redundant systems to significantly reduce operational costs.",
-      image: "/images/benefits/benefit_cost_efficiency.png",
+      image: "/images/benefits/benefit_cost_efficiency.webp",
       points: ["Reduce IT overhead with a single SaaS platform", "Automate month-end close and reconciliations", "Cut software licence sprawl across tools", "Lower audit costs with built-in controls"]
     },
     {
       title: "Intelligent Automation",
       description: "Take humans out of the loop for repetitive, rules-based tasks — freeing your team for strategic work.",
-      image: "/images/benefits/benefit_automated_close.png",
+      image: "/images/benefits/benefit_automated_close.webp",
       points: ["Automated AP/AR, invoicing & purchase orders", "Workflow rules for approvals and escalations", "Revenue recognition on auto-pilot", "AI-driven demand forecasting"]
     },
     {
       title: "Compliance & Security",
       description: "Stay audit-ready at all times with enterprise-grade security controls and built-in compliance frameworks.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: ["SOC 1, SOC 2 & ISO 27001 certified", "Role-based access controls & audit trails", "Multi-factor authentication built-in", "Country-specific tax & regulatory compliance"]
     },
   ];
@@ -301,7 +301,7 @@ export default function NetSuiteERPPage() {
               className="lg:col-span-6 relative w-full aspect-[16/10.5] rounded-2xl overflow-hidden"
             >
               <Image
-                src="/images/Dashboard/ERP Dashboard_11zon.jpg"
+                src="/images/Dashboard/ERP Dashboard_11zon.webp"
                 alt="NetSuite ERP Solution Dashboard"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -376,18 +376,18 @@ export default function NetSuiteERPPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full mt-8">
             {[
               { title: "Financial Management", description: "Real-time P&L, balance sheets, multi-currency, tax compliance, and automated close.", image: "/images/modules/financial_management.webp", color: "#1e8a9e", rgb: "14,108,130" },
-              { title: "Procurement", description: "Automate purchase orders, vendor management, and approval workflows end-to-end.", image: "/images/modules/procurement.png", color: "#3b5299", rgb: "40,65,145" },
+              { title: "Procurement", description: "Automate purchase orders, vendor management, and approval workflows end-to-end.", image: "/images/modules/procurement.webp", color: "#3b5299", rgb: "40,65,145" },
               { title: "Manufacturing", description: "Work order management, production scheduling, BOM, and shop floor control.", image: "/images/modules/manufacturing.webp", color: "#8b3a6a", rgb: "125,42,88" },
               { title: "Inventory Management", description: "Real-time multi-location inventory tracking with demand planning and reorder automation.", image: "/images/modules/inventory_management.webp", color: "#1a7a55", rgb: "18,108,72" },
               { title: "Order Management", description: "Streamline quote-to-cash with order fulfilment, billing, and revenue recognition.", image: "/images/modules/order_management.webp", color: "#a05a18", rgb: "145,75,18" },
               { title: "Warehouse Management", description: "Barcode-driven receiving, pick/pack/ship, and bin management at any scale.", image: "/images/modules/warehouse_management.webp", color: "#4a3a8a", rgb: "65,45,130" },
-              { title: "Supply Chain", description: "End-to-end supply chain visibility with demand sensing and supplier collaboration.", image: "/images/modules/supply_chain.png", color: "#1a6080", rgb: "20,88,115" },
+              { title: "Supply Chain", description: "End-to-end supply chain visibility with demand sensing and supplier collaboration.", image: "/images/modules/supply_chain.webp", color: "#1a6080", rgb: "20,88,115" },
               { title: "CRM", description: "Unified customer data, pipeline tracking, service cases, and marketing campaigns.", image: "/images/modules/crm.webp", color: "#6a2575", rgb: "95,30,105" },
               { title: "Project Management", description: "Resource allocation, time tracking, project accounting, and milestone billing.", image: "/images/modules/project_management.webp", color: "#154e8a", rgb: "18,68,130" },
               { title: "Workforce Management", description: "Time & attendance, scheduling, and labour cost analytics tied to payroll.", image: "/images/modules/workforce_management.webp", color: "#1a6545", rgb: "20,95,60" },
               { title: "HR Management", description: "Employee records, onboarding, performance reviews, and benefits administration.", image: "/images/modules/hr_management.webp", color: "#8a2a3a", rgb: "130,35,48" },
               { title: "Ecommerce", description: "Native B2B/B2C storefront connected directly to inventory, orders, and fulfilment.", image: "/images/modules/ecommerce.webp", color: "#0f4e8a", rgb: "12,68,130" },
-              { title: "Marketing Automation", description: "Campaign management, lead nurture, and ROI analytics integrated with CRM.", image: "/images/modules/marketing_automation.png", color: "#523a8a", rgb: "75,48,130" },
+              { title: "Marketing Automation", description: "Campaign management, lead nurture, and ROI analytics integrated with CRM.", image: "/images/modules/marketing_automation.webp", color: "#523a8a", rgb: "75,48,130" },
             ].map((mod, index) => (
               <Link key={index} href="#contact-form" className="block h-full">
                 <motion.div

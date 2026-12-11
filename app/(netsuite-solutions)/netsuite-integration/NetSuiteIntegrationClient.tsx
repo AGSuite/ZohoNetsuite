@@ -118,7 +118,7 @@ export default function NetSuiteIntegrationClient() {
       title: "E-Commerce Connectors",
       description:
         "Real-time sync of orders, inventory, customers, and fulfilment between NetSuite and Shopify, Magento, WooCommerce, Amazon, and other platforms.",
-      image: "/images/netsuiteimages/Servicesimg/mobile_portal.png",
+      image: "/images/netsuiteimages/Servicesimg/mobile_portal.webp",
       color: "#1e3a8a",
       rgb: "14,50,130",
       Icon: Globe,
@@ -127,7 +127,7 @@ export default function NetSuiteIntegrationClient() {
       title: "CRM Integration",
       description:
         "Connect NetSuite with Salesforce, HubSpot, or Zoho CRM — ensuring leads, contacts, opportunities, and quotes flow seamlessly between systems.",
-      image: "/images/netsuiteimages/Servicesimg/digital_strategy.png",
+      image: "/images/netsuiteimages/Servicesimg/digital_strategy.webp",
       color: "#0e7490",
       rgb: "14,116,144",
       Icon: Users,
@@ -136,7 +136,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Middleware Orchestration",
       description:
         "Implement and manage middleware platforms — Celigo, Dell Boomi, MuleSoft, or Zapier — for complex, multi-point enterprise data integrations.",
-      image: "/images/netsuiteimages/Servicesimg/system_integration.png",
+      image: "/images/netsuiteimages/Servicesimg/system_integration.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: Layers,
@@ -145,7 +145,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Custom REST & SOAP APIs",
       description:
         "Build bespoke REST or SOAP APIs to bridge NetSuite with unique legacy applications, custom portals, and proprietary business systems.",
-      image: "/images/netsuiteimages/Servicesimg/custom_development.png",
+      image: "/images/netsuiteimages/Servicesimg/custom_development.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: Code2,
@@ -154,7 +154,7 @@ export default function NetSuiteIntegrationClient() {
       title: "EDI Integration",
       description:
         "Automate B2B trading partner transactions with NetSuite EDI — handling 850/855/856/810 transaction sets with full error-handling and audit trails.",
-      image: "/images/netsuiteimages/Servicesimg/erp_integration.png",
+      image: "/images/netsuiteimages/Servicesimg/erp_integration.webp",
       color: "#92400e",
       rgb: "146,64,14",
       Icon: Database,
@@ -163,7 +163,7 @@ export default function NetSuiteIntegrationClient() {
       title: "WMS & Logistics",
       description:
         "Connect NetSuite with warehouse management systems, 3PLs, and shipping carriers — automating fulfilment, tracking, and inventory reconciliation.",
-      image: "/images/netsuiteimages/Servicesimg/process_automation.png",
+      image: "/images/netsuiteimages/Servicesimg/process_automation.webp",
       color: "#1e1b4b",
       rgb: "30,27,75",
       Icon: GitMerge,
@@ -181,7 +181,7 @@ export default function NetSuiteIntegrationClient() {
       title: "HRMS & Payroll Integration",
       description:
         "Sync employee records, payroll journals, cost centres, and HR data between NetSuite and Workday, BambooHR, Darwinbox, or ADP.",
-      image: "/images/netsuiteimages/Servicesimg/change_management.png",
+      image: "/images/netsuiteimages/Servicesimg/change_management.webp",
       color: "#14532d",
       rgb: "20,83,45",
       Icon: Users,
@@ -190,7 +190,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Banking & Open Finance APIs",
       description:
         "Connect NetSuite directly to bank feeds and open banking APIs for automated transaction matching, cash position reporting, and reconciliation.",
-      image: "/images/netsuiteimages/Servicesimg/data_analytics.png",
+      image: "/images/netsuiteimages/Servicesimg/data_analytics.webp",
       color: "#7f1d1d",
       rgb: "127,29,29",
       Icon: BarChart3,
@@ -199,7 +199,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Tax & Compliance Engines",
       description:
         "Integrate NetSuite with Avalara, Vertex, or GST/VAT compliance engines for automated real-time tax calculation and filing-ready reporting.",
-      image: "/images/netsuiteimages/Servicesimg/cybersecurity_compliance.png",
+      image: "/images/netsuiteimages/Servicesimg/cybersecurity_compliance.webp",
       color: "#312e81",
       rgb: "49,46,129",
       Icon: Cpu,
@@ -208,7 +208,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Cloud Platform Connectors",
       description:
         "Build connections between NetSuite and SaaS platforms — Slack, Microsoft Teams, Power BI, Google Workspace — for workflow and reporting automation.",
-      image: "/images/netsuiteimages/Servicesimg/cloud_migration.png",
+      image: "/images/netsuiteimages/Servicesimg/cloud_migration.webp",
       color: "#0c4a6e",
       rgb: "12,74,110",
       Icon: Cloud,
@@ -217,7 +217,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Integration Monitoring",
       description:
         "Real-time health monitoring of your integration landscape — automated error alerting, retry management, and SLA reporting to keep data always flowing.",
-      image: "/images/netsuiteimages/Servicesimg/managed_support.png",
+      image: "/images/netsuiteimages/Servicesimg/managed_support.webp",
       color: "#4a1942",
       rgb: "74,25,66",
       Icon: Settings,
@@ -229,7 +229,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Real-Time, Bi-Directional Sync",
       description:
         "Our integrations push and pull data in real time — so every team always works with the same live, accurate information across NetSuite and every connected platform.",
-      image: "/images/benefits/benefit_sc_omnichannel.png",
+      image: "/images/benefits/benefit_sc_omnichannel.webp",
       points: [
         "Sub-minute sync intervals",
         "Bi-directional data flows",
@@ -241,7 +241,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Resilient Error Handling",
       description:
         "We build resilient architectures with automatic retry logic, dead-letter queues, and instant alerting — so integration failures are caught and resolved before they cascade.",
-      image: "/images/benefits/benefit_automated_close.png",
+      image: "/images/benefits/benefit_automated_close.webp",
       points: [
         "Automated retry with back-off",
         "Error quarantine and manual review",
@@ -253,7 +253,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Scalable Architecture",
       description:
         "Whether you process 100 or 1 million transactions daily, our integration framework scales horizontally — handling peak loads without performance degradation.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: [
         "Queue-based async processing",
         "Load-balanced connector pools",
@@ -265,7 +265,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Secure by Design",
       description:
         "Every integration is built with security at its core — OAuth 2.0, encrypted transport, IP-restricted access, and full audit logs for every data exchange.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: [
         "OAuth 2.0 token management",
         "TLS 1.3 encrypted transport",
@@ -277,7 +277,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Single Source of Truth",
       description:
         "Designate NetSuite as the master record with clear data ownership rules, deduplication logic, and conflict resolution — eliminating silos permanently.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Master data management rules",
         "Conflict resolution policies",
@@ -289,7 +289,7 @@ export default function NetSuiteIntegrationClient() {
       title: "Full Monitoring Visibility",
       description:
         "A real-time monitoring dashboard shows sync status, error rates, and throughput across every connected system — so you always know the health of your data ecosystem.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
       points: [
         "Live sync status per connector",
         "Error rate trend charts",
@@ -551,7 +551,7 @@ export default function NetSuiteIntegrationClient() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/lap/integration image.png"
+                src="/images/lap/integration image.webp"
                 alt="NetSuite Integration Services"
                 width={560}
                 height={380}

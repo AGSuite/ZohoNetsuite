@@ -241,7 +241,7 @@ const ZohoMetrics = ({ hideBackground = false }: { hideBackground?: boolean }) =
                                 >
                                     <div className="relative h-80 w-[450px] lg:h-96 lg:w-[580px] xl:h-[480px] xl:w-[740px] overflow-hidden rounded-3xl shadow-2xl bg-white border-2 border-white/40 hover:border-white/70 transition-all duration-300">
                                         <Image
-                                            src="/images/zoho-dashboards/zoho-one-new-welcome-dashboard.png"
+                                            src="/images/zoho-dashboards/zoho-one-new-welcome-dashboard.webp"
                                             alt="Zoho Enterprise Dashboard"
                                             fill
                                             quality={85}
@@ -278,7 +278,7 @@ const ZohoMetrics = ({ hideBackground = false }: { hideBackground?: boolean }) =
                             >
                                 <div className="relative h-40 w-32 overflow-hidden rounded-2xl shadow-lg lg:h-44 lg:w-36 xl:h-72 xl:w-30 translate-y-6">
                                     <Image
-                                        src="/images/people/laptopmen1.jpg"
+                                        src="/images/people/laptopmen1.webp"
                                         alt="Professional working with Zoho"
                                         fill
                                         className="object-cover"
@@ -297,7 +297,7 @@ const ZohoMetrics = ({ hideBackground = false }: { hideBackground?: boolean }) =
                         >
                             <div className="relative max-w-3xl mx-auto">
                                 <Image
-                                    src="/images/zoho-dashboards/zoho-one-new-welcome-dashboard.png"
+                                    src="/images/zoho-dashboards/zoho-one-new-welcome-dashboard.webp"
                                     alt="Zoho Enterprise Dashboard"
                                     width={1200}
                                     height={600}

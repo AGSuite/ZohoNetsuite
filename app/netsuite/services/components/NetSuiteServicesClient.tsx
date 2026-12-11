@@ -275,7 +275,7 @@ export default function NetSuiteServicesClient() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/Services/netsuite_hero_people.png"
+                    src="/images/Services/netsuite_hero_people.webp"
                     alt="Oracle NetSuite Services"
                     fill
                     className="object-cover object-center"
@@ -381,7 +381,7 @@ export default function NetSuiteServicesClient() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/Services/netsuite_intro_left.png"
+                src="/images/Services/netsuite_intro_left.webp"
                 alt="NetSuite Expert Services"
                 width={1400}
                 height={900}

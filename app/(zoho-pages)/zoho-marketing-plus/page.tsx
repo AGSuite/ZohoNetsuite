@@ -31,14 +31,14 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Marketing Automation",
       description: "Automate complex marketing journeys across multiple channels and engage customers at the perfect moment.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Social Media Management",
       description: "Schedule posts, monitor mentions, and analyze social media performance across all your brand profiles.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -73,7 +73,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Marketing Analytics",
       description: "Gain deep insights into your marketing performance with unified dashboards covering all your channels.",
-      image: "/images/modules/gbm_global_reporting.png",
+      image: "/images/modules/gbm_global_reporting.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -90,7 +90,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Unified Marketing Ecosystem",
       description: "Break down the silos between your marketing tools. Zoho Marketing Plus provides a single platform to manage everything from email to social media.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Consolidated view of all marketing activities",
         "Seamless data flow between different modules",
@@ -101,7 +101,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Enhanced Customer Journey",
       description: "Deliver a personalized experience to every customer across every touchpoint. Map and automate the entire lifecycle effortlessly.",
-      image: "/images/benefits/benefit_intelligent_automation.png",
+      image: "/images/benefits/benefit_intelligent_automation.webp",
       points: [
         "Multi-channel marketing automation",
         "Dynamic content and personalization",
@@ -112,7 +112,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Data-Driven Strategies",
       description: "Stop guessing and start knowing. Leverage unified analytics to understand exactly which campaigns are driving the most value.",
-      image: "/images/benefits/benefit_crm_marketing_roi.png",
+      image: "/images/benefits/benefit_crm_marketing_roi.webp",
       points: [
         "Attribution modeling across all channels",
         "Real-time ROI tracking for every campaign",
@@ -123,7 +123,7 @@ export default function ZohoMarketingPlusPage() {
     {
       title: "Collaborative Marketing",
       description: "Empower your team to work together more efficiently. Manage projects, share assets, and get approvals faster than ever.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Shared marketing calendars and assets",
         "Internal collaboration and chat tools",
@@ -147,8 +147,8 @@ export default function ZohoMarketingPlusPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/zoho-dashboards/zoho-marketing-automation-ai.png"
-      whatIsImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.png"
+      heroImage="/images/zoho-dashboards/zoho-marketing-automation-ai.webp"
+      whatIsImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.webp"
       heroCard1={{
         title: "Unified Console",
         subtitle: "Everything in one marketing stack.",

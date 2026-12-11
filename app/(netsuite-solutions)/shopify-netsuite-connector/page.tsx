@@ -144,7 +144,7 @@ export default function ShopifyConnectorPage() {
               <div className="relative w-full h-full p-2 lg:p-4">
                 <div className="relative w-full h-full min-h-[380px] lg:min-h-[440px] rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/15 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/shopify connector dashboard.jpg"
+                    src="/images/Dashboard/shopify connector dashboard.webp"
                     alt="Shopify Connector Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

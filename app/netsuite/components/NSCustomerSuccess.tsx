@@ -21,7 +21,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 1,
         companyName: "Sequence Inc. US",
-        logo: "/images/assets/Sequence.png",
+        logo: "/images/assets/Sequence.webp",
         personName: "",
         personRole: "VP Business Technology",
         personAvatar: "",
@@ -32,7 +32,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 2,
         companyName: "Coastal Group UK",
-        logo: "/images/assets/costal whole.png",
+        logo: "/images/assets/costal whole.webp",
         personName: "",
         personRole: "Director",
         personAvatar: "",
@@ -43,7 +43,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 3,
         companyName: "PG Paper",
-        logo: "/images/assets/pg whole.png",
+        logo: "/images/assets/pg whole.webp",
         personName: "",
         personRole: "Vice President Business Development",
         personAvatar: "",

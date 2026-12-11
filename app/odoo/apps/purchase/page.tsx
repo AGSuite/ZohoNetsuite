@@ -70,7 +70,7 @@ const benefits = [
     title: "Fewer invoice discrepancies",
     description: "Protect your bottom line by automating 3-way matching between what was ordered, what was delivered, and what was billed.",
     points: ["Automated 3-way PO matching", "Discrepancy tolerance controls", "Prevention of duplicate billings", "Accurate accounts payable data"],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Accelerated replenishment cycles",
@@ -94,7 +94,7 @@ const benefits = [
     title: "Accurate product costing with landed costs",
     description: "Avoid understated cost of goods sold by automatically allocating freight, duties, tariffs, and handling expenses to inventory valuation.",
     points: ["Customs & duty cost splits", "Freight & insurance allocation", "True landed cost per SKU", "Precise gross margin calculation"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

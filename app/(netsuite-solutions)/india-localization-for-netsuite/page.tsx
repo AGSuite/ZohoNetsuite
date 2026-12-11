@@ -51,61 +51,61 @@ export default function IndiaLocalizationPage() {
     {
       title: "Multi-Book Accounting Support",
       description: "Enable concurrent accounting under multiple books (such as Indian GAAP and US GAAP / IFRS) to satisfy local statutory compliance and corporate group standards simultaneously, automating separate tax treatment mapping and GL entry posting.",
-      image: "/images/modules/gbm_multi_gaap.png",
+      image: "/images/modules/gbm_multi_gaap.webp",
       rgb: "30,58,138"
     },
     {
       title: "Multi Entity / Multi GSTIN Management",
       description: "Manage multiple GST registration numbers (GSTINs) across different states within a single NetSuite instance. Automatically associate transactions with correct GSTINs, compute state-specific taxes, and generate consolidated reports.",
-      image: "/images/modules/gbm_multi_subsidiary.png",
+      image: "/images/modules/gbm_multi_subsidiary.webp",
       rgb: "6,95,70"
     },
     {
       title: "GST Compliance",
       description: "Automate tax calculation and filing preparation for GSTR-1, GSTR-3B, and GSTR-9. Configures tax codes for CGST, SGST, IGST, and UTGST based on transaction origin/destination, customer type, and HSN/SAC codes.",
-      image: "/images/modules/gst_management.png",
+      image: "/images/modules/gst_management.webp",
       rgb: "124,45,18"
     },
     {
       title: "GSTR-2B Reconciliation within NetSuite",
       description: "Reconcile purchases and input tax credits (ITC) automatically by matching NetSuite purchase records with monthly GSTR-2B reports downloaded from the GST portal, preventing incorrect ITC claims and identifying vendor mismatches.",
-      image: "/images/modules/gst_validation.png",
+      image: "/images/modules/gst_validation.webp",
       rgb: "76,29,149"
     },
     {
       title: "ISD Management",
       description: "Streamline Input Service Distributor (ISD) requirements by tracking common input tax credits on services and distributing them to other operating units or branches across states according to statutory formulas.",
-      image: "/images/modules/gbm_global_tax.png",
+      image: "/images/modules/gbm_global_tax.webp",
       rgb: "12,74,110"
     },
     {
       title: "E-Invoicing & E-Way Bill Integration",
       description: "Automate JSON generation and API exchange with the Government's IRP/NIC portals. Generate, register, and embed IRN and QR codes onto NetSuite invoices, and generate E-Way Bills for shipments with direct print capabilities.",
-      image: "/images/modules/e_invoicing.png",
+      image: "/images/modules/e_invoicing.webp",
       rgb: "113,63,18"
     },
     {
       title: "MSME & Related Party Reporting",
       description: "Track and report transactions with MSME vendors and related parties. Monitor credit terms, track aging, and ensure compliance with statutory payment timelines (such as the 45-day MSME payment rule) within NetSuite.",
-      image: "/images/modules/msme_reporting.png",
+      image: "/images/modules/msme_reporting.webp",
       rgb: "19,78,74"
     },
     {
       title: "Vendor Balance & MSME Confirmation",
       description: "Automate vendor balance confirmation cycles and capture MSME status declarations. Provide vendors with digital self-service confirmations, reconciling account statements directly within the NetSuite environment.",
-      image: "/images/modules/ns_accounts_payable.png",
+      image: "/images/modules/ns_accounts_payable.webp",
       rgb: "131,24,67"
     },
     {
       title: "Vendor Statement",
       description: "Generate detailed, itemized statements of accounts for suppliers. Tracks invoices, credit memos, payments, adjustments, and outstanding balances to facilitate clear communication and reconciliation.",
-      image: "/images/modules/vendor_statement.png",
+      image: "/images/modules/vendor_statement.webp",
       rgb: "30,58,138"
     },
     {
       title: "TDS & TCS Compliance",
       description: "Compute tax deducted at source (TDS) and tax collected at source (TCS) dynamically during transaction entry. Supports section threshold limits, PAN validation, Challan entry, and exports ready-to-file Form 26Q/27EQ data.",
-      image: "/images/modules/tds_compliance.png",
+      image: "/images/modules/tds_compliance.webp",
       rgb: "6,78,59"
     },
     {
@@ -153,17 +153,17 @@ export default function IndiaLocalizationPage() {
     {
       title: "Compliance Complexity",
       description: "India Localization for NetSuite simplifies compliance by providing a customizable, cloud-based solution tailored to meet the specific GST and TDS requirements of Indian businesses.",
-      image: "/images/netsuiteimages/india_tax_compliance_complexity.png"
+      image: "/images/netsuiteimages/india_tax_compliance_complexity.webp"
     },
     {
       title: "Data Accuracy and Compliance Risk",
       description: "India Localization for NetSuite automates tax calculations and transaction identification, reducing the risk of inaccuracies and ensuring compliance with regulatory requirements.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png"
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp"
     },
     {
       title: "Scalability and Adaptability",
       description: "India Localization for NetSuite offers scalability and flexibility to accommodate the changing needs of businesses, allowing them to seamlessly adjust to new GST and TDS regulations and scale their operations without disruption.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png"
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp"
     }
   ];
 
@@ -271,7 +271,7 @@ export default function IndiaLocalizationPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/indian localization 2 dashboard.jpg"
+                    src="/images/Dashboard/indian localization 2 dashboard.webp"
                     alt="NetSuite India Localization Solution Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

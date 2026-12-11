@@ -14,12 +14,12 @@ const data: IndustryPageData = {
   heroTitle: "AI-Powered NetSuite for IT & Professional Services Firms",
   heroDescription:
     "Scale your IT and consulting business with intelligent automation, real-time visibility, and data-driven decision-making. NetSuite optimizes resource utilization, accelerates project delivery, and streamlines complex billing with AI-powered insights.",
-  heroImage: "/images/hero/industry_it_services_hero.png",
+  heroImage: "/images/hero/industry_it_services_hero.webp",
   heroCardTitle: "Project Profitability",
   heroCardSub: "Projects · Resources · Billing · Revenue Recognition",
   heroTopCardTitle: "Trusted by 500+ Services Firms",
   heroTopCardSub: "Consulting · Legal · IT · Engineering",
-  introImage: "/images/benefits/benefit_unified_platform.png",
+  introImage: "/images/benefits/benefit_unified_platform.webp",
   introTitle: "Transform Service Operations with Intelligent Project-to-Cash Management",
   introDescription:
     "Successful professional services firms depend on accurate project execution, efficient resource allocation, and complete financial visibility. Yet many organizations still rely on disconnected applications for project management, time tracking, billing, and accounting—leading to inefficiencies, delayed reporting, and reduced profitability.",
@@ -48,58 +48,58 @@ const data: IndustryPageData = {
       title: "Project & Milestone Management",
       description:
         "Plan projects with tasks, milestones, dependencies, and resource assignments. Track actuals vs. budget in real time and get early warning on at-risk projects.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
     },
     {
       title: "Resource Management & Utilisation",
       description:
         "Allocate the right people to the right projects based on skills, availability, and utilisation targets. Avoid bench time and project bottlenecks.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
     },
     {
       title: "Flexible Project Billing",
       description:
         "Support T&M, fixed-fee, milestone, and retainer billing models. Generate client invoices directly from approved timesheets and project milestones.",
-      image: "/images/benefits/benefit_crm_quote_to_cash.png",
+      image: "/images/benefits/benefit_crm_quote_to_cash.webp",
     },
     {
       title: "Revenue Recognition (ASC 606)",
       description:
         "Automate complex revenue recognition schedules natively in NetSuite, ensuring ASC 606 and IFRS 15 compliance without manual spreadsheets.",
-      image: "/images/benefits/benefit_gbm_compliance.png",
+      image: "/images/benefits/benefit_gbm_compliance.webp",
     },
     {
       title: "Time & Expense Automation",
       description:
         "Enable consultants to submit time and expenses on-the-go via mobile. Automated approval workflows ensure faster reimbursement and quicker client billing cycles.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
     },
   ],
   features: [
     {
       title: "Project and Resource Management",
       description: "Comprehensive solutions for managing projects and optimizing resource utilization.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
     },
     {
       title: "Time and Expense Tracking",
       description: "Tools for tracking time and expenses associated with projects, ensuring accurate billing and invoicing.",
-      image: "/images/benefits/benefit_automated_close.png",
+      image: "/images/benefits/benefit_automated_close.webp",
     },
     {
       title: "Project Accounting",
       description: "Systems for managing project finances, tracking costs, and generating accurate invoices.",
-      image: "/images/benefits/benefit_cost_efficiency.png",
+      image: "/images/benefits/benefit_cost_efficiency.webp",
     },
     {
       title: "Customer Relationship Management (CRM)",
       description: "Cloud-based CRM solutions for managing interactions with customers, partners, and suppliers.",
-      image: "/images/benefits/benefit_crm_customer_intelligence.png",
+      image: "/images/benefits/benefit_crm_customer_intelligence.webp",
     },
     {
       title: "Financial Management",
       description: "Automate bookkeeping and gain real-time visibility into your cash flow with NetSuite.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
     },
   ],
   challenges: [

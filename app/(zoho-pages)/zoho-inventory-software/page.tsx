@@ -55,7 +55,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Batch & Serial Tracking",
       description: "Trace every item with absolute precision using batch and serial number tracking across the lifecycle.",
-      image: "/images/benefits/wholesale_lot_serial_tracking.png",
+      image: "/images/benefits/wholesale_lot_serial_tracking.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -69,7 +69,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Shipping Integrations",
       description: "Compare carrier rates, print labels, and track shipments in real-time from your Zoho dashboard.",
-      image: "/images/modules/eway_bill.png",
+      image: "/images/modules/eway_bill.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -83,7 +83,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Purchasing & Bills",
       description: "Manage vendor lists, create purchase orders, and track your accounts payable with finance integration.",
-      image: "/images/modules/procurement.png",
+      image: "/images/modules/procurement.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -97,7 +97,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Returns Management",
       description: "Handle customer returns efficiently with RMA workflows and automated stock adjustments.",
-      image: "/images/modules/vendor_statement.png",
+      image: "/images/modules/vendor_statement.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -111,7 +111,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Invoice & Payment Sync",
       description: "Keep your inventory and accounting in lockstep with deep integration into Zoho Books.",
-      image: "/images/modules/e_invoicing.png",
+      image: "/images/modules/e_invoicing.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -121,7 +121,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Unified Inventory Control",
       description: "Zoho Inventory provides a single source of truth for your stock levels across every channel and warehouse.",
-      image: "/images/benefits/wholesale_multi_location_inventory.png",
+      image: "/images/benefits/wholesale_multi_location_inventory.webp",
       points: [
         "Real-time stock level synchronization",
         "Multi-warehouse visibility and control",
@@ -132,7 +132,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Optimized Order Management",
       description: "Fulfill orders faster and more accurately with a streamlined workflow from order intake to doorstep delivery.",
-      image: "/images/benefits/benefit_sc_omnichannel.png",
+      image: "/images/benefits/benefit_sc_omnichannel.webp",
       points: [
         "Automated shipping and tracking labels",
         "Comparison of 40+ carrier rates",
@@ -143,7 +143,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Data-Driven Purchase Planning",
       description: "Make informed buying decisions with powerful reporting that identifies trends and stock turnover.",
-      image: "/images/benefits/wholesale_demand_planning_replenishment.png",
+      image: "/images/benefits/wholesale_demand_planning_replenishment.webp",
       points: [
         "Automated low-stock reorder points",
         "Vendor performance and history tracking",
@@ -154,7 +154,7 @@ export default function ZohoInventoryPage() {
     {
       title: "Frictionless Operations",
       description: "Connect your inventory with your sales, commerce, and accounting tools for absolute operational efficiency.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Native integration with Zoho Books & CRM",
         "Connect with Shopify, Amazon, and eBay",
@@ -179,7 +179,7 @@ export default function ZohoInventoryPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_inventory_hero.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-inventory-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-inventory-dashboard.webp"
       heroCard1={{
         title: "Multi-Channel Sync",
         subtitle: "Sync orders across Amazon, eBay, and Shopify.",

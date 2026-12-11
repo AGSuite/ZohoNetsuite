@@ -97,7 +97,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Query Management",
       description: "Centralize employee requests and issues with an internal helpdesk that ensures timely resolutions.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -121,7 +121,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Unified Employee Experience",
       description: "Zoho People centralizes all your HR operations, providing one platform for the entire employee lifecycle from hire to retire.",
-      image: "/images/people/zoho_people_benefit_experience.png",
+      image: "/images/people/zoho_people_benefit_experience.webp",
       points: [
         "Single source of truth for employee data",
         "Seamless integration with payroll and finance",
@@ -154,7 +154,7 @@ export default function ZohoPeoplePage() {
     {
       title: "Global Compliance & Security",
       description: "Stay compliant with local labor laws and protect sensitive employee data with enterprise-grade security features.",
-      image: "/images/people/zoho_people_benefit_compliance.png",
+      image: "/images/people/zoho_people_benefit_compliance.webp",
       points: [
         "GDPR and local data privacy compliance",
         "Role-based access control and audit logs",
@@ -182,7 +182,7 @@ export default function ZohoPeoplePage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_people_hero.png"
+      heroImage="/images/people/zoho_people_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-people.webp"
       heroCard1={{
         title: "Employee Centric",

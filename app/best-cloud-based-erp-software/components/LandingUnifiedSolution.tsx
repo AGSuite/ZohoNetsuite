@@ -24,7 +24,7 @@ const modules = [
   {
     title: "Procurement",
     description: "Automate purchase orders, vendor evaluations, approvals, and contract management end-to-end.",
-    image: "/images/modules/procurement.png",
+    image: "/images/modules/procurement.webp",
     color: "#3b5299",
     rgb: "40,65,145",
   },

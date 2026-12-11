@@ -22,11 +22,11 @@ const logos: LogoItem[] = [
   { id: "finn", logo: "/images/netsuite-clients/finn-logo1.webp", name: "Finn Partners", link: "https://www.finnpartners.com", pad: 3 },
   { id: "traxon", logo: "/images/netsuite-clients/traxon.webp", name: "Traxon", link: "#", pad: 3 },
   { id: "uniacco", logo: "/images/netsuite-clients/uniacco.webp", name: "UniAcco", link: "https://www.uniacco.com", pad: 3 },
-  { id: "veeam", logo: "/images/netsuite-clients/veeam.png", name: "Veeam", link: "https://www.veeam.com", pad: 2 },
-  { id: "cfarer", logo: "/images/netsuite-clients/cfarer.png", name: "Cfarer (A DNV Company)", link: "https://www.cfarer.com", pad: 2 },
-  { id: "konrad", logo: "/images/netsuite-clients/konrad.png", name: "Konrad", link: "https://www.konrad.com", pad: 2 },
-  { id: "havas", logo: "/images/netsuite-clients/havas.png", name: "Havas", link: "https://www.havas.com", pad: 2 },
-  { id: "colorifix", logo: "/images/netsuite-clients/colorifix.png", name: "Colorifix", link: "https://www.colorifix.com", pad: 2 },
+  { id: "veeam", logo: "/images/netsuite-clients/veeam.webp", name: "Veeam", link: "https://www.veeam.com", pad: 2 },
+  { id: "cfarer", logo: "/images/netsuite-clients/cfarer.webp", name: "Cfarer (A DNV Company)", link: "https://www.cfarer.com", pad: 2 },
+  { id: "konrad", logo: "/images/netsuite-clients/konrad.webp", name: "Konrad", link: "https://www.konrad.com", pad: 2 },
+  { id: "havas", logo: "/images/netsuite-clients/havas.webp", name: "Havas", link: "https://www.havas.com", pad: 2 },
+  { id: "colorifix", logo: "/images/netsuite-clients/colorifix.webp", name: "Colorifix", link: "https://www.colorifix.com", pad: 2 },
 ];
 
 export default function LocalizationClients() {

@@ -189,7 +189,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Turn your business requirements into a connected, scalable Odoo platform.",
       href: sectionLink.contact,
       cta: "Talk to an Odoo expert",
-      image: "/images/navbar/about.png",
+      image: "/images/navbar/about.webp",
     },
   },
   {
@@ -238,7 +238,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Get a practical plan aligned with your priorities, data, and operating model.",
       href: sectionLink.contact,
       cta: "Plan your Odoo rollout",
-      image: "/images/navbar/services.png",
+      image: "/images/navbar/services.webp",
     },
   },
   {
@@ -262,7 +262,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Start with proven workflows, then adapt Odoo to your exact business model.",
       href: sectionLink.contact,
       cta: "Discuss your industry",
-      image: "/images/navbar/industries.png",
+      image: "/images/navbar/industries.webp",
     },
   },
   {
@@ -280,7 +280,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Make better platform decisions with implementation insights and real outcomes.",
       href: "/odoo/blogs",
       cta: "Explore Odoo insights",
-      image: "/images/navbar/insights.png",
+      image: "/images/navbar/insights.webp",
     },
   },
   {
@@ -301,7 +301,7 @@ export const navItemsOdoo: OdooNavSection[] = [
       description: "Start with a focused conversation about your priorities and the right Odoo path.",
       href: sectionLink.contact,
       cta: "Talk to an Odoo expert",
-      image: "/images/navbar/contact.png",
+      image: "/images/navbar/contact.webp",
     },
   },
 ];

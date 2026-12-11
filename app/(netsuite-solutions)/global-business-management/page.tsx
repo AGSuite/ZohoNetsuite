@@ -63,55 +63,55 @@ export default function GlobalBusinessPage() {
   ];
 
   const modules = [
-    { title: "Multi-Subsidiary Management", description: "Manage multiple legal entities, business units, and subsidiaries from a single unified platform with real-time consolidated reporting.", image: "/images/modules/gbm_multi_subsidiary.png", color: "#1e5e9e", rgb: "14,78,130" },
-    { title: "Multi-Currency Support", description: "Transact in 190+ currencies with live exchange rate updates, automated revaluations, and consolidated cross-entity financial reporting.", image: "/images/modules/gbm_multi_currency.png", color: "#1a7a55", rgb: "18,108,72" },
-    { title: "Global Tax Management", description: "Stay compliant with local tax regulations across 100+ jurisdictions — VAT, GST, withholding tax — with automated calculation and filing-ready reports.", image: "/images/modules/gbm_global_tax.png", color: "#8b3a6a", rgb: "125,42,88" },
-    { title: "Localization & Compliance", description: "Built-in country-specific accounting standards, statutory reporting formats, and regulatory requirements for key global markets.", image: "/images/modules/gbm_localization.png", color: "#a05a18", rgb: "145,75,18" },
-    { title: "Global Consolidation", description: "Automate financial consolidation across all subsidiaries — eliminating intercompany eliminations, currency translations, and manual roll-ups.", image: "/images/modules/gbm_consolidation.png", color: "#3b5299", rgb: "40,65,145" },
-    { title: "Intercompany Transactions", description: "Automatically create matched intercompany journal entries and elimination postings to ensure accurate group-level financial statements.", image: "/images/modules/gbm_intercompany.png", color: "#1a6545", rgb: "20,95,60" },
-    { title: "Multi-GAAP Reporting", description: "Maintain multiple accounting books (IFRS, US GAAP, local GAAP) simultaneously for each entity and consolidate under a single group standard.", image: "/images/modules/gbm_multi_gaap.png", color: "#4a3a8a", rgb: "65,45,130" },
-    { title: "Global Financial Reporting", description: "Generate real-time consolidated P&L, balance sheets, and cash flows segmented by subsidiary, region, or business unit with one click.", image: "/images/modules/gbm_global_reporting.png", color: "#1a6080", rgb: "20,88,115" },
-    { title: "NetSuite OneWorld", description: "The purpose-built solution for multinational companies — manage 200+ subsidiaries across 190+ currencies and 100+ tax jurisdictions from one system.", image: "/images/modules/gbm_oneworld.png", color: "#6a2575", rgb: "95,30,105" },
-    { title: "Foreign Currency Revaluation", description: "Automate period-end foreign currency revaluation of open balances and report unrealised gains/losses in full compliance with IFRS and US GAAP.", image: "/images/modules/gbm_fx_revaluation.png", color: "#154e8a", rgb: "18,68,130" },
-    { title: "Global Payroll Integration", description: "Connect NetSuite with leading global payroll providers — synchronise headcount, salary costs, and journal entries across 200+ countries.", image: "/images/modules/gbm_payroll_integration.png", color: "#8a2a3a", rgb: "130,35,48" },
-    { title: "Subsidiary Quick-Launch", description: "Spin up a new legal entity in days — copy chart of accounts, tax rules, and workflows from a parent or sister subsidiary with zero re-implementation.", image: "/images/modules/gbm_subsidiary_launch.png", color: "#0f4e8a", rgb: "12,68,130" },
+    { title: "Multi-Subsidiary Management", description: "Manage multiple legal entities, business units, and subsidiaries from a single unified platform with real-time consolidated reporting.", image: "/images/modules/gbm_multi_subsidiary.webp", color: "#1e5e9e", rgb: "14,78,130" },
+    { title: "Multi-Currency Support", description: "Transact in 190+ currencies with live exchange rate updates, automated revaluations, and consolidated cross-entity financial reporting.", image: "/images/modules/gbm_multi_currency.webp", color: "#1a7a55", rgb: "18,108,72" },
+    { title: "Global Tax Management", description: "Stay compliant with local tax regulations across 100+ jurisdictions — VAT, GST, withholding tax — with automated calculation and filing-ready reports.", image: "/images/modules/gbm_global_tax.webp", color: "#8b3a6a", rgb: "125,42,88" },
+    { title: "Localization & Compliance", description: "Built-in country-specific accounting standards, statutory reporting formats, and regulatory requirements for key global markets.", image: "/images/modules/gbm_localization.webp", color: "#a05a18", rgb: "145,75,18" },
+    { title: "Global Consolidation", description: "Automate financial consolidation across all subsidiaries — eliminating intercompany eliminations, currency translations, and manual roll-ups.", image: "/images/modules/gbm_consolidation.webp", color: "#3b5299", rgb: "40,65,145" },
+    { title: "Intercompany Transactions", description: "Automatically create matched intercompany journal entries and elimination postings to ensure accurate group-level financial statements.", image: "/images/modules/gbm_intercompany.webp", color: "#1a6545", rgb: "20,95,60" },
+    { title: "Multi-GAAP Reporting", description: "Maintain multiple accounting books (IFRS, US GAAP, local GAAP) simultaneously for each entity and consolidate under a single group standard.", image: "/images/modules/gbm_multi_gaap.webp", color: "#4a3a8a", rgb: "65,45,130" },
+    { title: "Global Financial Reporting", description: "Generate real-time consolidated P&L, balance sheets, and cash flows segmented by subsidiary, region, or business unit with one click.", image: "/images/modules/gbm_global_reporting.webp", color: "#1a6080", rgb: "20,88,115" },
+    { title: "NetSuite OneWorld", description: "The purpose-built solution for multinational companies — manage 200+ subsidiaries across 190+ currencies and 100+ tax jurisdictions from one system.", image: "/images/modules/gbm_oneworld.webp", color: "#6a2575", rgb: "95,30,105" },
+    { title: "Foreign Currency Revaluation", description: "Automate period-end foreign currency revaluation of open balances and report unrealised gains/losses in full compliance with IFRS and US GAAP.", image: "/images/modules/gbm_fx_revaluation.webp", color: "#154e8a", rgb: "18,68,130" },
+    { title: "Global Payroll Integration", description: "Connect NetSuite with leading global payroll providers — synchronise headcount, salary costs, and journal entries across 200+ countries.", image: "/images/modules/gbm_payroll_integration.webp", color: "#8a2a3a", rgb: "130,35,48" },
+    { title: "Subsidiary Quick-Launch", description: "Spin up a new legal entity in days — copy chart of accounts, tax rules, and workflows from a parent or sister subsidiary with zero re-implementation.", image: "/images/modules/gbm_subsidiary_launch.webp", color: "#0f4e8a", rgb: "12,68,130" },
   ];
 
   const benefits = [
     {
       title: "One Platform for All Subsidiaries",
       description: "Consolidate financials, operations, and reporting across every global entity from a single NetSuite environment — eliminating disconnected systems and manual roll-ups.",
-      image: "/images/benefits/benefit_gbm_subsidiaries.png",
+      image: "/images/benefits/benefit_gbm_subsidiaries.webp",
       points: ["Real-time consolidated reporting", "Automated intercompany eliminations", "Single chart of accounts across all entities", "Drill-down from group to subsidiary to transaction"]
     },
     {
       title: "Multi-Currency & FX Management",
       description: "Operate in 190+ currencies with live exchange rates, automated revaluations, and reporting in any currency — so your global numbers are always accurate and audit-ready.",
-      image: "/images/benefits/benefit_gbm_currency.png",
+      image: "/images/benefits/benefit_gbm_currency.webp",
       points: ["190+ currencies supported natively", "Automated period-end revaluation", "Realised & unrealised FX gain/loss reporting", "Dynamic exchange rate feeds"]
     },
     {
       title: "Local Compliance at Scale",
       description: "Stay audit-ready in every jurisdiction with built-in VAT/GST engines, country-specific chart-of-accounts templates, statutory report formats, and multi-GAAP support.",
-      image: "/images/benefits/benefit_gbm_compliance.png",
+      image: "/images/benefits/benefit_gbm_compliance.webp",
       points: ["100+ tax jurisdiction support", "Multi-GAAP: IFRS, US GAAP, local GAAP", "Country statutory report templates", "SOX, SOC 1 & SOC 2 certified controls"]
     },
     {
       title: "Rapid Subsidiary Expansion",
       description: "Launch a new legal entity in days — copy configuration from an existing subsidiary, apply the appropriate localisation pack, and go live without a re-implementation.",
-      image: "/images/benefits/benefit_gbm_expansion.png",
+      image: "/images/benefits/benefit_gbm_expansion.webp",
       points: ["New subsidiary in days, not months", "Pre-built localization packs for key markets", "Automated role and permission inheritance", "Template-driven chart of accounts setup"]
     },
     {
       title: "Global Financial Visibility",
       description: "Access real-time P&L, cash flow, and balance sheet data consolidated across all regions from any device — with drill-down to the individual transaction level.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
       points: ["CFO & group finance dashboards", "Segment reporting by region or business unit", "Live KPIs without manual data extracts", "Scheduled reports delivered to inboxes"]
     },
     {
       title: "Standardised Global Processes",
       description: "Enforce consistent financial controls, approval workflows, and period-close procedures across every subsidiary so every entity operates to the same standard.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
       points: ["Unified AP/AR and procurement workflows", "Role-based access with field-level security", "Standardised period-close checklists", "Global audit trail down to every transaction"]
     },
   ];
@@ -192,7 +192,7 @@ export default function GlobalBusinessPage() {
                 {/* Main image */}
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
                   <Image
-                    src="/images/netsuiteimages/ns_global_business.png"
+                    src="/images/netsuiteimages/ns_global_business.webp"
                     alt="NetSuite Global Business Management"
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"
@@ -319,7 +319,7 @@ export default function GlobalBusinessPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/global business managemnet dashboard.jpg"
+                    src="/images/Dashboard/global business managemnet dashboard.webp"
                     alt="NetSuite Global Business Management OneWorld Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

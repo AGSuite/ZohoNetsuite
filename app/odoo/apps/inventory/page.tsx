@@ -64,13 +64,13 @@ const benefits = [
     title: "Zero blind spots in stock visibility",
     description: "Know exactly what is on hand, incoming, reserved, and in transit across every warehouse, store, and fulfillment center in real time.",
     points: ["Real-time multi-location visibility", "Accurate available-to-promise (ATP)", "Fewer stockouts and overstocking", "Centralized inventory dashboard"],
-    image: "/images/benefits/wholesale_multi_location_inventory.png",
+    image: "/images/benefits/wholesale_multi_location_inventory.webp",
   },
   {
     title: "Lightning-fast warehouse operations",
     description: "Empower warehouse staff with handheld barcode scanners, optimized picking paths, and guided workflows that reduce processing time after baseline measurement.",
     points: ["Paperless barcode scanning", "Optimized picking & putaway routes", "Wave and batch order picking", "Fewer fulfillment errors"],
-    image: "/images/benefits/wholesale_warehouse_management_wms.png",
+    image: "/images/benefits/wholesale_warehouse_management_wms.webp",
   },
   {
     title: "Intelligent automated replenishment",
@@ -88,13 +88,13 @@ const benefits = [
     title: "Accurate automated financial valuation",
     description: "Eliminate discrepancies between warehouse inventory and your balance sheet with automated perpetual stock valuation and landed cost distribution.",
     points: ["Perpetual inventory journal entries", "Landed cost allocation (freight/customs)", "Automated COGS calculation", "Real-time scrap and loss accounting"],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Unified omnichannel fulfillment",
     description: "Connect inventory with eCommerce storefronts, B2B wholesale portals, and retail POS to prevent overselling across customer channels.",
     points: ["Shopify, Amazon & WooCommerce sync", "Retail POS synchronization", "Dropshipping & cross-docking rules", "Seamless return workflows"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

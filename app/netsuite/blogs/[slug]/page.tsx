@@ -33,7 +33,7 @@ const customBlogSeoBySlug: Record<string, { title?: string; description?: string
         title: 'SAP ECC to Oracle NetSuite Migration: Complete Guide',
         description: 'Explore the SAP ECC to Oracle NetSuite migration roadmap, data migration, finance transformation, cutover planning, and best practices.',
         keywords: ['SAP ECC to NetSuite migration', 'SAP ECC migration', 'Oracle NetSuite migration', 'ERP migration', 'SAP ECC replacement'],
-        customImage: '/images/blogs/sap-ecc-to-oracle-netsuite-migration.png',
+        customImage: '/images/blogs/sap-ecc-to-oracle-netsuite-migration.webp',
         mins: 10,
     },
 };

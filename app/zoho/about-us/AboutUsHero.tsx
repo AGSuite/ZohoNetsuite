@@ -7,7 +7,6 @@ import { motion, useScroll, useTransform } from "framer-motion";
 export default function AboutUsHero() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(true);
-  const [videoSrc, setVideoSrc] = useState("/images/videos/vidosaboutus/zoho%20Aboutus%20Hero.mp4");
   const heroRef = useRef<HTMLDivElement>(null);
   const [isMobile, setIsMobile] = useState(false);
 
@@ -26,21 +25,6 @@ export default function AboutUsHero() {
   const scale = useTransform(scrollYProgress, [0, 1], [1, 0.9]);
   const borderRadius = useTransform(scrollYProgress, [0, 1], [0, 64]);
   const padding = useTransform(scrollYProgress, [0, 1], ["0px", "80px"]);
-
-  // Detect screen width and switch video for mobile
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth <= 768) {
-        setVideoSrc("/images/videos/vidosaboutus/zoho%20mobile%20videoaboutus.mp4");
-      } else {
-        setVideoSrc("/images/videos/vidosaboutus/zoho%20Aboutus%20Hero.mp4");
-      }
-    };
-
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
 
   const togglePlay = useCallback(() => {
     const video = videoRef.current;
@@ -71,17 +55,19 @@ export default function AboutUsHero() {
           className="relative w-full h-full overflow-hidden z-0 flex items-center justify-center bg-white"
         >
           <video
-            key={videoSrc}
             ref={videoRef}
             className="w-full h-full object-cover shadow-2xl"
-            src={videoSrc}
             autoPlay
             loop
             muted
             playsInline
+            preload="metadata"
             poster="/images/aboutus/aboutusbg.webp"
             style={{ borderRadius: "inherit" }}
-          />
+          >
+            <source media="(max-width: 768px)" src="/images/videos/vidosaboutus/zoho%20mobile%20videoaboutus.mp4" type="video/mp4" />
+            <source src="/images/videos/vidosaboutus/zoho%20Aboutus%20Hero.mp4" type="video/mp4" />
+          </video>
 
           {/* Radial Glow Effect */}
           <div

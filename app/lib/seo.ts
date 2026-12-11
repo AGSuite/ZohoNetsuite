@@ -10,7 +10,7 @@ export const COMPANY = {
   name: SITE_NAME,
   legalName: "AGSuite Technologies Pvt. Ltd.",
   url: SITE_URL,
-  logo: `${SITE_URL}/images/netsuiteimages/netsuitelogos/netsuitepartner1.png`,
+  logo: `${SITE_URL}/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp`,
   email: "info@agsuitetech.com",
   telephone: "+91-9461046161",
   address: {
@@ -76,6 +76,11 @@ export function buildMetadata({
 }) {
   const url = canonicalUrl ?? `${SITE_URL}${path}`;
   const image = ogImage ?? DEFAULT_OG_IMAGE;
+  const imageType = image.toLowerCase().endsWith('.webp')
+    ? 'image/webp'
+    : image.toLowerCase().endsWith('.png')
+      ? 'image/png'
+      : 'image/jpeg';
 
   return {
     // ── Core ──────────────────────────────────────────────────────────────────
@@ -116,7 +121,7 @@ export function buildMetadata({
       type: ogType as any,
       siteName: ogSiteName ?? SITE_NAME,
       images: [
-        { url: image, width: 1200, height: 630, alt: title, type: "image/jpeg" },
+        { url: image, width: 1200, height: 630, alt: title, type: imageType },
       ],
       ...(publishedTime && { publishedTime }),
       ...(modifiedTime && { modifiedTime }),
@@ -1028,7 +1033,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-implementation-and-integration",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1040,7 +1045,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-implementation-and-integration",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1052,7 +1057,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-customization",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1064,7 +1069,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-customization",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1076,7 +1081,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-products",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1088,7 +1093,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-integration",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1100,7 +1105,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Software",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-support",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1112,7 +1117,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Training",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho-training-services",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },
@@ -1124,7 +1129,7 @@ export const ZOHO_PAGES: Record<
     category: "Business Consulting",
     publishedTime: "2024-01-01T00:00:00Z",
     canonicalUrl: "https://www.agsuitetech.com/zoho/consulting",
-    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+    ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
     ogType: "article",
     ogSiteName: "AGSuite",
   },

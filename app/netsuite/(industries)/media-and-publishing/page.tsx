@@ -14,7 +14,7 @@ const data: IndustryPageData = {
   heroTitle: "NetSuite for Media & Publishing Industries",
   heroDescription:
     "Manage subscriptions, advertising revenue, content licensing, and royalties on a single cloud ERP. NetSuite gives media and publishing industries the financial agility to monetise content across every channel.",
-  heroImage: "/images/hero/industry_media_hero.png",
+  heroImage: "/images/hero/industry_media_hero.webp",
   heroCardTitle: "Media & Publishing ERP",
   heroCardSub: "Subscriptions · Advertising · Royalties · Content",
   heroTopCardTitle: "Trusted by Leading Publishers",
@@ -48,7 +48,7 @@ const data: IndustryPageData = {
       title: "Unified Revenue & Billing Operations",
       description:
         "Consolidate diverse media revenue streams — subscriptions, advertising, licensing, and merchandising — onto a single ledger for complete financial visibility and zero revenue leakage.",
-      image: "/images/netsuiteimages/ns_integration_services.png",
+      image: "/images/netsuiteimages/ns_integration_services.webp",
       points: [
         "Integrated subscription & ad billing",
         "Eliminated cross-department data silos",
@@ -70,7 +70,7 @@ const data: IndustryPageData = {
       title: "Audit-Ready Revenue Recognition (ASC 606)",
       description:
         "Simplify compliance for complex contracts, bundled digital-print subscriptions, and multi-year licensing deals with NetSuite's Advanced Revenue Management.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png",
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp",
       points: [
         "ASC 606 & IFRS 15 compliance",
         "Automated deferred revenue schedules",
@@ -81,7 +81,7 @@ const data: IndustryPageData = {
       title: "Audience Lifecycle & Churn Analytics",
       description:
         "Track audience metrics like MRR, Customer Acquisition Cost (CAC), Customer Lifetime Value (LTV), and churn rates to optimize subscription models and retention plans.",
-      image: "/images/netsuiteimages/Servicesimg/data_analytics.png",
+      image: "/images/netsuiteimages/Servicesimg/data_analytics.webp",
       points: [
         "Real-time subscriber LTV tracking",
         "Automated churn warning signals",
@@ -92,7 +92,7 @@ const data: IndustryPageData = {
       title: "Scalable Multi-Entity Consolidation",
       description:
         "Scale operations across regions and channels. NetSuite OneWorld consolidates multiple subsidiaries, currencies, and tax jurisdictions in real time.",
-      image: "/images/netsuiteimages/ns_rapid_scaling.png",
+      image: "/images/netsuiteimages/ns_rapid_scaling.webp",
       points: [
         "Real-time global consolidation",
         "Multi-currency ad & subscription billing",
@@ -104,27 +104,27 @@ const data: IndustryPageData = {
     {
       title: "Subscription Billing & SuiteBilling",
       description: "Automate subscription renewals, dunning, and upgrades across print, digital, and bundled plans. Reduce involuntary churn with intelligent payment retry workflows built into NetSuite SuiteBilling.",
-      image: "/images/netsuiteimages/ns_automation_efficiency.png",
+      image: "/images/netsuiteimages/ns_automation_efficiency.webp",
     },
     {
       title: "Advertising Revenue Tracking",
       description: "Manage insertion orders, digital impressions, and yield reconciliation across all ad channels. Track ad revenue against targets in real time and automate billing directly from delivery data.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
     },
     {
       title: "Royalty & Rights Automation",
       description: "Configure royalty rate schedules by title, territory, and channel. Automatically calculate and generate royalty statements and AP payments for authors, artists, and licensors — on time, every time.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
     },
     {
       title: "Revenue Recognition (ASC 606 / IFRS 15)",
       description: "Eliminate spreadsheet-driven revenue schedules. NetSuite's Advanced Revenue Management automatically defers and recognises revenue for subscriptions, bundles, and licensing deals in full compliance with ASC 606.",
-      image: "/images/netsuiteimages/ns_global_business.png",
+      image: "/images/netsuiteimages/ns_global_business.webp",
     },
     {
       title: "Audience CRM & Churn Analytics",
       description: "Segment audiences by subscription tier, engagement, and lifetime value. Monitor real-time MRR, churn rate, and cohort retention — then trigger automated win-back campaigns before subscribers lapse.",
-      image: "/images/netsuiteimages/ns_digital_transformation.png",
+      image: "/images/netsuiteimages/ns_digital_transformation.webp",
     },
   ],
   challenges: [

@@ -79,7 +79,7 @@ export default function FooterFormLight() {
                 className="mb-10"
               >
                 <Image 
-                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.png" 
+                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp"
                   alt="NetSuite Partner" 
                   width={200}
                   height={64}

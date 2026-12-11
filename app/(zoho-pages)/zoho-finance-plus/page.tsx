@@ -51,14 +51,14 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Zoho Expense",
       description: "Automate expense reporting, travel management, and corporate card reconciliations for your global team.",
-      image: "/images/modules/expense_management_custom.png",
+      image: "/images/modules/expense_management_custom.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Zoho Subscriptions",
       description: "Handle the entire customer lifecycle from recurring billing to complex subscription management with ease.",
-      image: "/images/modules/revenue_recognition_custom.png",
+      image: "/images/modules/revenue_recognition_custom.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -72,49 +72,49 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Zoho Invoice",
       description: "Get paid on time with professional invoices and automated payment reminders for your small business.",
-      image: "/images/modules/accounts_receivable_custom.png",
+      image: "/images/modules/accounts_receivable_custom.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Global Banking",
       description: "Securely connect your bank accounts for automated feeds, statement downloads, and instant reconciliation.",
-      image: "/images/modules/bank_reconciliation_custom.png",
+      image: "/images/modules/bank_reconciliation_custom.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Unified Analytics",
       description: "Get a bird's eye view of your financial health with cross-app reporting and deep financial insights.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
     {
       title: "Customer Portal",
       description: "Provide a secure space for your customers to manage their statements, invoices, and payment methods.",
-      image: "/images/modules/vendor_statement.png",
+      image: "/images/modules/vendor_statement.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Vendor Portal",
       description: "Collaborate with your vendors, manage purchase orders, and track your payables in one secure place.",
-      image: "/images/modules/accounts_payable_custom.png",
+      image: "/images/modules/accounts_payable_custom.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "E-Invoicing",
       description: "Stay ahead of global regulations with built-in support for PEPPOL and other major e-invoicing standards.",
-      image: "/images/modules/e_invoicing.png",
+      image: "/images/modules/e_invoicing.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
     {
       title: "Multi-Currency Finance",
       description: "Handle international trade with ease, with automated exchange rates and localized tax treatments.",
-      image: "/images/modules/multi_currency_custom.png",
+      image: "/images/modules/multi_currency_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -124,7 +124,7 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Unified Finance Command Center",
       description: "Zoho Finance Plus is more than just a suite; it's a unified back-office platform. Every app is built on the same database, ensuring data flows without friction.",
-      image: "/images/people/zoho_finance_plus_benefit_unified.png",
+      image: "/images/people/zoho_finance_plus_benefit_unified.webp",
       points: [
         "Single source of truth for all financial data",
         "Seamless synchronization between all suite apps",
@@ -135,7 +135,7 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Unrivaled Operational Speed",
       description: "Automate the entire quote-to-cash process. From lead conversion to revenue recognition, minimize manual effort and eliminate errors.",
-      image: "/images/people/zoho_finance_plus_benefit_speed.png",
+      image: "/images/people/zoho_finance_plus_benefit_speed.webp",
       points: [
         "Automated recurring billing and renewals",
         "Dynamic workflow rules for complex approvals",
@@ -146,7 +146,7 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Built-in Global Compliance",
       description: "Expand globally with confidence. Zoho Finance Plus handles regional tax laws, multi-currency accounting, and local regulations out of the box.",
-      image: "/images/people/zoho_finance_plus_benefit_compliance.png",
+      image: "/images/people/zoho_finance_plus_benefit_compliance.webp",
       points: [
         "Automated VAT, GST, and Sales Tax calculation",
         "Audit-ready financial statements per entity",
@@ -157,7 +157,7 @@ export default function ZohoFinancePlusPage() {
     {
       title: "Scalable Financial Architecture",
       description: "Choose a platform that grows with you. Whether you start with simple invoices or need complex global consolidation, Zoho scales on demand.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Handle millions of transactions with high-speed APIs",
         "Advanced multi-entity configuration for conglomerates",
@@ -182,7 +182,7 @@ export default function ZohoFinancePlusPage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/people/zoho_finance_plus_hero.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-finance-plus-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-finance-plus-dashboard.webp"
       heroCard1={{
         title: "Unified Back-Office",
         subtitle: "One platform for all financial operations.",

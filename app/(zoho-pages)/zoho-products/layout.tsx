@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
     "Elevate your business with AGSuite Technologies, the top Zoho Implementation Partner in Pune, India. Unlock the full potential of Zoho solutions with our expert services",
   path: "/zoho-products",
   canonicalUrl: "https://www.agsuitetech.com/zoho-products",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoProductsLayout({

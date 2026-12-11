@@ -135,7 +135,7 @@ export default async function OdooHomePage() {
         </div>
       </section>
 
-      <section id="industries" className="relative flex min-h-[520px] items-center overflow-hidden bg-[#171329] bg-[url('/images/industries/logistics_transport_hologram.jpg')] bg-cover bg-center bg-scroll px-6 py-24 text-white sm:py-28 md:bg-fixed">
+      <section id="industries" className="relative flex min-h-[520px] items-center overflow-hidden bg-[#171329] bg-[url('/images/industries/logistics_transport_hologram.webp')] bg-cover bg-center bg-scroll px-6 py-24 text-white sm:py-28 md:bg-fixed">
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/42 to-black/5" aria-hidden="true" />
         <div className="relative mx-auto w-full max-w-7xl">
           <div className="max-w-xl">

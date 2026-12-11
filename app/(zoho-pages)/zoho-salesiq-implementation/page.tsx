@@ -59,7 +59,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Visitor Segmentation",
       description: "Group visitors based on demographics, behavior, and CRM data to provide highly personalized experiences.",
-      image: "/images/modules/analytics_data_prep.png",
+      image: "/images/modules/analytics_data_prep.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -108,7 +108,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Proactive Triggers",
       description: "Set up automated triggers to send personalized messages when visitors perform specific actions on your site.",
-      image: "/images/modules/gst_validation.png",
+      image: "/images/modules/gst_validation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -136,7 +136,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "24/7 Automation with AI",
       description: "Never miss a lead. Use intelligent Zobots to engage, qualify, and convert visitors while your team sleeps.",
-      image: "/images/people/zoho_analytics_benefit_ai.png",
+      image: "/images/people/zoho_analytics_benefit_ai.webp",
       points: [
         "Build complex conversation flows without code",
         "Qualify leads and sync with CRM automatically",
@@ -147,7 +147,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Higher Conversion Rates",
       description: "Engagement is the key to conversion. Zoho SalesIQ helps you proactively reach out to visitors when they need you most.",
-      image: "/images/people/zoho_finance_plus_benefit_scalable.png",
+      image: "/images/people/zoho_finance_plus_benefit_scalable.webp",
       points: [
         "Reduce bounce rates with proactive triggers",
         "Empower visitors with self-service bots",
@@ -158,7 +158,7 @@ export default function ZohoSalesIqPage() {
     {
       title: "Unified Team Productivity",
       description: "Help your agents work smarter. Provide them with all the tools and context they need to deliver exceptional support and sales.",
-      image: "/images/people/zoho_salesiq_benefit_productivity.png",
+      image: "/images/people/zoho_salesiq_benefit_productivity.webp",
       points: [
         "Department-based chat routing & queues",
         "Internal team chat for instant collaboration",
@@ -182,7 +182,7 @@ export default function ZohoSalesIqPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_salesiq_hero.png"
+      heroImage="/images/people/zoho_salesiq_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-sales-IQ.webp"
       heroCard1={{
         title: "Real-time Tracking",

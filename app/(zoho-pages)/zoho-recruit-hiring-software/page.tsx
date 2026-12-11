@@ -76,7 +76,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Collaboration Tools",
       description: "Keep the hiring team aligned with @mentions, shared notes, and collaborative candidate evaluations.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -132,7 +132,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Exceptional Candidate Experience",
       description: "Build a strong employer brand with a professional, frictionless application and communication experience.",
-      image: "/images/people/zoho_recruit_benefit_experience.png",
+      image: "/images/people/zoho_recruit_benefit_experience.webp",
       points: [
         "Branded career portal for candidates",
         "Automated application status updates",
@@ -143,7 +143,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Data-Driven Talent Sourcing",
       description: "Stop guessing where your best hires come from. Use powerful analytics to optimize your recruitment spend.",
-      image: "/images/people/zoho_recruit_benefit_sourcing.png",
+      image: "/images/people/zoho_recruit_benefit_sourcing.webp",
       points: [
         "Sourcing channel ROI analysis",
         "Recruiter productivity dashboards",
@@ -154,7 +154,7 @@ export default function ZohoRecruitPage() {
     {
       title: "Hiring Team Collaboration",
       description: "Eliminate silos in your hiring process. Get entire teams involved in finding and evaluating top talent.",
-      image: "/images/people/zoho_recruit_benefit_collaboration.png",
+      image: "/images/people/zoho_recruit_benefit_collaboration.webp",
       points: [
         "Collaborative candidate scorecards",
         "Integrated team feedback loops",

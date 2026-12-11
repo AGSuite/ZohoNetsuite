@@ -22,7 +22,7 @@ interface NSBlogsGridProps {
 }
 
 const customCardImages: Record<string, string> = {
-    'sap-ecc-to-oracle-netsuite-migration': '/images/blogs/sap-ecc-to-oracle-netsuite-migration.png',
+    'sap-ecc-to-oracle-netsuite-migration': '/images/blogs/sap-ecc-to-oracle-netsuite-migration.webp',
 };
 
 /* ─── FEATURED HERO POST ─────────────────────────────── */

@@ -105,7 +105,7 @@ export default function ZohoIndustriesClient() {
         "SaaS metrics & reporting",
       ],
       link: "/zoho/software-and-technology",
-      image: "/images/industries/logistics_transport_hologram.jpg",
+      image: "/images/industries/logistics_transport_hologram.webp",
       icon: Code,
       tag: "Technology",
     },
@@ -190,7 +190,7 @@ export default function ZohoIndustriesClient() {
         "Financial reporting & analysis",
       ],
       link: "/zoho/advertising-and-digital-marketing-agencies",
-      image: "/images/industries/marketing.jpg",
+      image: "/images/industries/marketing.webp",
       icon: Megaphone,
       tag: "Agencies",
     },
@@ -207,7 +207,7 @@ export default function ZohoIndustriesClient() {
         "Real-time financial visibility",
       ],
       link: "/zoho/transportation-and-logistics",
-      image: "/images/industries/logistics_transport_hologram.jpg",
+      image: "/images/industries/logistics_transport_hologram.webp",
       icon: Map,
       tag: "Logistics",
     },
@@ -362,7 +362,7 @@ export default function ZohoIndustriesClient() {
                   style={{ height: 390 }}
                 >
                   <Image
-                    src="/images/industries/zoho_industries_hero.png"
+                    src="/images/industries/zoho_industries_hero.webp"
                     alt="Zoho Industry Expertise"
                     fill
                     className="object-cover object-center"

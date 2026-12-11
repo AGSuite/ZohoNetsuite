@@ -47,7 +47,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Timesheets & Logging",
       description: "Track every billable and non-billable minute spent on tasks to ensure accurate project costing and invoicing.",
-      image: "/images/modules/period_close_custom.png",
+      image: "/images/modules/period_close_custom.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -75,7 +75,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Project Dashboards",
       description: "Get a bird's-eye view of your project health with customizable dashboards and status reports.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -89,14 +89,14 @@ export default function ZohoProjectsPage() {
     {
       title: "Document Management",
       description: "Share and collaborate on files, spreadsheets, and presentations directly within your project workspace.",
-      image: "/images/modules/budgeting_planning_custom.png",
+      image: "/images/modules/budgeting_planning_custom.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
     {
       title: "Budget & Billing",
       description: "Manage project budgets, track expenses, and generate client invoices with seamless finance integration.",
-      image: "/images/modules/expense_management_custom.png",
+      image: "/images/modules/expense_management_custom.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -142,7 +142,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Seamless Collaboration",
       description: "Move beyond messy email threads. Keep all project communication in one place, linked directly to the work being done.",
-      image: "/images/people/zoho_flow_benefit_unified.png",
+      image: "/images/people/zoho_flow_benefit_unified.webp",
       points: [
         "Social-style project feed for updates",
         "Interactive document and file sharing",
@@ -153,7 +153,7 @@ export default function ZohoProjectsPage() {
     {
       title: "Profitability & Control",
       description: "Stay on budget and ensuring project profitability. Integrated time and expense tracking help you manage the bottom line efficiently.",
-      image: "/images/people/zoho_finance_plus_benefit_unified.png",
+      image: "/images/people/zoho_finance_plus_benefit_unified.webp",
       points: [
         "Project budget tracking and forecasting",
         "Billable time logging and finance sync",

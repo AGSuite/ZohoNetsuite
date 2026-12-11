@@ -246,7 +246,7 @@ export default function ZohoContactForm() {
                             {/* Expert Guidance Illustration */}
                             <div className="absolute inset-0 z-0 opacity-40">
                                 <Image
-                                    src="/images/zohoimages/background/zoho-expert-guidance.png"
+                                    src="/images/zohoimages/background/zoho-expert-guidance.webp"
                                     alt="Professional Expertise"
                                     fill
                                     className="object-cover object-center mix-blend-screen"

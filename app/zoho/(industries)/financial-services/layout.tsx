@@ -6,7 +6,7 @@ const pageMetadata = INDUSTRY_PAGES[PAGE_PATH];
 export const metadata = pageMetadata ? buildMetadata({
   ...pageMetadata,
   path: PAGE_PATH,
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 }) : {};
 
 export default function ZohoFinancialServicesLayout({

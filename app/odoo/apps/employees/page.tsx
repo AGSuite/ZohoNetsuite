@@ -130,7 +130,7 @@ const benefits = [
       "PDF payslip generation",
       "Payroll accounting integration",
     ],
-    image: "/images/Dashboard/accounting and planing dashboard.jpg",
+    image: "/images/Dashboard/accounting and planing dashboard.webp",
   },
   {
     title: "Data-driven performance management",
@@ -142,7 +142,7 @@ const benefits = [
       "Goal tracking per employee",
       "Performance-linked compensation",
     ],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

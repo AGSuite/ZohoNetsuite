@@ -123,7 +123,7 @@ export default function NetSuiteLowCodeServices() {
       title: "SuiteScript 2.x Development",
       description:
         "Build powerful server-side and client-side business logic with SuiteScript 2.x — from scheduled scripts and map/reduce processing to RESTlets and user event handlers.",
-      image: "/images/Services/ns_service_low_code_new.png",
+      image: "/images/Services/ns_service_low_code_new.webp",
       color: "#1e3a8a",
       rgb: "14,50,130",
       Icon: Code2,
@@ -132,7 +132,7 @@ export default function NetSuiteLowCodeServices() {
       title: "SuiteFlow Visual Workflows",
       description:
         "Design no-code workflow automations for approval routing, lead nurturing, and lifecycle management — using NetSuite's point-and-click SuiteFlow builder.",
-      image: "/images/netsuiteimages/Servicesimg/process_automation.png",
+      image: "/images/netsuiteimages/Servicesimg/process_automation.webp",
       color: "#0e7490",
       rgb: "14,116,144",
       Icon: Zap,
@@ -141,7 +141,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Custom SuiteApps",
       description:
         "Package your custom logic as managed or unmanaged SuiteApps — upgrade-safe, version-controlled, and distributable across multiple NetSuite accounts.",
-      image: "/images/Services/ns_low_code_development.png",
+      image: "/images/Services/ns_low_code_development.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: Layers,
@@ -150,7 +150,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Mobile SuiteApps",
       description:
         "Develop responsive mobile-first applications for field services, warehouse operations, and sales teams — extending NetSuite data to every device.",
-      image: "/images/netsuiteimages/Servicesimg/mobile_portal.png",
+      image: "/images/netsuiteimages/Servicesimg/mobile_portal.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: Smartphone,
@@ -168,7 +168,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Custom Record Types",
       description:
         "Create bespoke record types, custom fields, and tailored list views that capture the unique entities and data structures your business requires.",
-      image: "/images/netsuiteimages/Servicesimg/erp_integration.png",
+      image: "/images/netsuiteimages/Servicesimg/erp_integration.webp",
       color: "#1e1b4b",
       rgb: "30,27,75",
       Icon: Database,
@@ -177,7 +177,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Portlet & Dashboard Development",
       description:
         "Build role-specific KPI portlets, custom reminders, and interactive dashboards that give every user a personalised NetSuite home screen.",
-      image: "/images/netsuiteimages/Servicesimg/data_analytics.png",
+      image: "/images/netsuiteimages/Servicesimg/data_analytics.webp",
       color: "#1a4365",
       rgb: "26,67,101",
       Icon: BarChart3,
@@ -186,7 +186,7 @@ export default function NetSuiteLowCodeServices() {
       title: "AI-Augmented Automation",
       description:
         "Embed AI-driven anomaly detection, predictive routing, and smart approval logic into your NetSuite workflows for next-generation intelligent automation.",
-      image: "/images/Services/ns_ai_low_code_development.png",
+      image: "/images/Services/ns_ai_low_code_development.webp",
       color: "#14532d",
       rgb: "20,83,45",
       Icon: BrainCircuit,
@@ -204,7 +204,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Self-Service Portals",
       description:
         "Build customer and vendor self-service portals on top of NetSuite — enabling order tracking, invoice approval, PO submission, and support case logging.",
-      image: "/images/netsuiteimages/Servicesimg/change_management.png",
+      image: "/images/netsuiteimages/Servicesimg/change_management.webp",
       color: "#312e81",
       rgb: "49,46,129",
       Icon: Cloud,
@@ -213,7 +213,7 @@ export default function NetSuiteLowCodeServices() {
       title: "SuiteAnalytics Workbooks",
       description:
         "Create advanced SuiteAnalytics workbooks, pivot analyses, and drill-down reports tailored to your executive, finance, and operations reporting requirements.",
-      image: "/images/netsuiteimages/Servicesimg/digital_strategy.png",
+      image: "/images/netsuiteimages/Servicesimg/digital_strategy.webp",
       color: "#0c4a6e",
       rgb: "12,74,110",
       Icon: BarChart3,
@@ -222,7 +222,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Ongoing Code Maintenance",
       description:
         "Keep your SuiteScripts and SuiteApps healthy across bi-annual upgrades — with proactive regression testing, bug resolution, and continuous enhancement support.",
-      image: "/images/netsuiteimages/Servicesimg/managed_support.png",
+      image: "/images/netsuiteimages/Servicesimg/managed_support.webp",
       color: "#4a1942",
       rgb: "74,25,66",
       Icon: Users,
@@ -234,7 +234,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Upgrade-Safe by Design",
       description:
         "Every application we build uses NetSuite's version-independent SuiteCloud frameworks — so your custom code survives every bi-annual upgrade without regression surprises.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: [
         "SuiteScript 2.x best practices",
         "SuiteApp packaging for version control",
@@ -246,7 +246,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Rapid Delivery Cycles",
       description:
         "Our low-code methodology combines pre-built component libraries with agile sprint delivery — getting functional tools in your hands in weeks, not months.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
       points: [
         "Pre-built SuiteScript component library",
         "Agile sprint-based delivery",
@@ -258,7 +258,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Fully Documented Codebase",
       description:
         "Every deliverable comes with JSDoc inline documentation, a functional specification, test scripts, and a deployment runbook — so your team can maintain and extend it confidently.",
-      image: "/images/benefits/benefit_gbm_compliance.png",
+      image: "/images/benefits/benefit_gbm_compliance.webp",
       points: [
         "In-code JSDoc documentation",
         "Functional spec and test scripts",
@@ -270,7 +270,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Integrated User Experience",
       description:
         "Our custom apps live natively inside NetSuite — sharing the same data model, authentication, and UI — delivering a seamless experience without external logins or context switching.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Native NetSuite UI components",
         "Single sign-on via NetSuite auth",
@@ -282,7 +282,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Cost-Efficient vs. Custom ERP",
       description:
         "Low-code SuiteCloud development delivers bespoke functionality at a fraction of the cost of traditional enterprise custom development — with faster time-to-market.",
-      image: "/images/benefits/benefit_cost_efficiency.png",
+      image: "/images/benefits/benefit_cost_efficiency.webp",
       points: [
         "Up to 60% faster dev cycle",
         "Reusable component library",
@@ -294,7 +294,7 @@ export default function NetSuiteLowCodeServices() {
       title: "Scalable Platform Foundation",
       description:
         "Build on a cloud-native platform that scales with your data, users, and business complexity — with no infrastructure management, no scaling costs, and 99.9% uptime.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: [
         "Auto-scaling NetSuite infrastructure",
         "Multi-subsidiary compatible apps",
@@ -556,7 +556,7 @@ export default function NetSuiteLowCodeServices() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/netsuiteimages/ns_low_code_dev.png"
+                src="/images/netsuiteimages/ns_low_code_dev.webp"
                 alt="NetSuite Low-Code Development"
                 width={560}
                 height={380}

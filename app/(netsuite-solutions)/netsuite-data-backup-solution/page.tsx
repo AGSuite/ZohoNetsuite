@@ -60,7 +60,7 @@ export default function DataBackupPage() {
     {
       title: "MCA Rule 3 Compliance",
       description: "Retain your backups in original, unaltered formats stored on servers physically located inside India. Fulfill all statutory inspection and printing requirements seamlessly.",
-      image: "/images/Dashboard/data_backup_benefit_mca_compliance.png",
+      image: "/images/Dashboard/data_backup_benefit_mca_compliance.webp",
       points: [
         "Backups retained in native formats",
         "Data stored in Indian servers via Zoho Books",
@@ -70,7 +70,7 @@ export default function DataBackupPage() {
     {
       title: "Secure and Automated Daily Backup",
       description: "Ensure complete safety of your financials with fully automated daily schedules hosted on Zoho's enterprise-grade, secure cloud in India.",
-      image: "/images/Dashboard/data_backup_benefit_daily_backup.png",
+      image: "/images/Dashboard/data_backup_benefit_daily_backup.webp",
       points: [
         "Daily automated backups of NetSuite financials",
         "Secure storage on India-based cloud servers",
@@ -80,7 +80,7 @@ export default function DataBackupPage() {
     {
       title: "Seamless NetSuite-Zoho Integration",
       description: "Direct unidirectional data synchronization from NetSuite to Zoho Books. Minimize failure points and cost by eliminating third-party middleware.",
-      image: "/images/Dashboard/data_backup_benefit_integration.png",
+      image: "/images/Dashboard/data_backup_benefit_integration.webp",
       points: [
         "Unidirectional sync prevents data duplication",
         "Zero dependency on external middleware",
@@ -137,7 +137,7 @@ export default function DataBackupPage() {
               <div className="relative w-[88%] ml-auto pb-8">
                 {/* Image */}
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/lap/netsuite_person_using_automated_dashboard.png" alt="IT Manager using NetSuite Data Backup Dashboard" fill className="object-cover object-top" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
+                  <Image src="/images/lap/netsuite_person_using_automated_dashboard.webp" alt="IT Manager using NetSuite Data Backup Dashboard" fill className="object-cover object-top" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
                 </div>
                 {/* Card — straddling the bottom edge, centered */}
@@ -211,7 +211,7 @@ export default function DataBackupPage() {
               <div className="relative w-full h-full p-0.5 lg:p-1">
                 <div className="relative w-full h-full min-h-[400px] lg:min-h-[460px] rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/15 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/netsuite data backup dashboard.jpg"
+                    src="/images/Dashboard/netsuite data backup dashboard.webp"
                     alt="NetSuite Data Backup Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 60vw"
@@ -316,7 +316,7 @@ export default function DataBackupPage() {
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}
             className="relative w-full rounded-3xl overflow-hidden shadow-2xl border border-white/10 mb-10" style={{ height: 340 }}>
             <Image
-              src="/images/Dashboard/netsuite_technical_architecture.png"
+              src="/images/Dashboard/netsuite_technical_architecture.webp"
               alt="NetSuite Technical Architecture"
               fill
               sizes="100vw"
@@ -503,7 +503,7 @@ export default function DataBackupPage() {
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}
               className="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10 w-full h-full min-h-[520px]">
               <Image
-                src="/images/Dashboard/mca_rule3_compliance_checklist.png"
+                src="/images/Dashboard/mca_rule3_compliance_checklist.webp"
                 alt="MCA Rule 3 Compliance Checklist"
                 fill
                 sizes="(max-width: 768px) 100vw, 55vw"

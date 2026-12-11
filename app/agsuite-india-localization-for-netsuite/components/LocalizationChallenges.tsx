@@ -13,19 +13,19 @@ export default function LocalizationChallenges() {
       title: "Compliance Complexity",
       description:
         "India Localization for NetSuite simplifies compliance by providing a customizable, cloud-based solution tailored to meet the specific GST and TDS requirements of Indian businesses.",
-      image: "/images/netsuiteimages/india_tax_compliance_complexity.png",
+      image: "/images/netsuiteimages/india_tax_compliance_complexity.webp",
     },
     {
       title: "Data Accuracy and Compliance Risk",
       description:
         "India Localization for NetSuite automates tax calculations and transaction identification, reducing the risk of inaccuracies and ensuring compliance with regulatory requirements.",
-      image: "/images/netsuiteimages/data_accuracy_compliance_risk.png",
+      image: "/images/netsuiteimages/data_accuracy_compliance_risk.webp",
     },
     {
       title: "Scalability and Adaptability",
       description:
         "India Localization for NetSuite offers scalability and flexibility to accommodate the changing needs of businesses, allowing them to seamlessly adjust to new GST and TDS regulations and scale their operations without disruption.",
-      image: "/images/netsuiteimages/scalability_and_adaptability.png",
+      image: "/images/netsuiteimages/scalability_and_adaptability.webp",
     },
   ];
 

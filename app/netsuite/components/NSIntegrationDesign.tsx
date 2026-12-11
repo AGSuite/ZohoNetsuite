@@ -29,7 +29,7 @@ const NSIntegrationDesign = () => {
                         <div className="relative overflow-hidden w-full flex justify-center">
                             <div className="relative aspect-[3/3] overflow-hidden w-[92%] mx-auto">
                                 <Image
-                                    src="/images/lap/integration image.png"
+                                    src="/images/lap/integration image.webp"
                                     alt="NetSuite Integration Design"
                                     fill
                                     priority

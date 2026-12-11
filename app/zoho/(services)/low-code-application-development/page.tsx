@@ -64,7 +64,7 @@ export default function ZohoLowCodePage() {
     {
       title: "Rapid Prototyping",
       description: "Turn ideas into working prototypes in days instead of months using Zoho's low-code interface.",
-      image: "/images/Services/zoho_srv_low_code_new.jpg",
+      image: "/images/Services/zoho_srv_low_code_new.webp",
       points: [
         "Iterative app development",
         "Visual drag-and-drop UI",

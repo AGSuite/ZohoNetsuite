@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "AGSuite Technologies offers Zoho Support & Zoho Managed Services for seamless operations, faster issue resolution, system optimization, and business growth.",
   path: "/zoho/managed-services",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoManagedServicesLayout({

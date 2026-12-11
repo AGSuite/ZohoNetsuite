@@ -111,7 +111,7 @@ export default function NetSuiteSolutionsClient() {
         "Automated accounts payable & receivable workflows"
       ],
       link: "/netsuite-accounting-services",
-      image: "/images/Dashboard/accounting and planing dashboard.jpg",
+      image: "/images/Dashboard/accounting and planing dashboard.webp",
       icon: DollarSign,
       tag: "Finance",
     },
@@ -126,7 +126,7 @@ export default function NetSuiteSolutionsClient() {
         "Real-time multi-entity financial consolidation"
       ],
       link: "/global-business-management",
-      image: "/images/Dashboard/global business managemnet dashboard.jpg",
+      image: "/images/Dashboard/global business managemnet dashboard.webp",
       icon: Globe,
       tag: "Global",
     },
@@ -141,7 +141,7 @@ export default function NetSuiteSolutionsClient() {
         "AI-powered lead scoring and sales insights"
       ],
       link: "/netsuite-crm-solutions",
-      image: "/images/Dashboard/CRM Dashbaord 2_11zon.jpg",
+      image: "/images/Dashboard/CRM Dashbaord 2_11zon.webp",
       icon: Users,
       tag: "CRM",
     },
@@ -156,7 +156,7 @@ export default function NetSuiteSolutionsClient() {
         "Real-time project profitability and performance tracking"
       ],
       link: "/service-resource-planning",
-      image: "/images/Dashboard/suiteproject dashboard 2.jpg",
+      image: "/images/Dashboard/suiteproject dashboard 2.webp",
       icon: Rocket,
       tag: "Professional Services",
     },
@@ -171,7 +171,7 @@ export default function NetSuiteSolutionsClient() {
         "Intelligent resource planning and allocation"
       ],
       link: "/netsuite-open-air-solution",
-      image: "/images/Dashboard/suiteproject dashboard 2.jpg",
+      image: "/images/Dashboard/suiteproject dashboard 2.webp",
       icon: Layers,
       tag: "PSA",
     },
@@ -186,7 +186,7 @@ export default function NetSuiteSolutionsClient() {
         "AI-powered business insights and analytics"
       ],
       link: "/netsuite-business-intelligence",
-      image: "/images/Dashboard/business intelligence 2.jpg",
+      image: "/images/Dashboard/business intelligence 2.webp",
       icon: BarChart3,
       tag: "Analytics",
     },
@@ -201,7 +201,7 @@ export default function NetSuiteSolutionsClient() {
         "AI-powered analytics and predictive insights"
       ],
       link: "/netsuite-analytics-warehouse",
-      image: "/images/Dashboard/analytic wharehouse 2.jpg",
+      image: "/images/Dashboard/analytic wharehouse 2.webp",
       icon: Database,
       tag: "Data Warehouse",
     },
@@ -216,7 +216,7 @@ export default function NetSuiteSolutionsClient() {
         "Intelligent workflow automation across departments"
       ],
       link: "/netsuite/next-ai",
-      image: "/images/Dashboard/Artifical Intelligence 2 dashboard.jpg",
+      image: "/images/Dashboard/Artifical Intelligence 2 dashboard.webp",
       icon: Star,
       tag: "AI",
     },
@@ -231,7 +231,7 @@ export default function NetSuiteSolutionsClient() {
         "Real-time inventory, pricing, and order visibility"
       ],
       link: "/netsuite-suite-commerce-site-builder",
-      image: "/images/Dashboard/suitecommerce_dashboard_new.png",
+      image: "/images/Dashboard/suitecommerce_dashboard_new.webp",
       icon: ShoppingCart,
       tag: "E-Commerce",
     },
@@ -246,7 +246,7 @@ export default function NetSuiteSolutionsClient() {
         "Collaborative budgeting and rolling forecasts"
       ],
       link: "/netsuite-planning-and-budgeting",
-      image: "/images/Dashboard/planing and budgeting 2 dashboard.jpg",
+      image: "/images/Dashboard/planing and budgeting 2 dashboard.webp",
       icon: TrendingUp,
       tag: "FP&A",
     },
@@ -261,7 +261,7 @@ export default function NetSuiteSolutionsClient() {
         "Industry-specific best practices and preconfigured KPIs"
       ],
       link: "/netsuite-suitesuccess",
-      image: "/images/Dashboard/suitesuccess_dashboard_new.png",
+      image: "/images/Dashboard/suitesuccess_dashboard_new.webp",
       icon: Trophy,
       tag: "SuiteSuccess",
     },
@@ -276,7 +276,7 @@ export default function NetSuiteSolutionsClient() {
         "Automated GST, TDS, and e-invoicing compliance"
       ],
       link: "/india-localization-for-netsuite",
-      image: "/images/Dashboard/indian localization 2 dashboard.jpg",
+      image: "/images/Dashboard/indian localization 2 dashboard.webp",
       icon: BookOpen,
       tag: "India Compliance",
     },
@@ -410,7 +410,7 @@ export default function NetSuiteSolutionsClient() {
                 style={{ minHeight: 340 }}
               >
                 <Image
-                  src="/images/netsuiteimages/netsuitemainpage2ndsec.jpeg"
+                  src="/images/netsuiteimages/netsuitemainpage2ndsec.webp"
                   alt="Oracle NetSuite Platform"
                   width={1200}
                   height={896}
@@ -680,7 +680,7 @@ export default function NetSuiteSolutionsClient() {
             className="relative overflow-hidden rounded-3xl shadow-2xl"
           >
             <Image
-              src="/images/Background/netsuite_solutions_cta_bg.png"
+              src="/images/Background/netsuite_solutions_cta_bg.webp"
               alt="NetSuite Solutions CTA Background"
               fill
               className="object-cover object-center"

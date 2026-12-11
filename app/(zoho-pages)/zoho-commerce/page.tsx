@@ -55,35 +55,35 @@ export default function ZohoCommercePage() {
     {
       title: "Payment Gateways",
       description: "Accept payments globally with native integrations for PayPal, Stripe, Authorize.net, and many more.",
-      image: "/images/modules/multi_currency_custom.png",
+      image: "/images/modules/multi_currency_custom.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
     {
       title: "Shipping & Fulfillment",
       description: "Compute shipping rates, print labels, and offer real-time tracking from over 40+ global carriers.",
-      image: "/images/modules/supply_chain.png",
+      image: "/images/modules/supply_chain.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "Product SEO & Marketing",
       description: "Optimize every product page for search engines and run marketing campaigns with coupon codes and discounts.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Abandoned Cart Recovery",
       description: "Automatically follow up with customers who leave items in their cart, recovering lost revenue effortlessly.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
     {
       title: "Customer Portals",
       description: "Provide every customer with their own secure account to track orders, manage profiles, and reorder easily.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -97,14 +97,14 @@ export default function ZohoCommercePage() {
     {
       title: "Cross-Channel Selling",
       description: "Sync your store with Amazon, eBay, and Etsy to reach more customers and manage all sales centrally.",
-      image: "/images/modules/gbm_global_reporting.png",
+      image: "/images/modules/gbm_global_reporting.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
     {
       title: "Commerce Analytics",
       description: "Gain deep insights into your store's performance, customer trends, and most profitable products.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -121,7 +121,7 @@ export default function ZohoCommercePage() {
     {
       title: "Unified Retail Operations",
       description: "Zoho Commerce isn't just a website; it's the core of your retail business, connecting your front office to your back office.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Consolidated inventory and orders",
         "Seamless accounting integration",
@@ -132,7 +132,7 @@ export default function ZohoCommercePage() {
     {
       title: "Converted Online Shoppers",
       description: "Turn more website visitors into paying customers with optimized checkout paths and intelligent recovery tools.",
-      image: "/images/benefits/benefit_sc_omnichannel.png",
+      image: "/images/benefits/benefit_sc_omnichannel.webp",
       points: [
         "Frictionless single-page checkout",
         "Automated abandoned cart flows",
@@ -143,7 +143,7 @@ export default function ZohoCommercePage() {
     {
       title: "Faster Order Fulfillment",
       description: "Get products to your customers faster and more accurately with a streamlined operation from click to delivery.",
-      image: "/images/benefits/benefit_sc_global_ready.png",
+      image: "/images/benefits/benefit_sc_global_ready.webp",
       points: [
         "40+ integrated shipping carriers",
         "Global carrier rate comparison",
@@ -154,7 +154,7 @@ export default function ZohoCommercePage() {
     {
       title: "Scaling Your Digital Brand",
       description: "As your brand grows, Zoho Commerce provides the infrastructure and reliability required for a world-class enterprise.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: [
         "High-performance cloud hosting",
         "Enterprise-grade security and SSL",
@@ -179,7 +179,7 @@ export default function ZohoCommercePage() {
       modules={modules}
       benefits={benefits}
       heroImage="/images/lap/lap3.webp"
-      whatIsImage="/images/zoho-dashboards/zoho-commerce-dashboard.png"
+      whatIsImage="/images/zoho-dashboards/zoho-commerce-dashboard.webp"
       heroCard1={{
         title: "Omnichannel Selling",
         subtitle: "Sync with Amazon and eBay instantly.",

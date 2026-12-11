@@ -21,7 +21,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 1,
         companyName: "Initium Learning Pvt Ltd",
-        logo: "/images/assets/initiumlearning.jpg",
+        logo: "/images/assets/initiumlearning.webp",
         personName: "CEO",
         personRole: "Chief Executive Officer",
         personAvatar: "/images/people/laptopmen.webp",
@@ -32,7 +32,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 2,
         companyName: "AgriApp Technologies Pvt Ltd",
-        logo: "/images/assets/Agrilogo.jpg",
+        logo: "/images/assets/Agrilogo.webp",
         personName: "Business Analyst",
         personRole: "Strategic Operations",
         personAvatar: "/images/people/laptopgirl.webp",
@@ -43,7 +43,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 3,
         companyName: "Allwave-AV Systems",
-        logo: "/images/assets/allwaveav.png",
+        logo: "/images/assets/allwaveav.webp",
         personName: "Vice President",
         personRole: "Business Development",
         personAvatar: "/images/people/laptopmen2.webp",
@@ -54,7 +54,7 @@ const customers: CustomerSuccess[] = [
     {
         id: 4,
         companyName: "iCan K-Mint Wealth",
-        logo: "/images/assets/icankmint.png",
+        logo: "/images/assets/icankmint.webp",
         personName: "Managing Partner",
         personRole: "Wealth Management",
         personAvatar: "/images/people/laptopgirl1.webp",

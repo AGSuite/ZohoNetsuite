@@ -151,7 +151,7 @@ export default function NetSuiteTrainingClient() {
       title: "SuiteScript Technical Training",
       description:
         "Hands-on technical training in SuiteScript 2.x — covering script types, API patterns, debugging, and best practices for building upgrade-safe customisations.",
-      image: "/images/netsuiteimages/Servicesimg/custom_development.png",
+      image: "/images/netsuiteimages/Servicesimg/custom_development.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: Code,
@@ -160,7 +160,7 @@ export default function NetSuiteTrainingClient() {
       title: "Analytics & Reporting Training",
       description:
         "Master NetSuite's reporting tools — saved searches, report builder, SuiteAnalytics Workbook, and dashboard configuration — to turn data into actionable intelligence.",
-      image: "/images/netsuiteimages/Servicesimg/data_analytics.png",
+      image: "/images/netsuiteimages/Servicesimg/data_analytics.webp",
       color: "#581c87",
       rgb: "88,28,135",
       Icon: BarChart3,
@@ -178,7 +178,7 @@ export default function NetSuiteTrainingClient() {
       title: "On-Site Training",
       description:
         "Instructor-led training delivered at your office location — maximising team engagement, hands-on practice, and immediate application to your live NetSuite environment.",
-      image: "/images/Services/ns_service_training.png",
+      image: "/images/Services/ns_service_training.webp",
       color: "#1e1b4b",
       rgb: "30,27,75",
       Icon: Laptop,
@@ -196,7 +196,7 @@ export default function NetSuiteTrainingClient() {
       title: "Custom Curriculum Design",
       description:
         "Tailor-made training programmes designed to match your exact NetSuite configuration, business processes, and role requirements — not generic out-of-the-box content.",
-      image: "/images/netsuiteimages/Servicesimg/digital_strategy.png",
+      image: "/images/netsuiteimages/Servicesimg/digital_strategy.webp",
       color: "#14532d",
       rgb: "20,83,45",
       Icon: BookOpen,
@@ -223,7 +223,7 @@ export default function NetSuiteTrainingClient() {
       title: "SuiteFlow & Workflow Training",
       description:
         "Hands-on training for power users and admins on designing, deploying, and troubleshooting NetSuite SuiteFlow workflow automations and approval chains.",
-      image: "/images/netsuiteimages/Servicesimg/process_automation.png",
+      image: "/images/netsuiteimages/Servicesimg/process_automation.webp",
       color: "#0c4a6e",
       rgb: "12,74,110",
       Icon: Layers,
@@ -232,7 +232,7 @@ export default function NetSuiteTrainingClient() {
       title: "Ongoing Training Retainer",
       description:
         "A monthly training retainer giving your team on-demand access to NetSuite instructors — for new hire onboarding, refresher sessions, and change management support.",
-      image: "/images/netsuiteimages/Servicesimg/managed_support.png",
+      image: "/images/netsuiteimages/Servicesimg/managed_support.webp",
       color: "#4a1942",
       rgb: "74,25,66",
       Icon: GraduationCap,
@@ -244,7 +244,7 @@ export default function NetSuiteTrainingClient() {
       title: "Role-Based Learning Paths",
       description:
         "Every training programme is structured around the specific roles in your organisation — finance users, warehouse operators, sales teams, and administrators each get a tailored curriculum.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Role-specific module selection",
         "Hands-on sandbox exercises",
@@ -256,7 +256,7 @@ export default function NetSuiteTrainingClient() {
       title: "Hands-On, Not Just Theory",
       description:
         "All our training sessions use your actual NetSuite environment or a live sandbox — ensuring every exercise is relevant, practical, and immediately applicable to your daily work.",
-      image: "/images/benefits/benefit_sc_omnichannel.png",
+      image: "/images/benefits/benefit_sc_omnichannel.webp",
       points: [
         "Live NetSuite sandbox environment",
         "Your real business scenarios",
@@ -268,7 +268,7 @@ export default function NetSuiteTrainingClient() {
       title: "Flexible Delivery Modes",
       description:
         "Choose on-site instructor-led, virtual live classroom, recorded on-demand, or blended delivery — designed around your team's locations, schedules, and learning preferences.",
-      image: "/images/benefits/benefit_scalable_growth.png",
+      image: "/images/benefits/benefit_scalable_growth.webp",
       points: [
         "On-site at your office",
         "Live virtual classroom",
@@ -280,7 +280,7 @@ export default function NetSuiteTrainingClient() {
       title: "NetSuite-Certified Instructors",
       description:
         "Every AGSuite trainer holds active NetSuite certifications and brings real-world implementation experience — so your team learns from people who've lived the platform.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: [
         "NetSuite certified consultants",
         "10+ years of average experience",
@@ -292,7 +292,7 @@ export default function NetSuiteTrainingClient() {
       title: "Post-Training Support",
       description:
         "Training doesn't end at the session. We include post-training Q&A support, quick-reference guides, and optional follow-up sessions to reinforce learning and drive adoption.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "30-day post-training Q&A access",
         "Custom quick-reference guides",
@@ -304,7 +304,7 @@ export default function NetSuiteTrainingClient() {
       title: "Measurable Adoption Outcomes",
       description:
         "We measure training effectiveness through pre/post assessments, adoption metrics, and user satisfaction surveys — giving you proof that your training investment is paying off.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
       points: [
         "Pre and post assessment scores",
         "User adoption rate tracking",
@@ -567,7 +567,7 @@ export default function NetSuiteTrainingClient() {
               style={{ minHeight: 340 }}
             >
               <Image
-                src="/images/netsuiteimages/ns_training_services.png"
+                src="/images/netsuiteimages/ns_training_services.webp"
                 alt="NetSuite Training Services"
                 width={560}
                 height={380}

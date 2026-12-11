@@ -8,7 +8,7 @@
 - **SEO title:** Odoo Apps and Modules: Complete Selection Guide
 - **SEO description:** Compare Odoo apps for finance, CRM, sales, inventory, manufacturing, HR, eCommerce, projects, and more. Learn which modules your business needs first.
 - **Keywords:** Odoo apps, Odoo modules, Odoo ERP modules, Odoo applications, best Odoo apps, Odoo module selection, Odoo ERP software
-- **Featured image:** `/images/odoo/blogs/odoo-apps-modules-guide.png`
+- **Featured image:** `/images/odoo/blogs/odoo-apps-modules-guide.webp`
 - **Image alt text:** Connected Odoo ERP application ecosystem for finance, sales, HR, inventory, manufacturing, and eCommerce
 
 # Odoo Apps and Modules Explained: How to Choose the Right ERP Stack

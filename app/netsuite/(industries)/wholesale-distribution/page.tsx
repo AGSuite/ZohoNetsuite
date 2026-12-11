@@ -14,12 +14,12 @@ const data: IndustryPageData = {
   heroTitle: "Expand Your Distribution Enterprise Without Limits",
   heroDescription:
     "Eliminate supply chain bottlenecks and accelerate order fulfillment with the world’s #1 cloud ERP tailored for wholesale distributors.",
-  heroImage: "/images/hero/industry_wholesale_hero.png",
+  heroImage: "/images/hero/industry_wholesale_hero.webp",
   heroCardTitle: "Unified Fulfillment ERP Platform",
   heroCardSub: "Purchasing · Inventory · Warehouse · Fulfilment",
   heroTopCardTitle: "Trusted by 400+ Distributors",
   heroTopCardSub: "Wholesale · B2B · Multi-location · 3PL",
-  introImage: "/images/benefits/benefit_sc_unified_commerce.png",
+  introImage: "/images/benefits/benefit_sc_unified_commerce.webp",
   introTitle: "Intelligent ERP for Modern Wholesale Distribution",
   introDescription:
     "In today's competitive distribution landscape, success depends on having complete visibility across inventory, purchasing, warehousing, and customer fulfillment. Disconnected systems and manual processes can lead to inventory inaccuracies, pricing inconsistencies, operational delays, and reduced profitability.",
@@ -36,58 +36,58 @@ const data: IndustryPageData = {
       title: "Multi-Location Inventory Management",
       description:
         "Real-time inventory visibility across all warehouses and distribution centres. Bin-level location tracking, lot/serial control, and cycle counting built in.",
-      image: "/images/benefits/wholesale_multi_location_inventory.png",
+      image: "/images/benefits/wholesale_multi_location_inventory.webp",
     },
     {
       title: "Warehouse Management (WMS)",
       description:
         "NetSuite WMS covers receiving, put-away, pick/pack/ship, and returns — with mobile barcode scanning and directed workflows that boost warehouse productivity.",
-      image: "/images/benefits/wholesale_warehouse_management_wms.png",
+      image: "/images/benefits/wholesale_warehouse_management_wms.webp",
     },
     {
       title: "Demand Planning & Replenishment",
       description:
         "Data-driven reorder points, safety stock calculations, and min/max replenishment connected to supplier lead times to optimise inventory investment.",
-      image: "/images/benefits/wholesale_demand_planning_replenishment.png",
+      image: "/images/benefits/wholesale_demand_planning_replenishment.webp",
     },
     {
       title: "Customer Pricing & Contracts",
       description:
         "Manage complex customer-specific pricing, volume discounts, contract pricing, rebates, and trade promotions — with margin visibility at every level.",
-      image: "/images/benefits/wholesale_customer_pricing_contracts.png",
+      image: "/images/benefits/wholesale_customer_pricing_contracts.webp",
     },
     {
       title: "Lot & Serial Number Tracking",
       description:
         "Ensure full traceability with automated lot and serial number tracking. Manage expiration dates and handle recalls with precision and speed.",
-      image: "/images/benefits/wholesale_lot_serial_tracking.png",
+      image: "/images/benefits/wholesale_lot_serial_tracking.webp",
     },
   ],
   features: [
     {
       title: "Financial Management",
       description: "Automate transaction flow and gain real-time access to financial and operational performance metrics.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
     },
     {
       title: "Inventory Management",
       description: "Optimize inventory levels, minimize stockouts, and boost profitability with company-wide inventory visibility.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
     },
     {
       title: "Customer Relationship Management",
       description: "Track and analyze multi-channel marketing campaigns, automate case management, and provide real-time customer data.",
-      image: "/images/benefits/benefit_crm_customer_intelligence.png",
+      image: "/images/benefits/benefit_crm_customer_intelligence.webp",
     },
     {
       title: "E-commerce Integration",
       description: "Unify e-commerce platforms with backend systems for a seamless online shopping experience.",
-      image: "/images/benefits/benefit_sc_b2b_b2c.png",
+      image: "/images/benefits/benefit_sc_b2b_b2c.webp",
     },
     {
       title: "Order Management",
       description: "Automate the entire order-to-fulfillment cycle for faster delivery and improved customer satisfaction.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
     },
   ],
   challenges: [

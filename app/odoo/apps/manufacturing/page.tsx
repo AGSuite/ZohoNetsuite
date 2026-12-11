@@ -88,7 +88,7 @@ const benefits = [
     title: "Consistent quality & regulatory compliance",
     description: "Enforce quality gates at critical production stages, preventing defect goods from reaching downstream operations or customer deliveries.",
     points: ["In-process quality checkpoints", "Component lot genealogy tracking", "Failure analysis & corrective actions", "Audit-ready compliance records"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
   {
     title: "Controlled product revisions with ECOs",

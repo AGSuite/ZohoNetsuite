@@ -65,7 +65,7 @@ export default function SuiteProjectProPage() {
       title: "Advanced PSA",
       description:
         "Enterprise-grade professional services automation for complex, large-scale organizations with deep integrations.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       color: "#1e8a9e",
       rgb: "14,108,130",
     },
@@ -97,7 +97,7 @@ export default function SuiteProjectProPage() {
       title: "Revenue Recognition",
       description:
         "ASC 606 and IFRS 15 compliant revenue recognition with percentage-of-completion and milestone-based rules.",
-      image: "/images/modules/revenue_recognition_custom.png",
+      image: "/images/modules/revenue_recognition_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -105,7 +105,7 @@ export default function SuiteProjectProPage() {
       title: "Workflow Automation",
       description:
         "Automate complex approval workflows and business processes across your entire services organization.",
-      image: "/images/netsuiteimages/ns_automation_efficiency.png",
+      image: "/images/netsuiteimages/ns_automation_efficiency.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -121,7 +121,7 @@ export default function SuiteProjectProPage() {
       title: "Time & Expense",
       description:
         "Capture time and expenses from any device with smart rules for approval, policies, and project coding.",
-      image: "/images/modules/expense_management_custom.png",
+      image: "/images/modules/expense_management_custom.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -129,7 +129,7 @@ export default function SuiteProjectProPage() {
       title: "Capacity Planning",
       description:
         "Forecast future resource needs based on the sales pipeline and current project commitments globally.",
-      image: "/images/netsuiteimages/ns_rapid_scaling.png",
+      image: "/images/netsuiteimages/ns_rapid_scaling.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -137,7 +137,7 @@ export default function SuiteProjectProPage() {
       title: "Global Operations",
       description:
         "One system for all your entities, supporting multi-currency, multi-language, taxation, and local compliance.",
-      image: "/images/netsuiteimages/ns_global_business.png",
+      image: "/images/netsuiteimages/ns_global_business.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -153,7 +153,7 @@ export default function SuiteProjectProPage() {
       title: "Project Dashboards",
       description:
         "Role-based dashboards for project managers, executives, and resources to monitor what matters most.",
-      image: "/images/netsuiteimages/ns_realtime_visibility.png",
+      image: "/images/netsuiteimages/ns_realtime_visibility.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -163,37 +163,37 @@ export default function SuiteProjectProPage() {
     {
       title: "Global Resource Management",
       description: "Optimize resource utilization across global teams, skills, and time zones with AI-powered insights.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
       points: ["AI-powered skill matching", "Cross-timezone visibility", "Real-time utilization tracking", "Global bench management"],
     },
     {
       title: "Complex Billing Automation",
       description: "Handle the most complex billing scenarios including outcome-based, recurring, and hybrid models.",
-      image: "/images/benefits/benefit_cost_efficiency.png",
+      image: "/images/benefits/benefit_cost_efficiency.webp",
       points: ["T&M, Fixed-Price, Hybrid billing", "Outcome-based models", "Automated invoice generation", "Client self-service portals"],
     },
     {
       title: "Advanced Revenue Recognition",
       description: "Automate revenue recognition compliant with ASC 606 and IFRS 15 for accurate financial forecasting.",
-      image: "/images/benefits/benefit_automated_close.png",
+      image: "/images/benefits/benefit_automated_close.webp",
       points: ["ASC 606 and IFRS 15 compliant", "Percentage-of-completion", "Milestone-based recognition", "Reduce audit risk"],
     },
     {
       title: "Global Operations",
       description: "Run a unified services organization across multiple countries, currencies, and tax jurisdictions.",
-      image: "/images/benefits/benefit_sc_global_ready.png",
+      image: "/images/benefits/benefit_sc_global_ready.webp",
       points: ["Multi-currency & multi-entity", "Local tax compliance", "Consolidated reporting", "100+ country support"],
     },
     {
       title: "Portfolio Management",
       description: "Gain executive-level visibility across hundreds of concurrent projects and programs.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: ["Program-level dashboards", "Cross-project resource views", "Portfolio health indicators", "Risk & issue tracking"],
     },
     {
       title: "Enterprise Security",
       description: "Protect sensitive project and financial data with enterprise-grade security and role-based access.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: ["Role-based access controls", "SOC 2 Type II certified", "Data encryption at rest & in transit", "Comprehensive audit trails"],
     },
   ];
@@ -316,7 +316,7 @@ export default function SuiteProjectProPage() {
                 {/* Main image — smaller, rounded */}
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
                   <Image
-                    src="/images/hero/openair_suiteproject_hero.png"
+                    src="/images/hero/openair_suiteproject_hero.webp"
                     alt="NetSuite SuiteProject Pro Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"
@@ -449,7 +449,7 @@ export default function SuiteProjectProPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/suiteproject dashboard 2.jpg"
+                    src="/images/Dashboard/suiteproject dashboard 2.webp"
                     alt="NetSuite SuiteProject Pro PSA Solution Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

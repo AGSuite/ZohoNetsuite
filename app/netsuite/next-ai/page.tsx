@@ -39,7 +39,7 @@ const askOracleFeatureItems = [
     color: "from-cyan-400 to-blue-500",
     glow: "shadow-cyan-500/30",
     accent: "#13FFAA",
-    image: "/images/ai/ask_natural_language_v2.png",
+    image: "/images/ai/ask_natural_language_v2.webp",
     imageAlt: "Natural language AI search interface for NetSuite ERP",
     tags: ["No-Code Queries", "Intent Recognition", "Instant Results"],
   },
@@ -52,7 +52,7 @@ const askOracleFeatureItems = [
     color: "from-purple-400 to-indigo-500",
     glow: "shadow-purple-500/30",
     accent: "#CE84CF",
-    image: "/images/ai/trust_every_answer_v2.png",
+    image: "/images/ai/trust_every_answer_v2.webp",
     imageAlt: "AI trust and source citation verification dashboard",
     tags: ["Audit Trail", "Source Citations", "GL Verified"],
   },
@@ -65,7 +65,7 @@ const askOracleFeatureItems = [
     color: "from-emerald-400 to-teal-500",
     glow: "shadow-emerald-500/30",
     accent: "#4ADE80",
-    image: "/images/ai/easier_way_to_work_v2.png",
+    image: "/images/ai/easier_way_to_work_v2.webp",
     imageAlt: "AI-powered streamlined ERP workflow dashboard",
     tags: ["Auto-Summaries", "Smart Search", "Workflow AI"],
   },
@@ -272,7 +272,7 @@ export default function NetSuiteNextAIPage() {
       name: "Software & Technology",
       description: "Automate complex subscription billing, ASC 606 revenue recognition, and multi-entity financial consolidations.",
       gradient: "from-purple-500 to-indigo-500",
-      image: "/images/industries/software-tech-main.png",
+      image: "/images/industries/software-tech-main.webp",
       link: "/netsuite/software-and-technology",
       icon: FiCpu,
       tag: "Technology",
@@ -302,7 +302,7 @@ export default function NetSuiteNextAIPage() {
       name: "Advertising & Marketing",
       description: "Integrate campaign project management and agency financials for real-time campaign margin profitability.",
       gradient: "from-rose-500 to-pink-500",
-      image: "/images/industries/marketing.jpg",
+      image: "/images/industries/marketing.webp",
       link: "/netsuite/advertising-and-digital-marketing-agencies",
       icon: FiGlobe,
       tag: "Agencies",
@@ -332,7 +332,7 @@ export default function NetSuiteNextAIPage() {
       name: "Transportation & Logistics",
       description: "Manage fleet operations, route optimization, automated dispatch, and real-time freight financial management.",
       gradient: "from-cyan-500 to-blue-500",
-      image: "/images/industries/logistics_transport_hologram.jpg",
+      image: "/images/industries/logistics_transport_hologram.webp",
       link: "/netsuite/transportation-and-logistics",
       icon: FiGlobe,
       tag: "Logistics",
@@ -370,12 +370,12 @@ export default function NetSuiteNextAIPage() {
   ];
 
   const erpModules = [
-    { id: "accounting", label: "Accounting", icon: FiBarChart2, desc: "Go beyond numbers — ask questions in natural language and instantly understand financial drivers. AI automates GL, AR, and AP.", image: "/images/next-ai/mod_accounting_v3.jpg" },
-    { id: "close", label: "Close Management", icon: FiCheckCircle, desc: "Speed up financial month-end close with intelligent close manager, automated journal entries, continuous reconciliation, and exception tracking.", image: "/images/next-ai/mod_close_mgmt_v3.jpg" },
-    { id: "multientity", label: "Multientity Management", icon: FiGlobe, desc: "Consolidate global subsidiaries, summarize financials across entities, and handle multi-currency balance sheets effortlessly.", image: "/images/next-ai/mod_multientity_v3.jpg" },
-    { id: "analytics", label: "Analytics", icon: FiTrendingUp, desc: "Turn raw transactional data into multi-series bar charts, top item sales analysis, and real-time executive dashboards.", image: "/images/next-ai/mod_analytics_v3.jpg" },
-    { id: "customer", label: "Customer Management", icon: FiUsers, desc: "360-degree customer meeting briefs, credit risk exposure tracking, overdue invoice management, and automated collections.", image: "/images/next-ai/mod_customer_v3.jpg" },
-    { id: "inventory", label: "Inventory Management", icon: FiLayers, desc: "Automate inventory management across stock, consignment, and service items. Generate AI-powered summaries of inventory reports that highlight key trends, insights, and drivers.", image: "/images/next-ai/mod_inventory_v3.jpg" },
+    { id: "accounting", label: "Accounting", icon: FiBarChart2, desc: "Go beyond numbers — ask questions in natural language and instantly understand financial drivers. AI automates GL, AR, and AP.", image: "/images/next-ai/mod_accounting_v3.webp" },
+    { id: "close", label: "Close Management", icon: FiCheckCircle, desc: "Speed up financial month-end close with intelligent close manager, automated journal entries, continuous reconciliation, and exception tracking.", image: "/images/next-ai/mod_close_mgmt_v3.webp" },
+    { id: "multientity", label: "Multientity Management", icon: FiGlobe, desc: "Consolidate global subsidiaries, summarize financials across entities, and handle multi-currency balance sheets effortlessly.", image: "/images/next-ai/mod_multientity_v3.webp" },
+    { id: "analytics", label: "Analytics", icon: FiTrendingUp, desc: "Turn raw transactional data into multi-series bar charts, top item sales analysis, and real-time executive dashboards.", image: "/images/next-ai/mod_analytics_v3.webp" },
+    { id: "customer", label: "Customer Management", icon: FiUsers, desc: "360-degree customer meeting briefs, credit risk exposure tracking, overdue invoice management, and automated collections.", image: "/images/next-ai/mod_customer_v3.webp" },
+    { id: "inventory", label: "Inventory Management", icon: FiLayers, desc: "Automate inventory management across stock, consignment, and service items. Generate AI-powered summaries of inventory reports that highlight key trends, insights, and drivers.", image: "/images/next-ai/mod_inventory_v3.webp" },
   ];
 
   const moduleBullets: Record<string, string[]> = {
@@ -514,7 +514,7 @@ export default function NetSuiteNextAIPage() {
             {/* Pure, crisp, untouched high-res image without any overlays */}
             <div className="relative w-full overflow-hidden">
               <Image
-                src="/images/lap/ask_oracle_laptop_v3.jpg"
+                src="/images/lap/ask_oracle_laptop_v3.webp"
                 alt="Ask Oracle AI in Action — NetSuite Next AI Dashboard on MacBook Pro on desk"
                 width={1024}
                 height={1024}
@@ -738,7 +738,7 @@ export default function NetSuiteNextAIPage() {
                     <div className="relative min-h-[300px] sm:min-h-[380px] xl:min-h-[460px] overflow-hidden border-t xl:border-t-0 xl:border-l border-white/10 bg-slate-950 flex items-center justify-center p-4 sm:p-6">
                       <div className="relative w-full h-full min-h-[260px] sm:min-h-[340px] xl:min-h-[400px] rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-slate-900">
                         <Image
-                          src={activeModuleData?.image || "/images/next-ai/mod_accounting_v3.jpg"}
+                          src={activeModuleData?.image || "/images/next-ai/mod_accounting_v3.webp"}
                           alt={`NetSuite ${activeModuleData?.label} Module Preview`}
                           fill
                           sizes="(max-width: 1280px) 100vw, 50vw"
@@ -773,14 +773,14 @@ export default function NetSuiteNextAIPage() {
                 gradient: "from-blue-500 to-cyan-500",
                 title: "Built for Scale and Security",
                 desc: "Powered by Oracle Cloud Infrastructure (OCI), NetSuite Next delivers enterprise-grade security and resilience — optimized for real-time, AI-driven workload execution.",
-                img: "/images/lap/netsuite_scale_security_hd.png",
+                img: "/images/lap/netsuite_scale_security_hd.webp",
               },
               {
                 icon: FiCpu,
                 gradient: "from-purple-500 to-indigo-500",
                 title: "Built to Extend",
                 desc: "Build custom autonomous agents, connect 3rd party systems, and create tailored ERP experiences on the SuiteCloud platform with AGSuite's certified developers.",
-                img: "/images/lap/netsuite_built_to_extend_hd.png",
+                img: "/images/lap/netsuite_built_to_extend_hd.webp",
               },
             ].map((item, i) => (
               <motion.div
@@ -825,7 +825,7 @@ export default function NetSuiteNextAIPage() {
             className="border border-gray-700 rounded-3xl sm:rounded-[3rem] p-6 sm:p-12 lg:p-24 relative overflow-hidden"
           >
             <Image
-              src="/images/lap/netsuite_final_cta_bg_hd.png"
+              src="/images/lap/netsuite_final_cta_bg_hd.webp"
               alt="NetSuite Next — AGSuite Implementation"
               fill
               className="object-cover"

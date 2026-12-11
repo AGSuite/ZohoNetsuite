@@ -37,7 +37,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Upgrade Readiness",
       description: "Preparing your Zoho system for the bi-annual product updates with zero disruption.",
-      image: "/images/zohoimages/zoho_cap_workflows_new.png",
+      image: "/images/zohoimages/zoho_cap_workflows_new.webp",
       color: "#0e7490",
       rgb: "14,116,144",
       Icon: Settings,
@@ -45,7 +45,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Custom Support",
       description: "Dedicated Zoho experts to handle your most complex troubleshooting and configuration needs.",
-      image: "/images/zoho-services/srv_managed_v4.png",
+      image: "/images/zoho-services/srv_managed_v4.webp",
       color: "#065f46",
       rgb: "6,95,70",
       Icon: LifeBuoy,
@@ -64,7 +64,7 @@ export default function ZohoManagedServicesPage() {
     {
       title: "Peace of Mind",
       description: "Managed support means your Zoho environment is always monitored and supported by experts.",
-      image: "/images/Services/zoho_srv_managed_new2.png",
+      image: "/images/Services/zoho_srv_managed_new2.webp",
       points: [
         "24/7 system monitoring",
         "Proactive issue detection",

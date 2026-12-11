@@ -56,7 +56,7 @@ export default function OdooGrowthLeadMagnet() {
             <div className="absolute inset-y-[-20%] -left-1/3 w-1/3 -skew-x-12 bg-gradient-to-r from-transparent via-white/35 to-transparent blur-xl transition-transform duration-[1400ms] ease-out group-hover:translate-x-[500%]" />
           </div>
           <Image
-            src="/images/odoo/odoo-growth-dashboard-transparent.png"
+            src="/images/odoo/odoo-growth-dashboard-transparent.webp"
             alt="Odoo-inspired business dashboard showing revenue, sales pipeline, CRM, finance, and inventory data"
             width={1515}
             height={873}

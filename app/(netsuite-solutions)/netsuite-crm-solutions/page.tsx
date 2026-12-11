@@ -96,7 +96,7 @@ export default function NetSuiteCRMPage() {
       title: "Marketing Automation",
       description:
         "Design, execute, and measure multi-channel campaigns — from email nurture to webinar follow-ups — with ROI tracked directly to revenue in the same system.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -104,7 +104,7 @@ export default function NetSuiteCRMPage() {
       title: "Customer Service Management",
       description:
         "Empower support agents with a 360° customer history — open cases, past orders, contract terms — so every interaction is informed and resolution times plummet.",
-      image: "/images/netsuiteimages/ns_endtoend_management.png",
+      image: "/images/netsuiteimages/ns_endtoend_management.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
@@ -120,7 +120,7 @@ export default function NetSuiteCRMPage() {
       title: "CRM Analytics & Dashboards",
       description:
         "Real-time sales dashboards, funnel analytics, and territory performance reports — built on live transaction data, not yesterday's exports.",
-      image: "/images/netsuiteimages/ns_visibility_dash.png",
+      image: "/images/netsuiteimages/ns_visibility_dash.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
@@ -128,7 +128,7 @@ export default function NetSuiteCRMPage() {
       title: "Mobile CRM",
       description:
         "Access full customer records, log calls, update opportunities, and submit quotes from any iOS or Android device — keeping field sales teams productive wherever they are.",
-      image: "/images/netsuiteimages/ns_low_code_dev.png",
+      image: "/images/netsuiteimages/ns_low_code_dev.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -144,7 +144,7 @@ export default function NetSuiteCRMPage() {
       title: "Territory & Quota Management",
       description:
         "Assign territories, set quotas, and balance workloads across your sales org — then track attainment in real time with automatic alerts when reps fall behind pace.",
-      image: "/images/modules/budgeting_planning_custom.png",
+      image: "/images/modules/budgeting_planning_custom.webp",
       color: "#8a2a3a",
       rgb: "130,35,48",
     },
@@ -152,7 +152,7 @@ export default function NetSuiteCRMPage() {
       title: "Case & Escalation Management",
       description:
         "Route support cases, set SLA rules, trigger auto escalations, and measure first-reply and resolution times — building a support operation that retains clients.",
-      image: "/images/netsuiteimages/ns_automation_dash.png",
+      image: "/images/netsuiteimages/ns_automation_dash.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -160,7 +160,7 @@ export default function NetSuiteCRMPage() {
       title: "Email & Campaign Tracking",
       description:
         "Track opens, clicks, and conversions per campaign — then segment responders for follow-up sequences automatically, keeping marketing and sales perfectly aligned.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -168,7 +168,7 @@ export default function NetSuiteCRMPage() {
       title: "Customer Segmentation",
       description:
         "Build dynamic customer segments based on purchase history, industry, or deal size — then target each segment with relevant offers and messaging at scale.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -176,7 +176,7 @@ export default function NetSuiteCRMPage() {
       title: "Forecasting & Reporting",
       description:
         "Bottom-up and top-down sales forecasting with commit, best case, and pipeline views — giving leadership the revenue predictability needed for confident planning.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -187,7 +187,7 @@ export default function NetSuiteCRMPage() {
       title: "360° Customer Intelligence",
       description:
         "Every customer record in NetSuite CRM connects to their quote history, orders, invoices, support cases, and campaign activity — giving sales, marketing, and service one complete, live view without toggling between systems.",
-      image: "/images/benefits/benefit_crm_customer_intelligence.png",
+      image: "/images/benefits/benefit_crm_customer_intelligence.webp",
       points: [
         "Unified customer timeline across all touchpoints",
         "Live order and invoice status visible in CRM",
@@ -199,7 +199,7 @@ export default function NetSuiteCRMPage() {
       title: "Accelerated Quote-to-Cash",
       description:
         "NetSuite CRM eliminates the friction between a won deal and a paid invoice — reps build quotes from live product catalogs, approvals happen in-system, and orders are created automatically without exporting to a separate billing tool.",
-      image: "/images/benefits/benefit_crm_quote_to_cash.png",
+      image: "/images/benefits/benefit_crm_quote_to_cash.webp",
       points: [
         "Quotes generated from live product and pricing data",
         "Multi-tier discount approval workflows built-in",
@@ -211,7 +211,7 @@ export default function NetSuiteCRMPage() {
       title: "Intelligent Sales Automation",
       description:
         "Eliminate the administrative burden that kills selling time — NetSuite CRM automates lead assignment, follow-up reminders, pipeline stage updates, and activity logging so reps spend more hours with prospects.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Automated lead routing by territory and score",
         "Follow-up task creation on deal inactivity",
@@ -223,7 +223,7 @@ export default function NetSuiteCRMPage() {
       title: "Marketing ROI Transparency",
       description:
         "Stop guessing which campaigns drive revenue — NetSuite CRM links every lead and opportunity back to the campaign that sourced it, giving marketing teams closed-loop attribution with no spreadsheet gymnastics.",
-      image: "/images/benefits/benefit_crm_marketing_roi.png",
+      image: "/images/benefits/benefit_crm_marketing_roi.webp",
       points: [
         "Campaign-to-opportunity attribution built-in",
         "Multi-touch influence tracking across channels",
@@ -235,7 +235,7 @@ export default function NetSuiteCRMPage() {
       title: "Service That Retains Customers",
       description:
         "Equip your support team with the full customer context they need to resolve cases faster — open orders, billing status, prior issues, and contract terms — so every interaction feels premium and builds loyalty.",
-      image: "/images/benefits/benefit_sc_marketing_personalization.png",
+      image: "/images/benefits/benefit_sc_marketing_personalization.webp",
       points: [
         "Case auto-routing by product, region, or priority",
         "SLA tracking with auto-escalation rules",
@@ -247,7 +247,7 @@ export default function NetSuiteCRMPage() {
       title: "Accurate Sales Forecasting",
       description:
         "Replace gut-feel pipeline reviews with data-driven forecasts — NetSuite CRM combines historical win rates, deal velocity, and stage-weighted probabilities to give leadership a reliable revenue outlook every week.",
-      image: "/images/benefits/benefit_gbm_visibility.png",
+      image: "/images/benefits/benefit_gbm_visibility.webp",
       points: [
         "Commit, best case, and pipeline forecast views",
         "Team and territory roll-up in real time",
@@ -451,7 +451,7 @@ export default function NetSuiteCRMPage() {
               className="lg:col-span-6 relative w-full aspect-[16/10.5] rounded-2xl overflow-hidden"
             >
               <Image
-                src="/images/Dashboard/CRM Dashbaord 2_11zon.jpg"
+                src="/images/Dashboard/CRM Dashbaord 2_11zon.webp"
                 alt="NetSuite CRM Solution Dashboard"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

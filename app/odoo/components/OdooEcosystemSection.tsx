@@ -33,7 +33,7 @@ export default function OdooEcosystemSection() {
             <div className="odoo-ring-inner absolute inset-[27%] rounded-full border-2 border-dashed border-purple-300/55" />
 
             <div className="absolute left-1/2 top-1/2 z-20 flex w-[94px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl border border-[#643b9f]/15 bg-white p-3 shadow-[0_16px_40px_-16px_rgba(100,59,159,0.5)] sm:w-[138px] sm:p-5">
-              <Image src="/images/logos/odoo-logo.png" alt="Odoo business applications" width={180} height={90} className="h-auto w-full object-contain" />
+              <Image src="/images/logos/odoo-logo.webp" alt="Odoo business applications" width={180} height={90} className="h-auto w-full object-contain" />
             </div>
 
             <div className="odoo-orbit-outer absolute inset-0 z-30">

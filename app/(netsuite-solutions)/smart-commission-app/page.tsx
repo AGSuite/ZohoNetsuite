@@ -33,27 +33,27 @@ export default function SmartCommissionPage() {
   ];
 
   const modules = [
-    { title: "Multi-Tier Plans", description: "Build unlimited commission plan types — flat, tiered, split, residual — for every sales role.", image: "/images/modules/sc_multi_tier_plans.png", color: "#1e3a8a", rgb: "30,58,138" },
+    { title: "Multi-Tier Plans", description: "Build unlimited commission plan types — flat, tiered, split, residual — for every sales role.", image: "/images/modules/sc_multi_tier_plans.webp", color: "#1e3a8a", rgb: "30,58,138" },
     { title: "Real-Time Calculations", description: "Commissions calculated instantly as sales close — no waiting for month-end batch runs.", image: "/images/modules/intelligent_automation.webp", color: "#065f46", rgb: "6,95,70" },
-    { title: "Quota Management", description: "Set, track, and report on individual and team quotas with live attainment dashboards.", image: "/images/modules/budgeting_planning_custom.png", color: "#7c2d12", rgb: "124,45,18" },
-    { title: "Manager Approvals", description: "Route commission statements for manager review and approval before payout processing.", image: "/images/modules/sc_manager_approvals.png", color: "#4c1d95", rgb: "76,29,149" },
-    { title: "Rep Self-Service", description: "Give every sales rep a personal portal to track their earnings, quota, and pipeline impact.", image: "/images/modules/sc_rep_self_service.png", color: "#0c4a6e", rgb: "12,74,110" },
+    { title: "Quota Management", description: "Set, track, and report on individual and team quotas with live attainment dashboards.", image: "/images/modules/budgeting_planning_custom.webp", color: "#7c2d12", rgb: "124,45,18" },
+    { title: "Manager Approvals", description: "Route commission statements for manager review and approval before payout processing.", image: "/images/modules/sc_manager_approvals.webp", color: "#4c1d95", rgb: "76,29,149" },
+    { title: "Rep Self-Service", description: "Give every sales rep a personal portal to track their earnings, quota, and pipeline impact.", image: "/images/modules/sc_rep_self_service.webp", color: "#0c4a6e", rgb: "12,74,110" },
     { title: "ERP Integration", description: "Commission data flows directly from NetSuite sales orders — no manual imports or exports.", image: "/images/modules/general_ledger_custom.webp", color: "#713f12", rgb: "113,63,18" },
-    { title: "Retroactive Adjustments", description: "Easily handle returns, contract amendments, and adjustments with full audit trail.", image: "/images/modules/revenue_recognition_custom.png", color: "#134e4a", rgb: "19,78,74" },
-    { title: "Analytics & Reporting", description: "Built-in dashboards show plan performance, payout trends, and top-earner rankings.", image: "/images/modules/financial_reporting_custom.png", color: "#831843", rgb: "131,24,67" },
-    { title: "Split Commissions", description: "Handle overlapping territories, team splits, and channel partner commissions automatically.", image: "/images/modules/sc_split_commissions.png", color: "#1e3a8a", rgb: "30,58,138" },
+    { title: "Retroactive Adjustments", description: "Easily handle returns, contract amendments, and adjustments with full audit trail.", image: "/images/modules/revenue_recognition_custom.webp", color: "#134e4a", rgb: "19,78,74" },
+    { title: "Analytics & Reporting", description: "Built-in dashboards show plan performance, payout trends, and top-earner rankings.", image: "/images/modules/financial_reporting_custom.webp", color: "#831843", rgb: "131,24,67" },
+    { title: "Split Commissions", description: "Handle overlapping territories, team splits, and channel partner commissions automatically.", image: "/images/modules/sc_split_commissions.webp", color: "#1e3a8a", rgb: "30,58,138" },
     { title: "Clawbacks & Holds", description: "Automatically claw back commissions on cancelled deals or non-payments based on your rules.", image: "/images/modules/audit_reports.webp", color: "#064e3b", rgb: "6,78,59" },
-    { title: "Multi-Currency", description: "Pay reps in their local currency with automatic exchange rate application at the payout date.", image: "/images/modules/gbm_multi_currency.png", color: "#78350f", rgb: "120,53,15" },
-    { title: "Payroll Export", description: "One-click export of finalized commission amounts to your payroll or HR system of choice.", image: "/images/modules/gbm_payroll_integration.png", color: "#3b0764", rgb: "59,7,100" },
+    { title: "Multi-Currency", description: "Pay reps in their local currency with automatic exchange rate application at the payout date.", image: "/images/modules/gbm_multi_currency.webp", color: "#78350f", rgb: "120,53,15" },
+    { title: "Payroll Export", description: "One-click export of finalized commission amounts to your payroll or HR system of choice.", image: "/images/modules/gbm_payroll_integration.webp", color: "#3b0764", rgb: "59,7,100" },
   ];
 
   const benefits = [
-    { title: "Eliminate Spreadsheet Chaos", description: "Replace error-prone commission spreadsheets with an automated engine that calculates every rep's pay exactly right every time — no manual formulas, no version confusion.", image: "/images/benefits/sc_benefit_spreadsheet_chaos.png", points: ["Auto-calculation on deal close", "No manual spreadsheet updates", "Version-controlled plan changes", "Full audit history on every payout"] },
-    { title: "Motivate with Transparency", description: "When reps can see their earnings in real time, they stay focused on the right activities. Smart Commission gives every rep a live dashboard showing quota attainment and projected pay.", image: "/images/benefits/sc_benefit_rep_transparency.png", points: ["Live earnings dashboard for reps", "Quota attainment progress bar", "Projected earnings from pipeline", "Mobile-accessible self-service portal"] },
-    { title: "Handle Complex Plans", description: "From tiered accelerators and SPIFFs to channel splits and residual payments — SmartCommission handles plan structures that would take days to calculate manually.", image: "/images/benefits/sc_benefit_complex_plans.png", points: ["Unlimited plan types and tiers", "Accelerators at quota thresholds", "SPIFF and overlay programs", "Channel and partner commissions"] },
-    { title: "Automated Approvals", description: "Route commission statements through a structured approval workflow — manager review, finance sign-off, and rep acknowledgement — all tracked with full audit trail.", image: "/images/benefits/sc_benefit_automated_approvals.png", points: ["Multi-level approval routing", "Exception flagging and alerts", "Rep electronic acknowledgement", "Complete audit log for compliance"] },
-    { title: "Native NetSuite Integration", description: "Because SmartCommission runs inside NetSuite, it reads directly from your closed deals, invoices, and payment data — no integration middleware, no data lag.", image: "/images/benefits/sc_benefit_netsuite_integration.png", points: ["Reads from NetSuite transactions live", "No sync delays or export needed", "Works with all NetSuite item types", "Supports custom NetSuite fields"] },
-    { title: "Finance Control & Accruals", description: "Finance teams gain full control over commission accruals, expense recognition, and payout scheduling — integrated directly with NetSuite's general ledger.", image: "/images/benefits/sc_benefit_finance_accruals.png", points: ["Auto commission expense accruals", "Payout scheduling and batching", "GL journal entry automation", "Period-close acceleration"] },
+    { title: "Eliminate Spreadsheet Chaos", description: "Replace error-prone commission spreadsheets with an automated engine that calculates every rep's pay exactly right every time — no manual formulas, no version confusion.", image: "/images/benefits/sc_benefit_spreadsheet_chaos.webp", points: ["Auto-calculation on deal close", "No manual spreadsheet updates", "Version-controlled plan changes", "Full audit history on every payout"] },
+    { title: "Motivate with Transparency", description: "When reps can see their earnings in real time, they stay focused on the right activities. Smart Commission gives every rep a live dashboard showing quota attainment and projected pay.", image: "/images/benefits/sc_benefit_rep_transparency.webp", points: ["Live earnings dashboard for reps", "Quota attainment progress bar", "Projected earnings from pipeline", "Mobile-accessible self-service portal"] },
+    { title: "Handle Complex Plans", description: "From tiered accelerators and SPIFFs to channel splits and residual payments — SmartCommission handles plan structures that would take days to calculate manually.", image: "/images/benefits/sc_benefit_complex_plans.webp", points: ["Unlimited plan types and tiers", "Accelerators at quota thresholds", "SPIFF and overlay programs", "Channel and partner commissions"] },
+    { title: "Automated Approvals", description: "Route commission statements through a structured approval workflow — manager review, finance sign-off, and rep acknowledgement — all tracked with full audit trail.", image: "/images/benefits/sc_benefit_automated_approvals.webp", points: ["Multi-level approval routing", "Exception flagging and alerts", "Rep electronic acknowledgement", "Complete audit log for compliance"] },
+    { title: "Native NetSuite Integration", description: "Because SmartCommission runs inside NetSuite, it reads directly from your closed deals, invoices, and payment data — no integration middleware, no data lag.", image: "/images/benefits/sc_benefit_netsuite_integration.webp", points: ["Reads from NetSuite transactions live", "No sync delays or export needed", "Works with all NetSuite item types", "Supports custom NetSuite fields"] },
+    { title: "Finance Control & Accruals", description: "Finance teams gain full control over commission accruals, expense recognition, and payout scheduling — integrated directly with NetSuite's general ledger.", image: "/images/benefits/sc_benefit_finance_accruals.webp", points: ["Auto commission expense accruals", "Payout scheduling and batching", "GL journal entry automation", "Period-close acceleration"] },
   ];
 
   return (
@@ -91,7 +91,7 @@ export default function SmartCommissionPage() {
             <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 1.0, delay: 0.4 }} className="relative hidden lg:flex items-center justify-center" style={{ minHeight: 460 }}>
               <div className="relative w-[88%] ml-auto">
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/people/netsuite_white_dashboard_people.png" alt="Smart Commission Dashboard" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
+                  <Image src="/images/people/netsuite_white_dashboard_people.webp" alt="Smart Commission Dashboard" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.6 }}
                     className="absolute bottom-4 left-4 right-4 bg-white rounded-xl px-4 py-3.5 shadow-xl flex items-center gap-3">
@@ -163,7 +163,7 @@ export default function SmartCommissionPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/smart commision dashboard.jpg"
+                    src="/images/Dashboard/smart commision dashboard.webp"
                     alt="NetSuite Smart Commission Solution Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

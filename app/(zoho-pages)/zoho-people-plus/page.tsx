@@ -131,7 +131,7 @@ export default function ZohoPeoplePlusPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_people_plus_hero.png"
+      heroImage="/images/people/zoho_people_plus_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-people.webp"
       heroCard1={{
         title: "Unified Suite",

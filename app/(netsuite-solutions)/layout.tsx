@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/netsuite`,
     images: [
       {
-        url: `${SITE_URL}/images/og/og-netsuite.jpg`,
+        url: `${SITE_URL}/images/og/og-netsuite.webp`,
         width: 1200,
         height: 630,
         alt: "NetSuite Solutions by AGSuite",
-        type: "image/jpeg",
+        type: "image/webp",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     site: "@AGSuiteTech",
-    images: [{ url: `${SITE_URL}/images/og/og-netsuite.jpg`, alt: "NetSuite Solutions" }],
+    images: [{ url: `${SITE_URL}/images/og/og-netsuite.webp`, alt: "NetSuite Solutions" }],
   },
 };
 

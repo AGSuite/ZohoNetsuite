@@ -2,7 +2,7 @@ const sharp = require('sharp');
 const fs = require('fs');
 
 async function createOdooOfficeWall() {
-  const { data, info } = await sharp('public/images/aboutus/netsuite_partner_office_wall.jpg')
+  const { data, info } = await sharp('public/images/aboutus/netsuite_partner_office_wall.webp')
     .raw()
     .toBuffer({ resolveWithObject: true });
   
@@ -132,9 +132,9 @@ async function createOdooOfficeWall() {
   await sharp(cleanBuffer, { raw: { width, height, channels: 3 } })
     .composite([{ input: Buffer.from(overlaySvg), top: 0, left: 0 }])
     .jpeg({ quality: 96 })
-    .toFile('public/images/aboutus/odoo_partner_office_wall.jpg');
+    .toFile('public/images/aboutus/odoo_partner_office_wall.webp');
 
-  console.log('Successfully regenerated public/images/aboutus/odoo_partner_office_wall.jpg without official partner text');
+  console.log('Successfully regenerated public/images/aboutus/odoo_partner_office_wall.webp without official partner text');
 }
 
 createOdooOfficeWall().catch(console.error);

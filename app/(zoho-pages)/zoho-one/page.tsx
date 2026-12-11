@@ -42,7 +42,7 @@ export default function ZohoOnePage() {
     {
       title: "Complete Finance",
       description: "Manage accounting, inventory, and expenses in one place while staying compliant.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#a05a18",
       rgb: "145,75,18",
     },
@@ -56,7 +56,7 @@ export default function ZohoOnePage() {
     {
       title: "Marketing Suite",
       description: "Engage with customers across all channels with integrated multi-channel marketing tools.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -91,7 +91,7 @@ export default function ZohoOnePage() {
     {
       title: "Security & Admin",
       description: "Manage users, control access, and ensure compliance from a single administrative console.",
-      image: "/images/zoho-mail-modules/secure-email.png",
+      image: "/images/zoho-mail-modules/secure-email.webp",
       color: "#0f4e8a",
       rgb: "12,68,130",
     },
@@ -122,7 +122,7 @@ export default function ZohoOnePage() {
     {
       title: "One Platform for All",
       description: "Eliminate silos and messy integrations. Zoho One provides over 50+ integrated apps to run your entire operation.",
-      image: "/images/people/zoho_one_benefit_1_v2.png",
+      image: "/images/people/zoho_one_benefit_1_v2-from-png.webp",
       points: [
         "Unprecedent data sharing across departments",
         "Single sign-on for all business applications",
@@ -133,7 +133,7 @@ export default function ZohoOnePage() {
     {
       title: "Unbeatable Value",
       description: "Get the features of 50+ enterprise-grade apps for a fraction of the cost of individual subscriptions.",
-      image: "/images/people/zoho_one_benefit_2.jpg",
+      image: "/images/people/zoho_one_benefit_2.webp",
       points: [
         "Simplify billing with one single subscription",
         "Reduce operational costs by over 40%",
@@ -144,7 +144,7 @@ export default function ZohoOnePage() {
     {
       title: "Smarter Business with AI",
       description: "Leverage Zia, the AI that spans your entire business. Get insights and find data instantly with cross-platform search.",
-      image: "/images/people/zoho_one_benefit_3.jpg",
+      image: "/images/people/zoho_one_benefit_3.webp",
       points: [
         "Predictive analytics for sales and finance",
         "Cross-app search to find any record instantly",
@@ -155,7 +155,7 @@ export default function ZohoOnePage() {
     {
       title: "Security by Design",
       description: "Ensure your data is protected with enterprise-grade security and compliance features out of the box.",
-      image: "/images/people/zoho_analytics_benefit_security.png",
+      image: "/images/people/zoho_analytics_benefit_security.webp",
       points: [
         "Centralized user management and access",
         "GDPR, SOC2, and ISO 27001 compliant",
@@ -179,7 +179,7 @@ export default function ZohoOnePage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/people/zoho_one_hero.jpg"
+      heroImage="/images/people/zoho_one_hero.webp"
       whatIsImage="/images/zoho-dashboards/zoho-one.webp"
       heroCard1={{
         title: "50+ Integrated Apps",

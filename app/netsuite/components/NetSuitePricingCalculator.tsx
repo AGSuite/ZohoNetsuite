@@ -311,7 +311,7 @@ const NetSuitePricingCalculator = () => {
                         />
                         <div className="w-px h-4 bg-white/40" />
                         <Image
-                            src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.png"
+                            src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp"
                             alt="NetSuite Partner"
                             width={110}
                             height={36}

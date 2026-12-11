@@ -38,7 +38,7 @@ export default function ZohoSocialPage() {
     {
       title: "Content Publishing",
       description: "Schedule your posts for when your audience is most active and manage all your social channels from one clean dashboard.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -52,14 +52,14 @@ export default function ZohoSocialPage() {
     {
       title: "Engage with Followers",
       description: "Never miss a comment or direct message with a unified inbox for all your social media interactions.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#4a3a8a",
       rgb: "65,45,130",
     },
     {
       title: "Advanced Analytics",
       description: "Measure your performance, identify best-performing content, and generate professional reports for your team.",
-      image: "/images/modules/gbm_global_reporting.png",
+      image: "/images/modules/gbm_global_reporting.webp",
       color: "#1a6080",
       rgb: "20,88,115",
     },
@@ -73,7 +73,7 @@ export default function ZohoSocialPage() {
     {
       title: "Customized Reports",
       description: "Create and schedule tailor-made reports for clients or management with deep metrics on engagement and growth.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
@@ -108,7 +108,7 @@ export default function ZohoSocialPage() {
     {
       title: "Smart Scheduling",
       description: "Leverage AI to predict the best times to post based on your audience's unique activity patterns.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -125,7 +125,7 @@ export default function ZohoSocialPage() {
     {
       title: "Complete Social Command",
       description: "Zoho Social brings all your social media activities into one platform, from planning to engagement and analytics.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Single dashboard for all social networks",
         "Unified inbox for community management",
@@ -136,7 +136,7 @@ export default function ZohoSocialPage() {
     {
       title: "Data-Driven Strategy",
       description: "Stop guessing. Use powerful social analytics to identify what resonates with your audience and drive better engagement.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: [
         "In-depth post performance metrics",
         "Audience growth and demographic data",
@@ -147,7 +147,7 @@ export default function ZohoSocialPage() {
     {
       title: "Seamless Team Collaboration",
       description: "Empower your marketing team to work together on social media. Manage approvals and discussions in one place.",
-      image: "/images/benefits/benefit_crm_marketing_roi.png",
+      image: "/images/benefits/benefit_crm_marketing_roi.webp",
       points: [
         "Approval workflows for social content",
         "Shared calendars for better alignment",
@@ -158,7 +158,7 @@ export default function ZohoSocialPage() {
     {
       title: "Convert Social into Sales",
       description: "Build a bridge between social media and your bottom line. Identify potential leads and nurture them directly in your CRM.",
-      image: "/images/benefits/benefit_crm_sales_automation.png",
+      image: "/images/benefits/benefit_crm_sales_automation.webp",
       points: [
         "Lead identification from social interactions",
         "Direct sync with Zoho CRM workflows",
@@ -182,8 +182,8 @@ export default function ZohoSocialPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/zoho-dashboards/zoho-social-dashboard.png"
-      whatIsImage="/images/zoho-dashboards/zoho-social-dashboard.png"
+      heroImage="/images/zoho-dashboards/zoho-social-dashboard.webp"
+      whatIsImage="/images/zoho-dashboards/zoho-social-dashboard.webp"
       heroCard1={{
         title: "All Networks Unified",
         subtitle: "One calendar for FB, IG, LI, and TW.",

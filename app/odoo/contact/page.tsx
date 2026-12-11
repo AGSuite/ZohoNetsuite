@@ -95,7 +95,7 @@ export default function OdooContactPage() {
 
                 <div className="relative mb-7 h-16 w-56">
                   <Image
-                    src="/images/logos/odoo-logo.png"
+                    src="/images/logos/odoo-logo.webp"
                     alt="Odoo business management software"
                     fill
                     priority

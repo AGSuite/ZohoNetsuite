@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "AGSuite Technologies offers Zoho Training Services to build expert skills, improve productivity, streamline workflows, and maximize your Zoho investment.",
   path: "/zoho/training-services",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoTrainingServicesLayout({

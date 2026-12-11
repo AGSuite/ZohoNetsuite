@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
     "Upskill your team with expert-led Zoho Training Services from AGSuite Technologies. Practical hands-on training for Zoho CRM, Books, Creator, and more.",
   path: "/zoho-training-services",
   canonicalUrl: "https://www.agsuitetech.com/zoho-training-services",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoTrainingLayout({

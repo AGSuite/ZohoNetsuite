@@ -40,17 +40,17 @@ export default function SmartCommissionClient() {
   ];
 
   const benefits = [
-    { title: "Real-time Visibility", description: "Give sales reps instant visibility into their estimated commissions as soon as an order is created.", image: "/images/benefits/benefit_financial_visibility.png" },
-    { title: "Complex Plan Engine", description: "Easily manage multi-tiered rates, accelerators, and quota-based overrides without spreadsheets.", image: "/images/benefits/benefit_gbm_processes.png" },
-    { title: "Automated Clawbacks", description: "Automatically handle commission reversals for returned orders or credit memos, ensuring zero overpayments.", image: "/images/benefits/benefit_crm_quote_to_cash.png" },
-    { title: "Performance Motivation", description: "Gamify sales with interactive dashboards that show progress toward the next commission tier.", image: "/images/benefits/benefit_scalable_growth.png" }
+    { title: "Real-time Visibility", description: "Give sales reps instant visibility into their estimated commissions as soon as an order is created.", image: "/images/benefits/benefit_financial_visibility.webp" },
+    { title: "Complex Plan Engine", description: "Easily manage multi-tiered rates, accelerators, and quota-based overrides without spreadsheets.", image: "/images/benefits/benefit_gbm_processes.webp" },
+    { title: "Automated Clawbacks", description: "Automatically handle commission reversals for returned orders or credit memos, ensuring zero overpayments.", image: "/images/benefits/benefit_crm_quote_to_cash.webp" },
+    { title: "Performance Motivation", description: "Gamify sales with interactive dashboards that show progress toward the next commission tier.", image: "/images/benefits/benefit_scalable_growth.webp" }
   ];
 
   const challenges = [
-    { title: "Spreadsheet Hell", description: "Manually calculating commissions in Excel is error-prone and takes days of work every month.", image: "/images/benefits/benefit_cost_efficiency.png" },
-    { title: "Shadow Accounting", description: "Sales reps waste time tracking their own commissions because they don't trust the official numbers.", image: "/images/benefits/benefit_gbm_visibility.png" },
-    { title: "Delayed Payouts", description: "Slow manual processing leads to frustrated reps and decreased motivation.", image: "/images/benefits/benefit_automated_close.png" },
-    { title: "Dispute Friction", description: "Lack of transparency leads to endless disputes between sales, finance, and management.", image: "/images/benefits/benefit_crm_marketing_roi.png" }
+    { title: "Spreadsheet Hell", description: "Manually calculating commissions in Excel is error-prone and takes days of work every month.", image: "/images/benefits/benefit_cost_efficiency.webp" },
+    { title: "Shadow Accounting", description: "Sales reps waste time tracking their own commissions because they don't trust the official numbers.", image: "/images/benefits/benefit_gbm_visibility.webp" },
+    { title: "Delayed Payouts", description: "Slow manual processing leads to frustrated reps and decreased motivation.", image: "/images/benefits/benefit_automated_close.webp" },
+    { title: "Dispute Friction", description: "Lack of transparency leads to endless disputes between sales, finance, and management.", image: "/images/benefits/benefit_crm_marketing_roi.webp" }
   ];
 
   const commissionFeatures = [
@@ -92,7 +92,7 @@ export default function SmartCommissionClient() {
       <section className="relative min-h-screen overflow-hidden flex flex-col">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/people/netsuite_white_dashboard_people.png"
+            src="/images/people/netsuite_white_dashboard_people.webp"
             alt="NetSuite Smart Commission Dashboard"
             fill
             priority

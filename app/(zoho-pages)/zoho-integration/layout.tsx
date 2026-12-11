@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
     "AGSuite Technologies offers Zoho Integration Services to connect business applications, automate workflows, streamline operations, and boost productivity.",
   path: "/zoho-integration",
   canonicalUrl: "https://www.agsuitetech.com/zoho-integration",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoIntegrationLayout({

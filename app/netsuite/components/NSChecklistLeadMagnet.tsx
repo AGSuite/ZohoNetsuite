@@ -346,7 +346,7 @@ export default function NSChecklistLeadMagnet({ hideBackground = false }: { hide
               className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 w-full h-full flex min-h-[350px] lg:min-h-full"
             >
               <Image
-                src="/images/Background/netsuite_checklist.png"
+                src="/images/Background/netsuite_checklist.webp"
                 alt="NetSuite Implementation Checklist"
                 fill
                 className="w-full h-full object-cover select-none"

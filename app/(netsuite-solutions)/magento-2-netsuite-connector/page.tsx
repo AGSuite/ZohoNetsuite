@@ -39,17 +39,17 @@ export default function MagentoConnectorPage() {
     { title: "Price List Sync", description: "Sync complex NetSuite price levels and customer group pricing directly to Adobe Commerce.", image: "/images/modules/financial_management.webp", color: "#0c4a6e", rgb: "12,74,110" },
     { title: "Tier Pricing", description: "Support for volume-based pricing structures defined in NetSuite and synced to catalog rules.", image: "/images/modules/cost_efficiency.webp", color: "#713f12", rgb: "113,63,18" },
     { title: "Product Catalog Sync", description: "Manage thousands of SKUs and product variants from NetSuite and publish to Adobe Commerce.", image: "/images/modules/ecommerce.webp", color: "#134e4a", rgb: "19,78,74" },
-    { title: "Multi-Source Inventory", description: "Full support for Adobe Commerce MSI and NetSuite Multi-Location Inventory per warehouse.", image: "/images/modules/supply_chain.png", color: "#831843", rgb: "131,24,67" },
-    { title: "B2B Company Accounts", description: "Sync company accounts, credit limits, and purchase order workflows for B2B buyers.", image: "/images/modules/sc_rep_self_service.png", color: "#1e3a8a", rgb: "30,58,138" },
+    { title: "Multi-Source Inventory", description: "Full support for Adobe Commerce MSI and NetSuite Multi-Location Inventory per warehouse.", image: "/images/modules/supply_chain.webp", color: "#831843", rgb: "131,24,67" },
+    { title: "B2B Company Accounts", description: "Sync company accounts, credit limits, and purchase order workflows for B2B buyers.", image: "/images/modules/sc_rep_self_service.webp", color: "#1e3a8a", rgb: "30,58,138" },
     { title: "Omnichannel Returns", description: "Manage returns and refunds seamlessly across online and offline channels from NetSuite.", image: "/images/modules/benefit_operations.webp", color: "#064e3b", rgb: "6,78,59" },
     { title: "Configurable Products", description: "Handle simple, configurable, bundled, and grouped products with full variant relationship sync.", image: "/images/modules/sc_mobile_commerce.webp", color: "#78350f", rgb: "120,53,15" },
-    { title: "Tax Compliance", description: "Accurate tax calculation and reporting for domestic and global Adobe Commerce sales.", image: "/images/modules/tax_management_custom.png", color: "#3b0764", rgb: "59,7,100" },
+    { title: "Tax Compliance", description: "Accurate tax calculation and reporting for domestic and global Adobe Commerce sales.", image: "/images/modules/tax_management_custom.webp", color: "#3b0764", rgb: "59,7,100" },
   ];
 
   const benefits = [
     { title: "B2B & B2C in One Integration", description: "Adobe Commerce is used for both B2B and B2C commerce — and our connector handles both models in a single integration, with different logic for each order type, customer group, and pricing rule.", image: "/images/modules/unified_platform.webp", points: ["Corporate account and PO sync", "Customer group pricing support", "Shared catalog integration", "B2B credit limit enforcement"] },
     { title: "Complex Catalog Without Limits", description: "Manage thousands of SKUs, product variants, configurable products, bundles, and grouped items from NetSuite — then publish to Adobe Commerce automatically with no manual catalogue management.", image: "/images/modules/ecommerce.webp", points: ["All Adobe Commerce product types", "Variant and option sync", "Bundle and grouped product support", "Attribute set mapping"] },
-    { title: "Multi-Source Inventory Precision", description: "Our connector fully supports Adobe Commerce Multi-Source Inventory alongside NetSuite Multi-Location Inventory — giving you accurate per-warehouse stock visibility across both platforms.", image: "/images/modules/supply_chain.png", points: ["Per-location inventory accuracy", "Source-stock mapping", "Real-time reservation updates", "Low-stock alerting"] },
+    { title: "Multi-Source Inventory Precision", description: "Our connector fully supports Adobe Commerce Multi-Source Inventory alongside NetSuite Multi-Location Inventory — giving you accurate per-warehouse stock visibility across both platforms.", image: "/images/modules/supply_chain.webp", points: ["Per-location inventory accuracy", "Source-stock mapping", "Real-time reservation updates", "Low-stock alerting"] },
     { title: "Tier & Volume Pricing", description: "Sync NetSuite's complex tier and volume pricing structures directly to Adobe Commerce shared catalogs and customer group price rules — eliminating manual price management entirely.", image: "/images/modules/financial_management.webp", points: ["Tier price sync by quantity", "Customer group price rules", "Shared catalog support", "Currency-specific pricing"] },
     { title: "Real-Time Order Processing", description: "High-volume Adobe Commerce stores need fast order processing. Our connector ensures every order reaches NetSuite within minutes — not hours — enabling immediate warehouse action and faster shipping.", image: "/images/modules/real_time_visibility.webp", points: ["Sub-5-minute order delivery", "High-volume API optimized", "Retry and error handling", "Custom business logic support"] },
     { title: "Tax & Global Compliance", description: "Whether you sell nationally or globally, our connector ensures tax codes, rates, and calculation logic are correctly applied to every Adobe Commerce order as it enters NetSuite.", image: "/images/modules/benefit_compliance.webp", points: ["Tax code mapping by region", "VAT and GST support", "Tax-exempt customer handling", "Compliance audit trails"] },
@@ -85,7 +85,7 @@ export default function MagentoConnectorPage() {
             <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 1.0, delay: 0.4 }} className="relative hidden lg:flex items-center justify-center" style={{ minHeight: 460 }}>
               <div className="relative w-[88%] ml-auto">
                 <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/50" style={{ height: 390 }}>
-                  <Image src="/images/hero/netsuite_office_dashboard.png" alt="Magento Connector" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
+                  <Image src="/images/hero/netsuite_office_dashboard.webp" alt="Magento Connector" fill className="object-cover object-center" priority sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 }} className="absolute bottom-4 left-4 right-4 bg-white rounded-xl px-4 py-3.5 shadow-xl flex items-center gap-3">
                     <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style={{ background: 'linear-gradient(135deg,#1e3a8a,#2563eb)' }}><Layers className="w-5 h-5 text-white" /></div>
@@ -141,7 +141,7 @@ export default function MagentoConnectorPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-indigo-900/10 border-4 border-indigo-100">
                   <Image
-                    src="/images/Dashboard/Magento Connector Dashboard.jpg"
+                    src="/images/Dashboard/Magento Connector Dashboard.webp"
                     alt="Magento Connector"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"

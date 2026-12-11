@@ -49,14 +49,14 @@ export default function PlanningPage() {
     {
       title: "Budgeting and Forecasting",
       description: "Automate tedious companywide and departmental budgeting processes. Prebuilt workflows that leverage best practices make it easy to closely track the progress of tasks, such as reviews and approvals.",
-      image: "/images/modules/budgeting_planning_custom.png",
+      image: "/images/modules/budgeting_planning_custom.webp",
       color: "#0f6e8a",
       rgb: "15,110,138"
     },
     {
       title: "Scenario Planning and Modeling",
       description: "Perform scenario modeling and multidimensional planning with any number of dimensions, such as location, product, customer or expense. Easily model complex calculations.",
-      image: "/images/netsuiteimages/ns_scaling_dash.png",
+      image: "/images/netsuiteimages/ns_scaling_dash.webp",
       color: "#3b5299",
       rgb: "59,82,153"
     },
@@ -70,14 +70,14 @@ export default function PlanningPage() {
     {
       title: "Revenue Planning",
       description: "Align revenue forecasts and sales plans with corporate objectives. Create driver-based revenue and sales forecasts for all business units in collaboration with teams.",
-      image: "/images/modules/revenue_recognition_custom.png",
+      image: "/images/modules/revenue_recognition_custom.webp",
       color: "#7b3a8a",
       rgb: "123,58,138"
     },
     {
       title: "Operational Expense",
       description: "Enable flexible driver-based planning to connect your operational assumptions to financial outcomes. Support a hierarchical planning process encompassing finance and business lines.",
-      image: "/images/modules/expense_management_custom.png",
+      image: "/images/modules/expense_management_custom.webp",
       color: "#a05a18",
       rgb: "160,90,24"
     },
@@ -91,21 +91,21 @@ export default function PlanningPage() {
     {
       title: "Trended Financial Statements",
       description: "Fully integrated GAAP-compliant statements mean income, balance sheet and cash flow statements are connected with seamless actual-to-budget trending.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#1a6080",
       rgb: "26,96,128"
     },
     {
       title: "Data Synchronization",
       description: "Prebuilt data synchronization with NetSuite ERP ensures data accuracy. Up-to-date financial and operational data are automatically reflected in your plans.",
-      image: "/images/netsuiteimages/ns_integration_services.png",
+      image: "/images/netsuiteimages/ns_integration_services.webp",
       color: "#6a2575",
       rgb: "106,37,117"
     },
     {
       title: "Dashboards",
       description: "Easily create dashboards in minutes that display budget and actuals data. Secure, collaborative, process-driven approach makes defining and authoring reports effortless.",
-      image: "/images/netsuiteimages/ns_visibility_dash.png",
+      image: "/images/netsuiteimages/ns_visibility_dash.webp",
       color: "#154e8a",
       rgb: "21,78,138"
     },
@@ -122,31 +122,31 @@ export default function PlanningPage() {
     {
       title: "Reduced Planning Cycle Times",
       description: "Templates and workflows make it easy to gather inputs and assumptions.",
-      image: "/images/benefits/benefit_gbm_processes.png",
+      image: "/images/benefits/benefit_gbm_processes.webp",
       points: ["Gather inputs easily", "Automated assumptions", "Streamlined templates", "Faster cycles"]
     },
     {
       title: "Accurate Information",
       description: "Pre-built synchronization with NetSuite ERP ensures real-time, accurate financial and operational data is used.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: ["Real-time synchronization", "ERP data integration", "Eliminated discrepancies", "Reliable datasets"]
     },
     {
       title: "Align the Organization",
       description: "All stakeholders are connected in a single environment, eliminating emails and spreadsheets.",
-      image: "/images/benefits/benefit_sc_b2b_b2c.png",
+      image: "/images/benefits/benefit_sc_b2b_b2c.webp",
       points: ["Unified environment", "No disconnected spreadsheets", "Seamless collaboration", "Org-wide visibility"]
     },
     {
       title: "Increased Transparency",
       description: "Everyone is entering data consistently and using the same processes, so all changes are tracked.",
-      image: "/images/benefits/benefit_compliance_security.png",
+      image: "/images/benefits/benefit_compliance_security.webp",
       points: ["Consistent data entry", "Unified processes", "Tracked changes", "Audit readiness"]
     },
     {
       title: "Improved Forecast Accuracy",
       description: "Regularly compare and analyze actual versus projected results to refine forecasts.",
-      image: "/images/benefits/benefit_financial_visibility.png",
+      image: "/images/benefits/benefit_financial_visibility.webp",
       points: ["Refined forecasting", "Variance analysis", "Actual vs Projected", "Data-driven decisions"]
     },
   ];
@@ -264,7 +264,7 @@ export default function PlanningPage() {
               <div className="relative w-full h-full p-4 lg:p-6">
                 <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl shadow-teal-900/10 border-4 border-teal-100">
                   <Image
-                    src="/images/Dashboard/planing and budgeting 2 dashboard.jpg"
+                    src="/images/Dashboard/planing and budgeting 2 dashboard.webp"
                     alt="NetSuite Planning and Budgeting Solution Dashboard"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -352,7 +352,7 @@ export default function PlanningPage() {
             {
               title: "Visibility",
               desc: "Data is entered in one centralized place, creating a single, agreed-upon version of information. Any changes made to numbers in the system are automatically reflected in reports and dashboards.",
-              image: "/images/Dashboard/business intelligence 2.jpg",
+              image: "/images/Dashboard/business intelligence 2.webp",
               icon: Eye,
               color: "emerald"
             },
@@ -522,7 +522,7 @@ export default function PlanningPage() {
               {
                 title: "Poor Decisions",
                 desc: "Quickly compare budget with actuals to deliver insights more quickly and enable better decision-making.",
-                image: "/images/Dashboard/analytic wharehouse 2.jpg",
+                image: "/images/Dashboard/analytic wharehouse 2.webp",
                 icon: Search,
                 color: "emerald"
               },

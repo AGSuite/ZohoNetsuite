@@ -34,7 +34,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Omnichannel Journeys",
       description: "Create complex, automated customer journeys across email, SMS, and advertising channels in a single visual builder.",
-      image: "/images/modules/marketing_automation.png",
+      image: "/images/modules/marketing_automation.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -62,21 +62,21 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Campaign Attribution",
       description: "Understand which marketing activities are actually driving revenue with deep-dive attribution reports.",
-      image: "/images/modules/financial_reporting_custom.png",
+      image: "/images/modules/financial_reporting_custom.webp",
       color: "#6a2575",
       rgb: "95,30,105",
     },
     {
       title: "Content Marketing",
       description: "Manage your blog, content collateral, and promotional distributions from a centralized marketing hub.",
-      image: "/images/modules/sc_marketing_engine.png",
+      image: "/images/modules/sc_marketing_engine.webp",
       color: "#154e8a",
       rgb: "18,68,130",
     },
     {
       title: "Personalization Engine",
       description: "Deliver highly tailored content to each subscriber based on their preferences, behavior, and lifecycle stage.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#1a6545",
       rgb: "20,95,60",
     },
@@ -97,7 +97,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Advanced Reporting",
       description: "Gain 360-degree visibility into your marketing performance with detailed dashboards and ROI tracking.",
-      image: "/images/modules/gbm_global_reporting.png",
+      image: "/images/modules/gbm_global_reporting.webp",
       color: "#523a8a",
       rgb: "75,48,130",
     },
@@ -121,7 +121,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Unified Marketing Command",
       description: "Consolidate your entire marketing stack into one platform. Stop jumping between tools and get a single view of your customer.",
-      image: "/images/benefits/benefit_unified_platform.png",
+      image: "/images/benefits/benefit_unified_platform.webp",
       points: [
         "Consolidated data across channels",
         "Unified team collaboration",
@@ -132,7 +132,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Intelligent Customer Journeys",
       description: "Guide your leads through the funnel with automated paths that adapt to their real-time behavior and needs.",
-      image: "/images/benefits/benefit_intelligent_automation.png",
+      image: "/images/benefits/benefit_intelligent_automation.webp",
       points: [
         "Visual drag-and-drop journey builder",
         "Behavior-triggered automations",
@@ -143,7 +143,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Precision Lead Nurturing",
       description: "Nurture every single lead according to its value and stage. Never let a qualified opportunity slip through the cracks.",
-      image: "/images/benefits/benefit_crm_customer_intelligence.png",
+      image: "/images/benefits/benefit_crm_customer_intelligence.webp",
       points: [
         "Advanced multi-criteria lead scoring",
         "Automated sales hand-off flows",
@@ -154,7 +154,7 @@ export default function ZohoMarketingAutomationPage() {
     {
       title: "Closed-Loop ROI Attribution",
       description: "Know exactly which marketing dollar is driving revenue. Connect your marketing spend directly to won deals in CRM.",
-      image: "/images/benefits/benefit_crm_marketing_roi.png",
+      image: "/images/benefits/benefit_crm_marketing_roi.webp",
       points: [
         "Multi-touch attribution models",
         "Real-time ROI dashboarding",
@@ -179,8 +179,8 @@ export default function ZohoMarketingAutomationPage() {
       stats={stats}
       modules={modules}
       benefits={benefits}
-      heroImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.png"
-      whatIsImage="/images/zoho-dashboards/zoho-marketing-automation-ai.png"
+      heroImage="/images/zoho-dashboards/zoho-marketing-plus-dashboard.webp"
+      whatIsImage="/images/zoho-dashboards/zoho-marketing-automation-ai.webp"
       heroCard1={{
         title: "Omnichannel Power",
         subtitle: "Unify every marketing touchpoint.",

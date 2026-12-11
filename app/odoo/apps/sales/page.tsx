@@ -94,7 +94,7 @@ const benefits = [
     title: "Sales insight that supports growth",
     description: "Understand what customers buy, which products perform, and where commercial processes need attention.",
     points: ["Live sales analysis", "Product performance", "Customer trends", "Team-level reporting"],
-    image: "/images/people/people_using_odoo.jpg",
+    image: "/images/people/people_using_odoo.webp",
   },
 ];
 

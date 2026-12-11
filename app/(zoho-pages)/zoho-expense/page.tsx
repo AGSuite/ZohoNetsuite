@@ -110,7 +110,7 @@ export default function ZohoExpensePage() {
     {
       title: "Vendor Management",
       description: "Centralize your vendor data and payments for regular office expenses and third-party services in one portal.",
-      image: "/images/modules/sc_rep_self_service.png",
+      image: "/images/modules/sc_rep_self_service.webp",
       color: "#1a7a55",
       rgb: "18,108,72",
     },
@@ -127,7 +127,7 @@ export default function ZohoExpensePage() {
     {
       title: "Absolute Control Over Spend",
       description: "Zoho Expense is your first line of defense against overspending. Gain total visibility and control over every cent spent by your team.",
-      image: "/images/people/zoho_expense_benefit_control.png",
+      image: "/images/people/zoho_expense_benefit_control.webp",
       points: [
         "Real-time visibility into all business spending",
         "Granular, automated policy enforcement",
@@ -138,7 +138,7 @@ export default function ZohoExpensePage() {
     {
       title: "Frictionless Reporting for Teams",
       description: "Make life easy for your employees. Our AI-driven receipt scanning and mobile app turn tedious reporting into a matter of seconds.",
-      image: "/images/benefits/benefit_crm_customer_intelligence.png",
+      image: "/images/benefits/benefit_crm_customer_intelligence.webp",
       points: [
         "AI-powered receipt data extraction (OCR)",
         "Submit entire reports in just a few taps",
@@ -149,7 +149,7 @@ export default function ZohoExpensePage() {
     {
       title: "Integrated Travel Management",
       description: "Go beyond just reporting spend. Manage the entire business travel lifecycle, from planning and bookings to final settlements.",
-      image: "/images/benefits/benefit_gbm_currency.png",
+      image: "/images/benefits/benefit_gbm_currency.webp",
       points: [
         "Comprehensive travel booking workflow",
         "Policy-compliant travel requests and bookings",
@@ -160,7 +160,7 @@ export default function ZohoExpensePage() {
     {
       title: "Unified Financial Data",
       description: "Your expense data shouldn't be isolated. Zoho Expense connects to your accounting systems for absolute financial integrity.",
-      image: "/images/people/zoho_expense_benefit_finance.png",
+      image: "/images/people/zoho_expense_benefit_finance.webp",
       points: [
         "Native sync with Zoho Books & ERPs",
         "Unified general ledger and chart of accounts",

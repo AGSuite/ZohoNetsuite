@@ -312,7 +312,7 @@ function WhoWeAreSection() {
           <div className="relative w-full max-w-[900px]">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl">
               <Image
-                src="/images/aboutus/netsuite_partner_office_wall.jpg"
+                src="/images/aboutus/netsuite_partner_office_wall.webp"
                 alt="AGSuite Oracle NetSuite Solution Provider Partner"
                 width={1400}
                 height={900}
@@ -401,7 +401,7 @@ function StrategicPartnersSection() {
               {/* Oracle NetSuite Partner Logo Card */}
               <div className="bg-white/5 backdrop-blur-md px-5 py-3.5 rounded-2xl border border-white/10 shadow-xl flex items-center justify-center h-20 sm:h-24">
                 <Image
-                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.png"
+                  src="/images/netsuiteimages/netsuitelogos/netsuitepartner1.webp"
                   alt="Oracle NetSuite Partner Logo"
                   width={180}
                   height={70}
@@ -582,7 +582,7 @@ function AwardsAndRecognitionSection() {
               className="hover:-translate-y-2 transition-transform duration-300"
             >
               <Image
-                src="/images/awards/Partner_of_the_Year.png"
+                src="/images/awards/Partner_of_the_Year.webp"
                 alt="NetSuite Partner of the Year Award"
                 width={400}
                 height={400}
@@ -640,7 +640,7 @@ export default function AboutUsClient() {
                 <div className="relative rounded-2xl w-full max-w-[500px]">
                   <div className="rounded-2xl overflow-hidden shadow-md">
                     <Image
-                      src="/images/aboutus/ns_mission.png"
+                      src="/images/aboutus/ns_mission.webp"
                       alt="AGSuite Mission"
                       width={700}
                       height={350}
@@ -726,7 +726,7 @@ export default function AboutUsClient() {
               >
                 <div className="rounded-2xl overflow-hidden shadow-md w-full max-w-[400px] relative z-10">
                   <Image
-                    src="/images/aboutus/ns_vision.png"
+                    src="/images/aboutus/ns_vision.webp"
                     alt="AGSuite Vision"
                     width={500}
                     height={350}
@@ -761,7 +761,7 @@ export default function AboutUsClient() {
               >
                 <div className="rounded-2xl overflow-hidden shadow-md w-full max-w-[500px]">
                   <Image
-                    src="/images/aboutus/ns_niche1.png"
+                    src="/images/aboutus/ns_niche1.webp"
                     alt="AGSuite Niche"
                     width={600}
                     height={350}
@@ -772,7 +772,7 @@ export default function AboutUsClient() {
 
                 <div className="hidden lg:block absolute w-[55%] max-w-[290px] top-1/2 right-[-6%] transform -translate-y-1/2 rounded-2xl border-16 border-white overflow-hidden">
                   <Image
-                    src="/images/aboutus/ns_niche2.png"
+                    src="/images/aboutus/ns_niche2.webp"
                     alt="AGSuite Niche 2"
                     width={400}
                     height={300}

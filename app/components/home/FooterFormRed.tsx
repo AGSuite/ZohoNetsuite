@@ -50,7 +50,7 @@ export default function FooterFormRed() {
         <div className="mb-10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/netsuiteimages/netsuitelogos/netsuiteblack.png"
+            src="/images/netsuiteimages/netsuitelogos/netsuiteblack.webp"
             alt="NetSuite Partner"
             className="h-14 w-auto"
           />

@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     "Transform your business with Zoho Digital Transformation Services from AGSuite Technologies, driving smarter automation, seamless operations, and growth.",
   path: "/zoho/digital-transformation",
-  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.jpg",
+  ogImage: "https://www.agsuitetech.com/images/og/og-zoho.webp",
 });
 
 export default function ZohoDigitalTransformationLayout({
