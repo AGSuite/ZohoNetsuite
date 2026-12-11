@@ -370,7 +370,7 @@ const allCaseStudies: CaseStudy[] = [
         title: "Streamlining Accounting & Inventory Management with Zoho",
         description: "Implementing Zoho Books and Zoho Inventory to streamline accounting, centralize financial and inventory records, manage multiple warehouse locations, and improve sales-purchase operations through integrated business processes and historical data migration from Tally.",
         image: "/images/benefits/wholesale_multi_location_inventory.webp",
-        pdfUrl: "/heron-design-and-distribution-zoho-case-study.pdf",
+        pdfUrl: "/streamlining-accounting-and-inventory-management-with-zoho.pdf",
         company: "Zoho for Industrial Equipment Distribution",
         clientName: "Heron Design & Distribution",
         industry: "Industrial Equipment Distribution",

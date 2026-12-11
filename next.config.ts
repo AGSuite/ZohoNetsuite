@@ -439,7 +439,7 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
-        source: '/heron-design-and-distribution-zoho-case-study.pdf',
+        source: '/streamlining-accounting-and-inventory-management-with-zoho.pdf',
         destination: 'https://kstiyvw2rekcbxpz.public.blob.vercel-storage.com/Zoho%20Case%20Studies/Heron_Design_and_Distribution_Zoho_Case_Study%20%281%29.pdf',
       },
       {

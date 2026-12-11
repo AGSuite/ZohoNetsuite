@@ -27,7 +27,7 @@ const ODOO_CORE_APP_SLUGS = [
 ] as const;
 
 const ZOHO_CASE_STUDY_DOCUMENT_PATHS = [
-  "/heron-design-and-distribution-zoho-case-study.pdf",
+  "/streamlining-accounting-and-inventory-management-with-zoho.pdf",
   "/connecting-property-management-operations-through-zoho-crm-and-wordpress-integration.pdf",
   "/transforming-sales-operations-with-centralised-lead-management-region-wise-reporting-using-zoho-crm.pdf",
   "/centralising-customer-management-support-operations-with-zoho-one.pdf",
