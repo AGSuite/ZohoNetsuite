@@ -817,10 +817,11 @@ export default function FixedAssetManagementPage() {
             >
               <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/60 border border-white/10 group">
                 <Image
-                  src="/images/assets/fixed_asset_hero.webp"
-                  alt="Person using Fixed Asset Management software on laptop"
-                  width={700}
-                  height={500}
+                  src="/images/assets/fixed_asset_hero_dashboard.webp"
+                  alt="Zoho Creator fixed asset management dashboard showing asset values, depreciation, maintenance, categories, and recent activity"
+                  width={1200}
+                  height={800}
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="w-full h-auto object-cover rounded-2xl transform group-hover:scale-105 transition-transform duration-700"
                   priority
                 />

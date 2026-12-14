@@ -64,7 +64,6 @@ const nextConfig: NextConfig = {
   },
   transpilePackages: ["swiper", "framer-motion", "gsap", "lucide-react"],
   compiler: {
-    styledComponents: true,
     removeConsole: process.env.NODE_ENV === 'production',
   },
   async redirects() {

@@ -33,9 +33,9 @@ const logos = [
   { id: "aidash",         logo: "/images/netuite%20client%20images/aidashlogo.webp",          name: "AiDash",        link: "#",                             pad: 4, unopt: true  },  // 200×100 low-res
   { id: "controlcase",    logo: "/images/netuite%20client%20images/controlcase.webp",         name: "ControlCase",   link: "#",                             pad: 4               },
   { id: "escalent",       logo: "/images/netuite%20client%20images/escalent.webp",           name: "Escalent",      link: "#",                             pad: 5               },
-  { id: "finn",           logo: "/images/netuite%20client%20images/FINN-Logo(1).jpg",        name: "Finn",          link: "#",                             pad: 4               },
+  { id: "finn",           logo: "/images/netuite%20client%20images/FINN-Logo(1).webp",        name: "Finn",          link: "#",                             pad: 4               },
   { id: "flatworld",      logo: "/images/netuite%20client%20images/flatworld.webp",           name: "Flatworld",     link: "#",                             pad: 9               },  // aspect 3.51 — large orb icon
-  { id: "coastal",        logo: "/images/netuite%20client%20images/image%20(13).png",        name: "Coastal",       link: "#",                             pad: 4               },
+  { id: "coastal",        logo: "/images/netuite%20client%20images/image%20(13).webp",        name: "Coastal",       link: "#",                             pad: 4               },
   { id: "kale",           logo: "/images/netuite%20client%20images/kale.webp",                name: "Kale",          link: "#",                             pad: 8               },  // aspect 3.11 — has tagline
   { id: "keycraft",       logo: "/images/netuite%20client%20images/keycraft.webp",            name: "Keycraft",      link: "#",                             pad: 8               },  // aspect 2.82 — tall & wide
   { id: "modaxo",         logo: "/images/netuite%20client%20images/modaxo.webp",              name: "Modaxo",        link: "#",                             pad: 5               },

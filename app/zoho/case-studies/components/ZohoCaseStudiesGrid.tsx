@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, Filter, ArrowRight, X, CheckCircle2 } from 'lucide-react';
 import dynamic from 'next/dynamic';
+import { matchesCaseStudySearch } from '@/app/components/caseStudySearch';
 
 const IntlTelInput = dynamic(() => import('@intl-tel-input/react/with-utils'), {
     ssr: false,
@@ -481,10 +482,7 @@ const ZohoCaseStudiesGrid = () => {
 
     const filteredStudies = useMemo(() => {
         return orderedCaseStudies.filter((study) => {
-            const matchesSearch =
-                study.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                study.company.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                study.description.toLowerCase().includes(searchQuery.toLowerCase());
+            const matchesSearch = matchesCaseStudySearch(study, searchQuery);
 
             const matchesIndustry = selectedIndustry === "All" || study.industry === selectedIndustry;
 
@@ -506,7 +504,8 @@ const ZohoCaseStudiesGrid = () => {
                         </div>
                         <input
                             type="text"
-                            placeholder="Search by company, title, or keyword..."
+                            placeholder="Search company, client, title, industry, product, or keyword..."
+                            aria-label="Search Zoho case studies by company, client, title, industry, product, description, or keyword"
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
                             className="w-full pl-12 pr-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all shadow-inner font-medium"
