@@ -147,10 +147,11 @@ export default function Home() {
             aria-label="AGSuite Technologies Home"
           >
             <Image
-              src="/images/home/agsuite_logo-200.webp"
+              src="/images/home/agsuite_logo.webp"
               alt="AGSuite Technologies Logo"
-              width={200}
-              height={67}
+              width={360}
+              height={121}
+              sizes="(max-width: 767px) 120px, 160px"
               loading="eager"
               fetchPriority="low"
               className="h-8 sm:h-9 w-auto object-contain drop-shadow"
@@ -183,10 +184,11 @@ export default function Home() {
                 aria-label="Oracle NetSuite Solution Provider Partner"
               >
                 <Image
-                  src="/images/netsuiteimages/netsuitelogos/netsuiteblack-192.webp"
+                  src="/images/netsuiteimages/netsuitelogos/netsuiteblack.webp"
                   alt="Oracle NetSuite Partner Logo"
-                  width={192}
-                  height={58}
+                  width={384}
+                  height={117}
+                  sizes="(max-width: 767px) 120px, 170px"
                   loading="eager"
                   fetchPriority="low"
                   className="h-7.5 sm:h-8.5 w-auto object-contain"
@@ -204,10 +206,11 @@ export default function Home() {
                 aria-label="Zoho Premium Partner"
               >
                 <Image
-                  src="/images/home/zoho_premium_partner-200.webp"
+                  src="/images/home/zoho_premium_partner.webp"
                   alt="Zoho Premium Partner Logo"
-                  width={200}
-                  height={59}
+                  width={360}
+                  height={106}
+                  sizes="(max-width: 767px) 120px, 170px"
                   loading="eager"
                   fetchPriority="low"
                   className="h-7.5 sm:h-8.5 w-auto object-contain"
@@ -227,10 +230,11 @@ export default function Home() {
           aria-label="AGSuite Technologies Home"
         >
           <Image
-            src="/images/home/agsuite_logo-200.webp"
+            src="/images/home/agsuite_logo.webp"
             alt="AGSuite Technologies Logo"
-            width={200}
-            height={67}
+            width={360}
+            height={121}
+            sizes="(max-width: 767px) 120px, 160px"
             loading="eager"
             fetchPriority="low"
             className="h-10 md:h-11 lg:h-12 w-auto object-contain drop-shadow"
@@ -261,10 +265,11 @@ export default function Home() {
                 aria-label="Oracle NetSuite Solution Provider Partner"
               >
                 <Image
-                  src="/images/netsuiteimages/netsuitelogos/netsuiteblack-192.webp"
+                  src="/images/netsuiteimages/netsuitelogos/netsuiteblack.webp"
                   alt="Oracle NetSuite Partner Logo"
-                  width={192}
-                  height={58}
+                  width={384}
+                  height={117}
+                  sizes="(max-width: 767px) 120px, 170px"
                   loading="eager"
                   fetchPriority="low"
                   className="h-10 md:h-11 lg:h-12 w-auto object-contain"
@@ -282,10 +287,11 @@ export default function Home() {
                 aria-label="Zoho Premium Partner"
               >
                 <Image
-                  src="/images/home/zoho_premium_partner-200.webp"
+                  src="/images/home/zoho_premium_partner.webp"
                   alt="Zoho Premium Partner Logo"
-                  width={200}
-                  height={59}
+                  width={360}
+                  height={106}
+                  sizes="(max-width: 767px) 120px, 170px"
                   loading="eager"
                   fetchPriority="low"
                   className="h-10 md:h-11 lg:h-12 w-auto object-contain"
