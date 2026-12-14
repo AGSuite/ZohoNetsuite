@@ -36,7 +36,7 @@ export const leadersData = [
   {
     name: "Mayuri More",
     title: "Project Delivery Manager",
-    image: "/images/people/Mayuri.webp",
+    image: "/images/people/mayuri%20mam.webp",
     linkedin: "https://www.linkedin.com/in/mayuri-more-58770733/",
     imgClass: "object-cover object-top",
   },

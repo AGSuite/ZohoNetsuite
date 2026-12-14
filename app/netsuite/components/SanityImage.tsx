@@ -34,7 +34,7 @@ export default function SanityImage({
     className = '',
     priority = false,
     sizes,
-    fallback = '/images/placeholder.webp',
+    fallback = '/images/og/og-default.jpg',
     style,
     width,
     height,

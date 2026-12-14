@@ -80,7 +80,7 @@ export default function ZohoLifeAtAGSuite() {
     {
       name: "Mayuri More",
       title: "Project Delivery Manager",
-      image: "/images/people/Mayuri.webp",
+      image: "/images/people/mayuri%20mam.webp",
       linkedin: "https://www.linkedin.com/in/mayuri-more-58770733/",
       bio: "Over 12 years of experience leading complex cloud migrations and delivery frameworks with agile execution."
     }

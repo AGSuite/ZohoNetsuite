@@ -218,7 +218,7 @@ export const NSCircularDesign = () => {
 
                 {/* ── Central NetSuite logo ─────────────────────────────────── */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[58px] h-[58px] lg:w-[72px] lg:h-[72px] xl:w-[82px] xl:h-[82px] rounded-full bg-white flex items-center justify-center z-40 shadow-lg border-2 border-blue-100">
-                    <Image src="/images/logos/oracle%20netsuite%20logo.png" alt="Oracle NetSuite" width={60} height={60} className="object-contain"/>
+                    <Image src="/images/logos/oracle%20netsuite%20logo.webp" alt="Oracle NetSuite" width={60} height={60} className="object-contain"/>
                 </div>
 
                 {/*
