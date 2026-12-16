@@ -1,0 +1,13 @@
+.guideForm {
+  border: 3px solid transparent;
+  background: #f6f8fc;
+}
+
+.guideForm:focus-within,
+.guideForm:target {
+  outline: none;
+  background:
+    linear-gradient(135deg, #fff1f2, #fff 75%) padding-box,
+    linear-gradient(125deg, #ffb5b5, #f64c5e, #ffc9c9) border-box;
+  box-shadow: 0 0 0 5px rgb(255 121 132 / 20%), 0 12px 36px rgb(166 17 45 / 20%);
+}

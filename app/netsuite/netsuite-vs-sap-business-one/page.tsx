@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowDown, ArrowRight, ChartNoAxesCombined, ClipboardCheck, FileText, Workflow } from "lucide-react";
-import ComparisonLeadForm from "./ComparisonLeadForm";
+import { ArrowRight, ChartNoAxesCombined, ClipboardCheck, Workflow } from "lucide-react";
+import ComparisonLeadForm, { GuideHighlightButton } from "./ComparisonLeadForm";
 import ComparisonExplorer from "./ComparisonExplorer";
 import ClientCarousel from "./ClientCarousel";
 import { comparisonButton } from "./buttonStyles";
@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 };
 
 const testimonials = [
-  ["Amanda Morrison", "VP", "We had a difficult experience with our previous technology vendor, which eventually led to a disruption in our contract. When we connected with AGSuite, their team gave us the confidence to move forward with Oracle NetSuite and upgrade our business technology. It has been three years of working together, and we appreciate their consistent customer service, timely query resolution and continued support."],
-  ["Anthony Jenner", "Director", "Working with a comprehensive ERP platform like Oracle NetSuite comes with its own learning curve. The team at AGSuite helped us navigate this by providing consistent support, understanding our business requirements and addressing our queries. Their assistance has helped us streamline our operations and bring more structure to our day-to-day processes."],
-  ["William Ramey", "VP of Finance & Administration", "Ankur and his team at AGSuite have been extremely cooperative in addressing our technology requirements. With Oracle NetSuite, they helped us develop better customer service processes, templates and forms to collect accurate customer feedback. They also supported us with PDF and PHP formatting and API integration requirements."],
-  ["Vivek Kulkarni", "Director", "What stood out about AGSuite Technologies was their approach to our Oracle NetSuite implementation. The team took time to understand our processes, suggested practical solutions and responded promptly whenever we had concerns. Their involvement and hands-on support made the implementation process much easier for our team."],
-  ["Atul Gupta", "CFO", "AGSuite Technologies helped us understand how Oracle NetSuite could align with our business requirements. Their team demonstrated a good understanding of our processes and guided us through the ERP evaluation. Their inputs helped us identify opportunities to improve operational visibility and manage our business processes more efficiently."],
+  ["Amanda Morrison", "VP", "We had a difficult experience with our previous technology vendor, which eventually led to a disruption in our contract. When we connected with AGSuite, their team gave us the confidence to upgrade our business technology and move forward with Oracle NetSuite ERP. It has been three years of working together, and we appreciate their consistent customer service, timely query resolution and continued support."],
+  ["Anthony Jenner", "Director", "Working with a comprehensive ERP platform like Oracle NetSuite ERP comes with its own learning curve. The team at AGSuite helped us navigate this by providing consistent support, understanding our business requirements and addressing our queries. Their assistance has helped us streamline our operations and bring more structure to our day-to-day processes."],
+  ["William Ramey", "VP of Finance & Administration", "Ankur and his team at AGSuite have been extremely cooperative in addressing our technology requirements. With Oracle NetSuite ERP, they helped us develop better customer service processes, templates and forms to collect accurate customer feedback. They also supported us with PDF and PHP formatting and API integration requirements."],
+  ["Vivek Kulkarni", "Director", "What stood out about AGSuite Technologies was their approach to our Oracle NetSuite ERP implementation. The team took time to understand our processes, suggested practical solutions and responded promptly whenever we had concerns. Their involvement and hands-on support made the implementation process much easier for our team."],
+  ["Atul Gupta", "CFO", "AGSuite Technologies helped us understand how Oracle NetSuite ERP could align with our business requirements. Their team demonstrated a good understanding of our processes and guided us through the ERP evaluation. Their inputs helped us identify opportunities to improve operational visibility and manage our business processes more efficiently."],
 ];
 
 const cta = `inline-flex ${comparisonButton}`;
@@ -45,24 +45,36 @@ export default function NetSuiteVsSapPage() {
               Oracle NetSuite vs SAP Business One
             </h1>
             <p className="mt-4 text-lg font-medium leading-snug text-sky-100 sm:text-xl">
-              Discover the smarter ERP choice for your business&apos;s next chapter.
+              Discover why Oracle NetSuite stands out as a smarter, more scalable alternative to SAP Business One
             </p>
             <p className="mt-2 max-w-2xl leading-7 text-slate-200">
               Explore the differences between Oracle NetSuite and SAP Business One across growth, operational control, financial visibility, and long-term flexibility.
             </p>
-            <a href="#comparison-explorer" className={`${cta} mt-5 text-sm`}>
-              Explore the ERP comparison <ArrowDown aria-hidden="true" size={17} />
-            </a>
+            <GuideHighlightButton />
           </div>
-          <div className="w-full max-w-[390px] justify-self-center lg:-mb-32 lg:justify-self-end">
+          <div className="w-full max-w-[390px] justify-self-center lg:relative lg:top-6 lg:-mb-20 lg:justify-self-end">
             <ComparisonLeadForm />
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="growth-heading" className="mx-auto max-w-[1344px] px-5 py-12 lg:px-14 lg:pb-14 lg:pt-20">
+        <h2 id="growth-heading" className={heading}>Is Your ERP Ready for Your Business Growth?</h2>
+        <div className="mt-6 grid gap-6 leading-7 text-slate-600 lg:grid-cols-[1.15fr_1fr] lg:gap-12">
+          <div className="space-y-3">
+            <p>Disconnected systems, manual data entry, increasing spreadsheets and complex business processes can limit operational efficiency as your business grows.</p>
+            <p>A unified cloud ERP solution helps overcome these challenges by connecting finance, inventory, sales and operations on a single platform.</p>
+          </div>
+          <div className="space-y-3 border-t border-slate-200 pt-6 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12">
+            <h3 className="text-xl font-semibold tracking-tight text-[#102640]">But which ERP solution is right for your business?</h3>
+            <p>Choosing an ERP is a strategic business decision. You need to consider scalability, financial visibility, multi-entity management, flexibility and long-term business requirements.</p>
           </div>
         </div>
       </section>
 
       <ComparisonExplorer />
 
-      <section aria-labelledby="consult-heading" className="relative isolate bg-[#071631] px-5 py-14 text-white lg:px-14 lg:py-20">
+      <section aria-labelledby="consult-heading" className="relative isolate bg-[#071631] px-5 py-11 text-white lg:px-14 lg:py-14">
         <Image
           src="/images/lap/netsuite_final_cta_bg_hd.webp"
           alt=""
@@ -70,46 +82,39 @@ export default function NetSuiteVsSapPage() {
           sizes="100vw"
           className="-z-20 object-cover object-center"
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#04152b] via-[#071b34]/90 to-[#071b34]/35 max-md:bg-[#071631]/50" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#04152b] via-[#071b34]/90 to-[#071b34]/50 max-md:bg-[#071631]/60" />
         <div className="mx-auto max-w-[1232px]">
-          <div className="max-w-2xl">
-            <h2 id="consult-heading" className={heading}>Take the Next Step with AGSuite Technologies</h2>
-            <p className="mt-5 leading-7 text-slate-100">
-              At AGSuite Technologies, we help businesses evaluate, implement and maximize the potential of Oracle NetSuite.
-            </p>
-            <p className="mt-3 leading-7 text-slate-100">
-              Our team understands your business requirements and helps identify the right ERP approach to improve efficiency, visibility and operational control.
-            </p>
-            <ul className="mt-8 grid gap-4 border-t border-white/25 pt-6 sm:grid-cols-3">
-              {[
-                { icon: ClipboardCheck, label: "ERP evaluation" },
-                { icon: Workflow, label: "Implementation" },
-                { icon: ChartNoAxesCombined, label: "Optimization" },
-              ].map(({ icon: Icon, label }) => (
-                <li key={label} className="flex items-center gap-3 text-sm font-semibold">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-xl border border-cyan-200/30 bg-sky-400/15 text-cyan-200">
-                    <Icon size={21} aria-hidden="true" />
-                  </span>
-                  {label}
-                </li>
-              ))}
-            </ul>
+          <h2 id="consult-heading" className="text-balance text-2xl font-semibold leading-tight tracking-tight sm:text-[clamp(1.75rem,3.5vw,2.25rem)]">
+            Take the Next Step with AGSuite Technologies
+          </h2>
+          <p className="mt-4 max-w-3xl text-base leading-7 text-slate-100">
+            At AGSuite Technologies, we help you evaluate, implement and optimize Oracle NetSuite to improve efficiency, visibility and control across your business.
+          </p>
+          <ul className="mt-5 flex flex-wrap justify-between gap-y-3 sm:justify-start sm:gap-x-6">
+            {[
+              { icon: ClipboardCheck, label: "ERP evaluation" },
+              { icon: Workflow, label: "Implementation" },
+              { icon: ChartNoAxesCombined, label: "Optimization" },
+            ].map(({ icon: Icon, label }) => (
+              <li key={label} className="flex flex-col items-center gap-2 text-xs font-medium sm:flex-row sm:text-sm">
+                <span className="grid size-8 shrink-0 place-items-center rounded-lg border border-cyan-200/25 bg-sky-400/15 text-cyan-200">
+                  <Icon size={17} aria-hidden="true" />
+                </span>
+                {label}
+              </li>
+            ))}
+          </ul>
+          <div className="mt-7 flex flex-col items-start justify-between gap-5 border-t border-white/25 pt-6 lg:flex-row lg:items-center">
+            <div>
+              <h3 className="text-balance text-xl font-semibold tracking-tight md:text-2xl">Curious About What Oracle NetSuite Can Offer?</h3>
+              <p className="mt-2 max-w-3xl leading-6 text-slate-100">
+                Get expert insights into NetSuite&apos;s capabilities and discover the right ERP approach for your organization.
+              </p>
+            </div>
+            <a href="#guide-form" className={`${cta} shrink-0`}>
+              Get Your Free Guide <ArrowRight aria-hidden="true" size={18} />
+            </a>
           </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="free-guide-heading" className="mx-auto max-w-[1344px] px-5 py-10 lg:px-14 lg:py-14">
-        <div className="flex flex-col items-start gap-6 rounded-2xl border border-sky-100 bg-gradient-to-r from-sky-50 to-teal-50 p-6 lg:flex-row lg:items-center lg:p-9">
-          <FileText className="shrink-0 text-sky-700" size={40} aria-hidden="true" />
-          <div className="grow">
-            <h2 id="free-guide-heading" className="text-2xl font-semibold tracking-tight md:text-3xl">Curious About What Oracle NetSuite Can Offer?</h2>
-            <p className="mt-2 max-w-2xl leading-7 text-slate-600">
-              Get expert insights into NetSuite&apos;s capabilities and discover the right ERP approach for your organization.
-            </p>
-          </div>
-          <a href="#guide-form" className={`${cta} shrink-0`}>
-            Get Your Free Guide <ArrowRight aria-hidden="true" size={18} />
-          </a>
         </div>
       </section>
 

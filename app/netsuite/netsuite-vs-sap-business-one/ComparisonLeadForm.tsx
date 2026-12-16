@@ -2,7 +2,22 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
+import { ArrowRight } from "lucide-react";
 import { comparisonButton } from "./buttonStyles";
+import styles from "./comparison.module.css";
+
+export function GuideHighlightButton() {
+  return (
+    <button
+      type="button"
+      aria-controls="guide-form"
+      onClick={() => document.getElementById("guide-form")?.focus({ preventScroll: true })}
+      className={`${comparisonButton} mt-5 inline-flex text-sm`}
+    >
+      Get Your Comparison Guide <ArrowRight aria-hidden="true" className="rotate-90 lg:rotate-0" size={17} />
+    </button>
+  );
+}
 
 export default function ComparisonLeadForm() {
   const router = useRouter();
@@ -45,7 +60,7 @@ export default function ComparisonLeadForm() {
       id="guide-form"
       tabIndex={-1}
       onSubmit={submit}
-      className="scroll-mt-24 rounded-xl border border-slate-100 bg-[#f6f8fc] p-5 text-slate-950 shadow-xl sm:p-6"
+      className={`${styles.guideForm} scroll-mt-24 rounded-xl p-5 text-slate-950 shadow-xl sm:p-6`}
       aria-labelledby="guide-heading"
     >
       <h2 id="guide-heading" className="text-xl font-semibold tracking-tight xl:text-2xl">Get Your Comparison Guide</h2>
@@ -75,7 +90,7 @@ export default function ComparisonLeadForm() {
       </label>
       {status && <p role="alert" className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-700">{status}</p>}
       <button disabled={loading} className={`${comparisonButton} mt-4 flex w-full text-sm disabled:cursor-wait disabled:opacity-60`}>
-        {loading ? "Sending..." : "Get Free Guide"}
+        {loading ? "Sending..." : "Get Your Free Guide"}
       </button>
     </form>
   );

@@ -132,17 +132,12 @@ const NavbarNetSuite = () => {
   if (isComparison) {
     return (
       <header className="sticky top-0 z-[100] bg-white text-[#102640] shadow-sm [&_.dropdown-container>.fixed]:max-h-[calc(100dvh-5rem)] [&_.dropdown-container>.fixed]:overflow-y-auto">
-        <div className="mx-auto grid h-20 max-w-[1450px] grid-cols-[1fr_auto_auto] items-center gap-3 px-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
-          <Link href="/netsuite" aria-label="AGSuite NetSuite home" className="justify-self-start" onClick={() => setOpenNavbar(false)}>
-            <Image src="/images/logos/agsuite-logo.webp" width={200} height={70} alt="AGSuite Technologies" priority className="h-[70px] w-28 object-contain sm:w-[200px]" />
+        <div className="mx-auto flex h-20 max-w-[1344px] items-center justify-between gap-2 px-5 sm:px-8 lg:px-14">
+          <Link href="/netsuite" aria-label="AGSuite NetSuite home" onClick={() => setOpenNavbar(false)}>
+            <Image src="/images/logos/agsuite-logo.webp" width={200} height={70} alt="AGSuite Technologies" priority className="h-[70px] w-28 object-contain object-left sm:w-[150px]" />
           </Link>
-          <div className="hidden items-center gap-4 md:flex xl:gap-8">
-            {desktopMenu}
-            <Link href="/netsuite/free-consultation" className={consultationButton + ' inline-flex'} onClick={() => setOpenNavbar(false)}>
-              Get Free Consultation
-            </Link>
-          </div>
-          <div className="col-start-3 flex items-center justify-end gap-3">
+          {desktopMenu}
+          <div className="flex items-center gap-3 sm:gap-5 xl:gap-7">
             <Image
               src="/images/netsuiteimages/netsuitelogos/netsuiteblack.webp"
               width={384} height={117}
@@ -150,6 +145,9 @@ const NavbarNetSuite = () => {
               priority
               className="h-11 w-24 object-contain min-[375px]:w-28 sm:w-[136px]"
             />
+            <Link href="/netsuite/free-consultation" className={consultationButton + ' hidden md:inline-flex'} onClick={() => setOpenNavbar(false)}>
+              Get Free Consultation
+            </Link>
             <button type="button" aria-label="Toggle navigation" aria-expanded={openNavbar} aria-controls="comparison-links" onClick={toggleNavbar} className={`${redGradient} rounded-lg p-2 text-white lg:hidden`}>
               {openNavbar ? <X /> : <Menu />}
             </button>
