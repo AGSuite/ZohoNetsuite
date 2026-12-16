@@ -87,7 +87,7 @@ export default function OdooEcosystemSection() {
             <p className="mt-1 text-sm leading-6 text-slate-300">A focused 30-minute discovery session with clear recommendations for where to start and what to prioritize.</p>
           </div>
 
-          <Link href="#contact" className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#3f245f] shadow-xl shadow-black/25 transition hover:-translate-y-1 hover:bg-violet-100">
+          <Link href="/odoo/free-consultation" className="mt-7 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#3f245f] shadow-xl shadow-black/25 transition hover:-translate-y-1 hover:bg-violet-100">
             Get my free Odoo roadmap <ArrowRight size={18} />
           </Link>
         </motion.div>

@@ -15,6 +15,7 @@ const slides = [
     description:
       "Connect sales, finance, inventory, manufacturing, projects, people, and commerce through an Odoo environment shaped around your priorities.",
     primary: "Plan your Odoo journey",
+    primaryHref: "/odoo/free-consultation",
     secondary: "Explore the app suite",
     visual: "team",
   },
@@ -24,6 +25,7 @@ const slides = [
     description:
       "Give teams a shared view of customers, stock, finance, service, and live operational workflows without disconnected systems.",
     primary: "Build your Odoo platform",
+    primaryHref: "/odoo/request-quote",
     secondary: "Explore Odoo services",
     visual: "dashboard",
   },
@@ -33,6 +35,7 @@ const slides = [
     description:
       "Configure applications, roles, approvals, reports, and automation around real processes instead of forcing teams into a generic template.",
     primary: "Discuss customization",
+    primaryHref: "/odoo/services/customization",
     secondary: "View the app suite",
     visual: "customization",
   },
@@ -42,12 +45,13 @@ const slides = [
     description:
       "Integrate essential systems, support adoption, and continuously improve your Odoo environment as operations and priorities evolve.",
     primary: "Talk to our Odoo team",
+    primaryHref: "/odoo/support",
     secondary: "See our approach",
     visual: "support",
   },
 ] as const;
 
-function ProductVisual({ type }: { type: "customization" }) {
+function ProductVisual() {
   return (
     <div className="relative mx-auto w-full max-w-2xl">
       <div className="absolute -inset-8 rounded-[3rem] bg-gradient-to-br from-orange-300/15 via-amber-200/20 to-purple-400/10 blur-2xl pointer-events-none" />
@@ -183,7 +187,7 @@ export default function OdooHeroSlider() {
               <p className="mt-5 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">{slide.description}</p>
               <div className="mt-7 flex flex-col gap-4 sm:flex-row">
                 <Link
-                  href="#contact"
+                  href={slide.primaryHref}
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-[#643b9f] px-7 py-4 font-bold text-white shadow-xl shadow-[#643b9f]/20 transition hover:-translate-y-1 hover:bg-[#4c2d7d]"
                 >
                   {slide.primary} <ArrowRight size={18} />
@@ -204,7 +208,7 @@ export default function OdooHeroSlider() {
                 ) : slide.visual === "support" ? (
                   <OdooSupportVisual />
                 ) : (
-                  <ProductVisual type={slide.visual} />
+                  <ProductVisual />
                 )}
               </div>
             )}

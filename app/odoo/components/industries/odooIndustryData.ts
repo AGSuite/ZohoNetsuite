@@ -4,6 +4,8 @@ export interface OdooIndustryContent {
   title: string;
   description: string;
   image: string;
+  overviewImage: string;
+  heroCards: { value: string; label: string }[];
   overviewTitle: string;
   overviewParagraphs: string[];
   challenges: Array<{ title: string; description: string }>;
@@ -21,7 +23,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Manufacturing",
     title: "Connect Planning, Production, Quality, and Cost with Odoo",
     description: "Give manufacturing teams one operational platform for demand, materials, work orders, quality, maintenance, inventory, and financial visibility.",
-    image: "/images/hero/industry_manufacturing_hero.webp",
+    image: "/images/odoo-industries/hero/manufacturing.jpg",
+    overviewImage: "/images/odoo-industries/overview/manufacturing.jpg",
+    heroCards: [
+      { value: "MRP", label: "BOM & work centers" },
+      { value: "Live", label: "Shop floor control" },
+      { value: "100%", label: "Lot traceability" },
+    ],
     overviewTitle: "A connected foundation for modern manufacturing",
     overviewParagraphs: ["Manufacturers need reliable coordination across demand, procurement, production, inventory, quality, maintenance, and finance. Disconnected systems make schedules fragile and costs difficult to trust.", "AGSuite configures Odoo around your products, bills of materials, routings, work centers, replenishment rules, controls, and reporting so every team works from the same operational picture."],
     challenges: [{ title: "Unreliable production plans", description: "Demand changes, material shortages, and capacity constraints disrupt schedules." }, { title: "Limited cost visibility", description: "Material, labor, overhead, scrap, and variance data remain disconnected." }, { title: "Inventory imbalance", description: "Shortages stop production while excess stock ties up working capital." }, { title: "Inconsistent quality", description: "Manual checks and scattered records make defects difficult to prevent." }],
@@ -37,7 +45,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Wholesale & Distribution",
     title: "Control Purchasing, Warehousing, Orders, and Fulfilment in Odoo",
     description: "Connect suppliers, inventory, pricing, sales, warehouses, deliveries, and finance for faster, more dependable distribution operations.",
-    image: "/images/hero/industry_wholesale_hero.webp",
+    image: "/images/odoo-industries/hero/wholesale-distribution.jpg",
+    overviewImage: "/images/odoo-industries/overview/wholesale-distribution.jpg",
+    heroCards: [
+      { value: "Multi", label: "Warehouse sync" },
+      { value: "Auto", label: "Replenishment" },
+      { value: "Live", label: "Margin visibility" },
+    ],
     overviewTitle: "One view from supply to customer delivery",
     overviewParagraphs: ["Distributors balance availability, working capital, supplier performance, warehouse efficiency, customer pricing, and fulfilment promises every day.", "AGSuite brings these decisions together in Odoo with structured product data, replenishment, multi-warehouse operations, order controls, traceability, and real-time financial visibility."],
     challenges: [{ title: "Stockouts and overstocks", description: "Weak demand and replenishment signals create lost sales or excess inventory." }, { title: "Complex pricing", description: "Customer agreements, tiers, promotions, and margins are difficult to control." }, { title: "Warehouse inefficiency", description: "Manual picking, receiving, and transfers slow throughput and increase errors." }, { title: "Limited order visibility", description: "Sales and service teams cannot confidently promise availability or delivery." }],
@@ -53,7 +67,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Retail & eCommerce",
     title: "Unify Stores, eCommerce, Inventory, Customers, and Finance",
     description: "Create a connected commerce operation across online channels, point of sale, products, promotions, fulfilment, returns, and customer engagement.",
-    image: "/images/hero/industry_retail_hero.webp",
+    image: "/images/odoo-industries/hero/retail-ecommerce.jpg",
+    overviewImage: "/images/odoo-industries/overview/retail-ecommerce.jpg",
+    heroCards: [
+      { value: "POS", label: "Omnichannel sync" },
+      { value: "Real-Time", label: "Stock accuracy" },
+      { value: "Unified", label: "Loyalty & returns" },
+    ],
     overviewTitle: "One commerce platform across every channel",
     overviewParagraphs: ["Customers expect consistent products, pricing, stock, service, and fulfilment whether they buy online or in store. Separate systems make that experience difficult to deliver.", "AGSuite uses Odoo to connect storefronts, point of sale, orders, inventory, customer data, marketing, payments, and finance around a unified operating model."],
     challenges: [{ title: "Channel silos", description: "Online and store activity creates duplicate product, customer, order, and stock data." }, { title: "Inaccurate availability", description: "Customers and teams cannot trust inventory shown across locations." }, { title: "Complex fulfilment", description: "Ship-from-store, collection, delivery, and returns need coordinated rules." }, { title: "Fragmented customer view", description: "Purchase history and engagement remain split across channels and tools." }],
@@ -69,7 +89,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Professional Services",
     title: "Connect Projects, Resources, Time, Billing, and Profitability",
     description: "Help service teams plan work, use capacity well, deliver consistently, invoice accurately, and understand engagement performance.",
-    image: "/images/industries/Professional-Services-compressed-1 (1).webp",
+    image: "/images/odoo-industries/hero/professional-services.jpg",
+    overviewImage: "/images/odoo-industries/overview/professional-services.jpg",
+    heroCards: [
+      { value: "Projects", label: "Timesheet billing" },
+      { value: "Live", label: "Resource capacity" },
+      { value: "Clear", label: "Project margins" },
+    ],
     overviewTitle: "Run every engagement with operational and financial clarity",
     overviewParagraphs: ["Professional services firms must balance sales commitments, skills, capacity, delivery, time, expenses, billing, and margin. When these processes are disconnected, leaders see problems too late.", "AGSuite configures Odoo to connect opportunity-to-project handoffs, resource planning, delivery, time capture, invoicing, and project profitability."],
     challenges: [{ title: "Resource conflicts", description: "Skills and availability are difficult to match with changing project demand." }, { title: "Weak project visibility", description: "Progress, budget, risks, milestones, and responsibilities live in separate tools." }, { title: "Revenue leakage", description: "Late or incomplete time and expense capture delays accurate billing." }, { title: "Unclear profitability", description: "Leaders cannot easily compare project revenue, cost, utilization, and margin." }],
@@ -85,7 +111,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Software & Technology",
     title: "Scale Subscriptions, Services, Support, and Customer Growth",
     description: "Connect the complete technology customer lifecycle—from demand and sales through subscriptions, delivery, support, renewals, and finance.",
-    image: "/images/hero/industry_software_hero.webp",
+    image: "/images/odoo-industries/hero/software-technology.jpg",
+    overviewImage: "/images/odoo-industries/overview/software-technology.jpg",
+    heroCards: [
+      { value: "MRR/ARR", label: "Recurring billing" },
+      { value: "CRM", label: "Pipeline to renewal" },
+      { value: "Helpdesk", label: "SLA tracking" },
+    ],
     overviewTitle: "One operational platform for recurring and service revenue",
     overviewParagraphs: ["Technology companies often combine subscriptions, implementation, support, usage, projects, and partner channels. Fragmented tools make revenue and customer health difficult to manage.", "AGSuite uses Odoo to connect CRM, quoting, subscriptions, projects, helpdesk, customer portals, invoicing, and business reporting around the full customer lifecycle."],
     challenges: [{ title: "Fragmented customer lifecycle", description: "Sales, onboarding, delivery, support, and renewals use disconnected records." }, { title: "Complex recurring revenue", description: "Plans, terms, upgrades, renewals, and billing changes require control." }, { title: "Weak service handoffs", description: "Customer commitments are lost between commercial and delivery teams." }, { title: "Limited customer health insight", description: "Support, usage, billing, and relationship data are hard to combine." }],
@@ -101,7 +133,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Transportation & Logistics",
     title: "Improve Fleet, Warehouse, Delivery, and Cost Visibility",
     description: "Coordinate logistics operations with connected orders, inventory, routes, fleet, maintenance, delivery, documents, customers, and finance.",
-    image: "/images/hero/industry_transport_hero.webp",
+    image: "/images/odoo-industries/hero/transportation-logistics.jpg",
+    overviewImage: "/images/odoo-industries/overview/transportation-logistics.jpg",
+    heroCards: [
+      { value: "Fleet", label: "Dispatch & routes" },
+      { value: "Live", label: "Shipment tracking" },
+      { value: "Auto", label: "Freight invoicing" },
+    ],
     overviewTitle: "Connected visibility across every movement",
     overviewParagraphs: ["Transportation and logistics businesses coordinate assets, people, inventory, partners, documents, customer commitments, and tight margins in real time.", "AGSuite configures Odoo around your operational model and integrates specialized routing, telematics, carrier, or warehouse platforms where deeper capabilities are required."],
     challenges: [{ title: "Limited shipment visibility", description: "Teams and customers lack a reliable view of status, exceptions, and ownership." }, { title: "High asset downtime", description: "Reactive maintenance disrupts schedules and raises operating costs." }, { title: "Disconnected warehouse activity", description: "Receipts, storage, picking, staging, and dispatch are difficult to coordinate." }, { title: "Unclear service costs", description: "Fuel, labor, maintenance, partners, and accessorial costs remain fragmented." }],
@@ -117,7 +155,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Construction",
     title: "Control Projects, Procurement, Costs, Documents, and Teams",
     description: "Connect estimating, project delivery, purchasing, site activity, subcontractors, equipment, billing, and financial performance in Odoo.",
-    image: "/images/industries/Consturction-compresed.webp",
+    image: "/images/odoo-industries/hero/construction.jpg",
+    overviewImage: "/images/odoo-industries/overview/construction.jpg",
+    heroCards: [
+      { value: "Job Cost", label: "Budget vs. actual" },
+      { value: "BOQ", label: "Site procurement" },
+      { value: "Milestone", label: "Progress billing" },
+    ],
     overviewTitle: "Project control from opportunity to completion",
     overviewParagraphs: ["Construction businesses manage complex scopes, changing costs, distributed teams, suppliers, subcontractors, assets, documents, and billing milestones.", "AGSuite shapes Odoo around project and commercial controls while integrating specialist estimating, scheduling, BIM, or field platforms where needed."],
     challenges: [{ title: "Cost overruns", description: "Committed, actual, forecast, and change costs are difficult to compare early." }, { title: "Procurement delays", description: "Materials and subcontracted work are not aligned with project schedules." }, { title: "Fragmented site information", description: "Progress, issues, documents, approvals, and evidence are scattered." }, { title: "Slow project billing", description: "Milestones, variations, timesheets, and costs delay accurate invoicing." }],
@@ -133,7 +177,13 @@ export const odooIndustries: OdooIndustryContent[] = [
     name: "Healthcare",
     title: "Coordinate Operations, Supplies, People, Service, and Finance",
     description: "Connect the business operations around healthcare delivery while protecting role-based access, traceability, service quality, and financial control.",
-    image: "/images/case-studies/cs_healthcare_spa.webp",
+    image: "/images/odoo-industries/hero/healthcare.jpg",
+    overviewImage: "/images/odoo-industries/overview/healthcare.jpg",
+    heroCards: [
+      { value: "Batch", label: "Expiry tracking" },
+      { value: "Compliant", label: "Audit trails" },
+      { value: "Unified", label: "Billing & stock" },
+    ],
     overviewTitle: "A connected operational layer for healthcare organizations",
     overviewParagraphs: ["Healthcare providers and related organizations coordinate people, appointments, supplies, facilities, purchasing, service, documents, billing, and compliance-sensitive information.", "AGSuite positions Odoo for appropriate business and operational workflows, with specialist clinical systems remaining the source of truth where regulatory or patient-care requirements demand it."],
     challenges: [{ title: "Disconnected administration", description: "Scheduling, purchasing, inventory, HR, service, and finance operate separately." }, { title: "Supply visibility gaps", description: "Critical items, batches, expiry, locations, and replenishment are hard to control." }, { title: "Manual service coordination", description: "Requests, appointments, facilities, equipment, and follow-up rely on manual work." }, { title: "Complex access needs", description: "Different teams require carefully controlled access to operational information." }],

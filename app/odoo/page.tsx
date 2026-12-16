@@ -41,14 +41,14 @@ export const metadata: Metadata = {
 };
 
 const apps = [
-  { name: "CRM", detail: "Leads, pipelines, and customer activity", icon: HeartHandshake, image: "/images/modules/crm-card.webp", accent: "#a78bfa" },
-  { name: "Accounting", detail: "Invoicing and financial operations", icon: CircleDollarSign, image: "/images/modules/financial_management-card.webp", accent: "#60a5fa" },
-  { name: "Sales", detail: "Quotations, orders, and subscriptions", icon: BarChart3, image: "/images/modules/order_management-card.webp", accent: "#fb923c" },
-  { name: "Inventory", detail: "Stock, warehouse, and fulfilment", icon: PackageCheck, image: "/images/modules/inventory_management-card.webp", accent: "#2dd4bf" },
-  { name: "Manufacturing", detail: "Planning, quality, and maintenance", icon: Factory, image: "/images/modules/manufacturing-card.webp", accent: "#f472b6" },
-  { name: "eCommerce", detail: "Web store and connected operations", icon: ShoppingCart, image: "/images/modules/ecommerce-card.webp", accent: "#38bdf8" },
-  { name: "Projects", detail: "Tasks, timesheets, and delivery", icon: Workflow, image: "/images/modules/project_management-card.webp", accent: "#818cf8" },
-  { name: "Employees", detail: "People and workforce workflows", icon: Users, image: "/images/modules/hr_management-card.webp", accent: "#fb7185" },
+  { name: "CRM", detail: "Leads, pipelines, and customer activity", href: "/odoo/apps/crm", icon: HeartHandshake, image: "/images/modules/crm-card.webp", accent: "#a78bfa" },
+  { name: "Accounting", detail: "Invoicing and financial operations", href: "/odoo/apps/accounting", icon: CircleDollarSign, image: "/images/modules/financial_management-card.webp", accent: "#60a5fa" },
+  { name: "Sales", detail: "Quotations, orders, and subscriptions", href: "/odoo/apps/sales", icon: BarChart3, image: "/images/modules/order_management-card.webp", accent: "#fb923c" },
+  { name: "Inventory", detail: "Stock, warehouse, and fulfilment", href: "/odoo/apps/inventory", icon: PackageCheck, image: "/images/modules/inventory_management-card.webp", accent: "#2dd4bf" },
+  { name: "Manufacturing", detail: "Planning, quality, and maintenance", href: "/odoo/apps/manufacturing", icon: Factory, image: "/images/modules/manufacturing-card.webp", accent: "#f472b6" },
+  { name: "eCommerce", detail: "Web store and connected operations", href: "/odoo/apps/ecommerce", icon: ShoppingCart, image: "/images/modules/ecommerce-card.webp", accent: "#38bdf8" },
+  { name: "Projects", detail: "Tasks, timesheets, and delivery", href: "/odoo/apps/projects", icon: Workflow, image: "/images/modules/project_management-card.webp", accent: "#818cf8" },
+  { name: "Employees", detail: "People and workforce workflows", href: "/odoo/apps/employees", icon: Users, image: "/images/modules/hr_management-card.webp", accent: "#fb7185" },
 ];
 
 
@@ -105,8 +105,8 @@ export default async function OdooHomePage() {
             <p className="mt-5 text-lg leading-8 text-slate-600">Start with the workflows that matter now, then extend the platform without rebuilding the foundation.</p>
           </div>
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {apps.map(({ name, detail, icon: Icon, image, accent }) => (
-              <article key={name} className="group relative flex min-h-[390px] flex-col overflow-hidden rounded-2xl border shadow-xl shadow-[#643b9f]/10 transition duration-300 hover:-translate-y-2 hover:shadow-2xl" style={{ borderColor: `${accent}55`, backgroundColor: "#ffffff" }}>
+            {apps.map(({ name, detail, href, icon: Icon, image, accent }) => (
+              <Link prefetch={false} href={href} key={name} aria-label={`Explore Odoo ${name}`} className="group relative flex min-h-[390px] flex-col overflow-hidden rounded-2xl border shadow-xl shadow-[#643b9f]/10 transition duration-300 hover:-translate-y-2 hover:shadow-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#643b9f] focus-visible:ring-offset-4" style={{ borderColor: `${accent}55`, backgroundColor: "#ffffff" }}>
                 <div className="relative h-56 overflow-hidden bg-slate-100">
                   <Image
                     src={image}
@@ -129,7 +129,7 @@ export default async function OdooHomePage() {
                   <p className="mt-2 text-sm leading-6 text-slate-600">{detail}</p>
                   <div className="absolute inset-x-6 bottom-0 h-px opacity-80" style={{ backgroundColor: accent }} />
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         </div>
@@ -141,7 +141,7 @@ export default async function OdooHomePage() {
           <div className="max-w-xl">
             <h2 className="text-[clamp(1.5rem,3.4vw,2.8rem)] font-medium leading-[1.2] tracking-[-0.045em]">Industry-aware delivery</h2>
             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-200">Odoo is modular. Your implementation should be too. We shape the application mix and rollout around the processes, controls, and pace of your organization.</p>
-            <Link href="#contact" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#4c2d7d] shadow-xl shadow-black/20 transition hover:-translate-y-1 hover:bg-[#f7f2ff]">
+            <Link href="/odoo/contact" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#4c2d7d] shadow-xl shadow-black/20 transition hover:-translate-y-1 hover:bg-[#f7f2ff]">
               Discuss your industry needs <ArrowRight size={18} />
             </Link>
           </div>
@@ -196,9 +196,9 @@ export default async function OdooHomePage() {
           <div className="relative max-w-3xl">
             <h2 className="max-w-3xl text-[clamp(1.5rem,3.4vw,2.8rem)] font-medium leading-[1.2] tracking-[-0.045em]">Tell us what you want your business systems to do better.</h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">We&apos;ll help you identify the right Odoo starting point, scope, and rollout path for your organization.</p>
-            <a href="mailto:hello@agsuitetech.com?subject=Odoo%20Consultation%20Request" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#643b9f] shadow-xl transition hover:-translate-y-1 hover:bg-[#f9f4f8]">
+            <Link href="#contact-form" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-[#643b9f] shadow-xl transition hover:-translate-y-1 hover:bg-[#f9f4f8]">
               Start a conversation <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -207,7 +207,9 @@ export default async function OdooHomePage() {
 
       <FAQ variant="odoo" layout="sidebar" id="faq" />
 
-      <FooterContactForm platform="Odoo" />
+      <div id="contact-form" className="scroll-mt-36">
+        <FooterContactForm platform="Odoo" />
+      </div>
     </div>
   );
 }

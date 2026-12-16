@@ -60,12 +60,43 @@ export default function OdooServiceTemplate({ service }: { service: OdooServiceC
             </div>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, scale: 0.96, y: 24 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="relative mx-auto w-full max-w-[660px]">
-            <div className="absolute -inset-8 rounded-[3rem] bg-gradient-to-br from-[#714b67]/25 via-violet-300/10 to-transparent blur-2xl" />
-            <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem] bg-[#eee7ed] shadow-[0_30px_80px_rgba(71,38,64,0.22)]">
+          <motion.div initial={{ opacity: 0, scale: 0.96, y: 24 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="relative mx-auto w-full max-w-[660px] pb-10 pt-3 sm:px-3">
+            <div className="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-br from-[#714b67]/20 via-violet-300/10 to-transparent blur-2xl" />
+            <div className="relative aspect-[16/10] overflow-hidden rounded-[1.85rem] border-[3px] border-[#714b67]/35 bg-[#eee7ed] shadow-[0_24px_65px_rgba(71,38,64,0.22)] ring-2 ring-white/80">
               <Image src={service.image} alt={`${service.name} services from AGSuite`} fill priority className="object-cover object-center transition duration-700 hover:scale-[1.03]" sizes="(max-width: 1024px) 100vw, 50vw" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#25101f]/15 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#25101f]/25 via-transparent to-transparent" />
             </div>
+
+            {service.heroCards[0] && (
+              <div className="absolute right-4 top-0 z-10 flex items-center gap-2.5 rounded-full border border-[#714b67]/25 bg-white/95 px-4 py-2 shadow-lg shadow-[#35202f]/12 backdrop-blur sm:right-6">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#714b67]" />
+                <span className="text-xs font-black text-[#714b67]">{service.heroCards[0].value}</span>
+                <span className="text-xs font-semibold text-slate-600">{service.heroCards[0].label}</span>
+              </div>
+            )}
+
+            {(service.heroCards[1] || service.heroCards[2]) && (
+              <div className="absolute inset-x-4 bottom-0 z-10 mx-auto grid max-w-[520px] grid-cols-2 gap-3 sm:inset-x-10">
+                {service.heroCards[1] && (
+                  <div className="flex items-center gap-3.5 rounded-2xl border border-[#714b67]/20 bg-white/95 px-4 py-3.5 shadow-xl shadow-[#35202f]/15 backdrop-blur">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#714b67]/12 text-[#714b67]">
+                      <CircleCheckBig className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="text-base font-black leading-tight text-slate-900">{service.heroCards[1].value}</p>
+                      <p className="mt-0.5 text-xs font-medium text-slate-500">{service.heroCards[1].label}</p>
+                    </div>
+                  </div>
+                )}
+
+                {service.heroCards[2] && (
+                  <div className="flex flex-col justify-center rounded-2xl border border-white/20 bg-gradient-to-br from-[#714b67] to-[#4a2944] px-5 py-3.5 text-white shadow-xl shadow-[#35202f]/25">
+                    <p className="text-base font-black leading-tight">{service.heroCards[2].value}</p>
+                    <p className="mt-0.5 text-xs font-medium text-purple-100/90">{service.heroCards[2].label}</p>
+                  </div>
+                )}
+              </div>
+            )}
           </motion.div>
         </div>
       </section>
@@ -86,7 +117,7 @@ export default function OdooServiceTemplate({ service }: { service: OdooServiceC
           <motion.div initial={{ opacity: 0, x: -28 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }} className="relative">
             <div className="absolute -left-5 -top-5 h-36 w-36 rounded-full bg-violet-200/60 blur-3xl" />
             <div className="relative aspect-[3/2] overflow-hidden rounded-[2rem] bg-[#f3edf2] shadow-2xl shadow-[#714b67]/15">
-              <Image src={service.image} alt={`${service.name} overview`} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 48vw" />
+              <Image src={service.overviewImage} alt={`${service.name} overview`} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 48vw" />
             </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 28 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }}>

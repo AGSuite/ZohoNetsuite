@@ -55,12 +55,43 @@ export default function OdooIndustryTemplate({ industry }: { industry: OdooIndus
               <Link href="#workflows" className="inline-flex items-center rounded-full border border-slate-300 bg-white px-7 py-4 font-bold text-slate-800 transition hover:border-[#714b67] hover:text-[#714b67]">Explore industry workflows</Link>
             </div>
           </motion.div>
-          <motion.div initial={{ opacity: 0, scale: 0.96, y: 24 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="relative mx-auto w-full max-w-[660px]">
-            <div className="absolute -inset-8 rounded-[3rem] bg-gradient-to-br from-[#714b67]/25 via-violet-300/10 to-transparent blur-2xl" />
-            <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem] bg-[#eee7ed] shadow-[0_30px_80px_rgba(71,38,64,0.22)]">
+          <motion.div initial={{ opacity: 0, scale: 0.96, y: 24 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.75, delay: 0.1 }} className="relative mx-auto w-full max-w-[660px] pb-10 pt-3 sm:px-3">
+            <div className="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-br from-[#714b67]/20 via-violet-300/10 to-transparent blur-2xl" />
+            <div className="relative aspect-[16/10] overflow-hidden rounded-[1.85rem] border-[3px] border-[#714b67]/35 bg-[#eee7ed] shadow-[0_24px_65px_rgba(71,38,64,0.22)] ring-2 ring-white/80">
               <Image src={industry.image} alt={`Odoo solutions for ${industry.name}`} fill priority className="object-cover object-center transition duration-700 hover:scale-[1.03]" sizes="(max-width: 1024px) 100vw, 50vw" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#25101f]/15 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#25101f]/25 via-transparent to-transparent" />
             </div>
+
+            {industry.heroCards[0] && (
+              <div className="absolute left-4 top-0 z-10 flex items-center gap-2.5 rounded-full border border-[#714b67]/25 bg-white/95 px-4 py-2 shadow-lg shadow-[#35202f]/12 backdrop-blur sm:left-6">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#714b67]" />
+                <span className="text-xs font-black text-[#714b67]">{industry.heroCards[0].value}</span>
+                <span className="text-xs font-semibold text-slate-600">{industry.heroCards[0].label}</span>
+              </div>
+            )}
+
+            {(industry.heroCards[1] || industry.heroCards[2]) && (
+              <div className="absolute inset-x-4 bottom-0 z-10 mx-auto grid max-w-[520px] grid-cols-2 gap-3 sm:inset-x-10">
+                {industry.heroCards[1] && (
+                  <div className="flex items-center gap-3.5 rounded-2xl border border-[#714b67]/20 bg-white/95 px-4 py-3.5 shadow-xl shadow-[#35202f]/15 backdrop-blur">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#714b67]/12 text-[#714b67]">
+                      <CircleCheckBig className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="text-base font-black leading-tight text-slate-900">{industry.heroCards[1].value}</p>
+                      <p className="mt-0.5 text-xs font-medium text-slate-500">{industry.heroCards[1].label}</p>
+                    </div>
+                  </div>
+                )}
+
+                {industry.heroCards[2] && (
+                  <div className="flex flex-col justify-center rounded-2xl border border-white/20 bg-gradient-to-br from-[#714b67] to-[#4a2944] px-5 py-3.5 text-white shadow-xl shadow-[#35202f]/25">
+                    <p className="text-base font-black leading-tight">{industry.heroCards[2].value}</p>
+                    <p className="mt-0.5 text-xs font-medium text-purple-100/90">{industry.heroCards[2].label}</p>
+                  </div>
+                )}
+              </div>
+            )}
           </motion.div>
         </div>
       </section>
@@ -71,7 +102,7 @@ export default function OdooIndustryTemplate({ industry }: { industry: OdooIndus
 
       <section id="overview" className="scroll-mt-40 px-6 py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[0.95fr_1.05fr]">
-          <motion.div initial={{ opacity: 0, x: -28 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }} className="relative"><div className="absolute -left-5 -top-5 h-36 w-36 rounded-full bg-violet-200/60 blur-3xl" /><div className="relative aspect-[3/2] overflow-hidden rounded-[2rem] bg-[#f3edf2] shadow-2xl shadow-[#714b67]/15"><Image src={industry.image} alt={`${industry.name} operational overview`} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 48vw" /></div></motion.div>
+          <motion.div initial={{ opacity: 0, x: -28 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }} className="relative"><div className="absolute -left-5 -top-5 h-36 w-36 rounded-full bg-violet-200/60 blur-3xl" /><div className="relative aspect-[3/2] overflow-hidden rounded-[2rem] bg-[#f3edf2] shadow-2xl shadow-[#714b67]/15"><Image src={industry.overviewImage} alt={`${industry.name} operational overview`} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 48vw" /></div></motion.div>
           <motion.div initial={{ opacity: 0, x: 28 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.2 }}><p className="text-sm font-black uppercase tracking-[0.2em] text-[#714b67]">Industry overview</p><h2 className="mt-4 text-[clamp(1.8rem,3.8vw,3rem)] font-medium leading-tight tracking-[-0.04em]">{industry.overviewTitle}</h2><div className="mt-7 space-y-5 text-base leading-8 text-slate-600 sm:text-lg">{industry.overviewParagraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></motion.div>
         </div>
       </section>

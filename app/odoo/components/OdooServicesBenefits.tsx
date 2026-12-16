@@ -162,8 +162,8 @@ export default function OdooServicesBenefits() {
                 transition={{ duration: 0.5, delay: (index % 4) * 0.06 }}
                 onMouseEnter={() => setActiveService(index)}
                 onFocusCapture={() => setActiveService(index)}
-                className={`group relative h-[430px] overflow-hidden rounded-2xl border border-white/10 shadow-xl transition-all duration-500 focus-within:ring-2 focus-within:ring-[#a78bfa] ${
-                  isActive ? "z-10 scale-[1.02] shadow-2xl shadow-[#643b9f]/25" : "opacity-95 hover:opacity-100"
+                className={`group relative h-[430px] overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xl transition-all duration-500 focus-within:ring-2 focus-within:ring-[#a78bfa] ${
+                  isActive ? "z-10 scale-[1.02] border-[#a78bfa]/70 shadow-2xl shadow-[#643b9f]/25" : "opacity-95 hover:border-[#643b9f]/35 hover:opacity-100"
                 }`}
               >
                 <div className={`absolute inset-0 z-0 transition-opacity duration-500 ${isActive ? "md:opacity-0" : "opacity-100"}`}>
@@ -172,7 +172,7 @@ export default function OdooServicesBenefits() {
                     alt={`${service.title} service`}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                    className="object-contain object-center rounded-xl p-3 ring-1 ring-slate-200/80 transition-transform duration-700 group-hover:scale-[1.02]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-black/5" />
                 </div>

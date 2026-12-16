@@ -38,7 +38,7 @@ export default function OdooGrowthLeadMagnet() {
               ))}
             </ul>
 
-            <Link href="#contact" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-[#714b67] px-7 py-4 font-bold text-white shadow-xl shadow-[#714b67]/20 transition hover:-translate-y-1 hover:bg-[#5d3d56]">
+            <Link href="/odoo/free-consultation" className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-[#714b67] px-7 py-4 font-bold text-white shadow-xl shadow-[#714b67]/20 transition hover:-translate-y-1 hover:bg-[#5d3d56]">
               Start your Odoo journey <ArrowRight size={18} />
             </Link>
           </div>

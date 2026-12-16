@@ -4,6 +4,8 @@ export interface OdooServiceContent {
   title: string;
   description: string;
   image: string;
+  overviewImage: string;
+  heroCards: { value: string; label: string }[];
   overviewTitle: string;
   overviewParagraphs: string[];
   highlights: Array<{ value: string; label: string }>;
@@ -23,7 +25,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Consulting",
     title: "Build the Right Odoo Roadmap Before You Configure",
     description: "Turn business priorities into a practical Odoo strategy, solution architecture, and phased rollout plan built for measurable results.",
-    image: `${imageRoot}/odoo-consulting-v2.webp`,
+    image: "/images/odoo-services/hero/consulting.jpg",
+    overviewImage: `${imageRoot}/odoo-consulting-v2.webp`,
+    heroCards: [
+      { value: "Fit-Gap", label: "Process mapping" },
+      { value: "Phased", label: "Rollout roadmap" },
+      { value: "ROI", label: "Module scoping" },
+    ],
     overviewTitle: "Clarity before configuration",
     overviewParagraphs: [
       "A successful Odoo program starts with a clear understanding of your processes, priorities, constraints, and desired outcomes—not a list of features.",
@@ -65,7 +73,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Implementation",
     title: "Launch Odoo with a Controlled, Business-Ready Plan",
     description: "Configure, validate, and launch Odoo around your real processes with clear milestones, accountable delivery, and confident users.",
-    image: `${imageRoot}/odoo-implementation-v2.webp`,
+    image: "/images/odoo-services/hero/implementation.jpg",
+    overviewImage: `${imageRoot}/odoo-implementation-v2.webp`,
+    heroCards: [
+      { value: "End-to-End", label: "ERP deployment" },
+      { value: "UAT", label: "Validated go-live" },
+      { value: "100%", label: "Workflow alignment" },
+    ],
     overviewTitle: "From requirements to a dependable go-live",
     overviewParagraphs: ["Odoo implementation is more than technical configuration. It requires strong process decisions, reliable data, practical testing, and users who are ready to work differently.", "AGSuite manages the complete journey—from discovery and solution design through configuration, migration, testing, training, cutover, and post-go-live stabilization."],
     highlights: [{ value: "01", label: "Structured delivery" }, { value: "02", label: "Validated data" }, { value: "03", label: "Confident go-live" }],
@@ -88,7 +102,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Customization",
     title: "Adapt Odoo Without Losing Control or Upgradeability",
     description: "Tailor Odoo workflows, screens, approvals, reports, and modules where standard configuration cannot fully support your business.",
-    image: `${imageRoot}/odoo-customization-v2.webp`,
+    image: "/images/odoo-services/hero/customization.jpg",
+    overviewImage: `${imageRoot}/odoo-customization-v2.webp`,
+    heroCards: [
+      { value: "Clean", label: "Modular code" },
+      { value: "Custom", label: "Forms & approvals" },
+      { value: "Upgrade", label: "Safe architecture" },
+    ],
     overviewTitle: "Purposeful customization that stays maintainable",
     overviewParagraphs: ["Customization should solve a defined business need—not recreate legacy complexity inside a modern platform.", "AGSuite first evaluates configuration and process alternatives, then designs focused extensions using clean development standards, documentation, testing, and upgrade-aware architecture."],
     highlights: [{ value: "01", label: "Business-fit workflows" }, { value: "02", label: "Upgrade-aware design" }, { value: "03", label: "Tested extensions" }],
@@ -104,7 +124,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Integration",
     title: "Connect Odoo with the Systems Your Business Depends On",
     description: "Create secure, reliable data flows between Odoo and commerce, payments, logistics, banking, productivity, and legacy platforms.",
-    image: `${imageRoot}/odoo-integration-v2.webp`,
+    image: "/images/odoo-services/hero/integration.jpg",
+    overviewImage: `${imageRoot}/odoo-integration-v2.webp`,
+    heroCards: [
+      { value: "REST/API", label: "Real-time sync" },
+      { value: "Zero", label: "Manual re-entry" },
+      { value: "Unified", label: "Connected stack" },
+    ],
     overviewTitle: "Connected systems, consistent operations",
     overviewParagraphs: ["Disconnected applications create duplicate effort, delayed decisions, and unreliable data. The right integration makes Odoo part of a coordinated business ecosystem.", "AGSuite designs integrations around business events, data ownership, exception handling, security, and monitoring—not just endpoints."],
     highlights: [{ value: "01", label: "Reliable data flows" }, { value: "02", label: "Secure architecture" }, { value: "03", label: "Visible exceptions" }],
@@ -120,7 +146,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Data Migration",
     title: "Move Business-Critical Data into Odoo with Confidence",
     description: "Clean, map, validate, reconcile, and migrate the data your teams need through a controlled and auditable cutover process.",
-    image: `${imageRoot}/odoo-data-migration-v2.webp`,
+    image: "/images/odoo-services/hero/data-migration.jpg",
+    overviewImage: `${imageRoot}/odoo-data-migration-v2.webp`,
+    heroCards: [
+      { value: "Clean", label: "Mapped records" },
+      { value: "Tally/XL", label: "Legacy import" },
+      { value: "100%", label: "Reconciled cutover" },
+    ],
     overviewTitle: "Migration built around accuracy and continuity",
     overviewParagraphs: ["Reliable Odoo operations depend on reliable data. Migration must address quality, ownership, transformation rules, reconciliation, and cutover—not simply import files.", "AGSuite uses staged trial migrations and business validation to reduce surprises before production go-live."],
     highlights: [{ value: "01", label: "Cleansed source data" }, { value: "02", label: "Trial migrations" }, { value: "03", label: "Reconciled results" }],
@@ -136,7 +168,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Version Upgrade",
     title: "Upgrade Odoo Safely Without Disrupting Operations",
     description: "Modernize your Odoo environment while protecting critical data, integrations, custom modules, user workflows, and business continuity.",
-    image: `${imageRoot}/odoo-version-upgrade-v2.webp`,
+    image: "/images/odoo-services/hero/version-upgrade.jpg",
+    overviewImage: `${imageRoot}/odoo-version-upgrade-v2.webp`,
+    heroCards: [
+      { value: "Zero", label: "Data loss" },
+      { value: "Tested", label: "Module migration" },
+      { value: "Latest", label: "Odoo release" },
+    ],
     overviewTitle: "A controlled path to a modern Odoo platform",
     overviewParagraphs: ["An Odoo upgrade affects much more than the core application. Custom code, integrations, reports, data, infrastructure, and user behavior all require structured review.", "AGSuite assesses the full environment, resolves compatibility issues, rehearses the upgrade, supports business testing, and plans cutover around operational risk."],
     highlights: [{ value: "01", label: "Compatibility review" }, { value: "02", label: "Rehearsed cutover" }, { value: "03", label: "Protected continuity" }],
@@ -152,7 +190,13 @@ export const odooServices: OdooServiceContent[] = [
     name: "Odoo Training & Adoption",
     title: "Help Every Team Use Odoo with Confidence",
     description: "Prepare administrators, process owners, and end users with role-based learning grounded in their real daily responsibilities.",
-    image: `${imageRoot}/odoo-training-adoption-v2.webp`,
+    image: "/images/odoo-services/hero/training-adoption.jpg",
+    overviewImage: `${imageRoot}/odoo-training-adoption-v2.webp`,
+    heroCards: [
+      { value: "Role-Based", label: "Team workshops" },
+      { value: "Hands-On", label: "Live scenarios" },
+      { value: "Fast", label: "User adoption" },
+    ],
     overviewTitle: "Turn a successful launch into lasting adoption",
     overviewParagraphs: ["Technology creates value only when people understand how and why to use it. Generic demonstrations are rarely enough for lasting change.", "AGSuite builds training around configured workflows, user roles, common scenarios, exceptions, and measurable adoption needs."],
     highlights: [{ value: "01", label: "Role-based learning" }, { value: "02", label: "Real scenarios" }, { value: "03", label: "Lasting adoption" }],
@@ -169,6 +213,12 @@ export const odooServices: OdooServiceContent[] = [
     title: "Keep Odoo Reliable, Secure, and Continuously Improving",
     description: "Give users dependable support while proactively managing platform health, enhancements, releases, and changing business needs.",
     image: `${imageRoot}/odoo-managed-support-v2.webp`,
+    overviewImage: "/images/odoo-services/odoo-managed-support-dashboard.webp",
+    heroCards: [
+      { value: "SLA", label: "Backed support" },
+      { value: "Proactive", label: "System monitoring" },
+      { value: "Ongoing", label: "Enhancements" },
+    ],
     overviewTitle: "Support that goes beyond fixing tickets",
     overviewParagraphs: ["After go-live, Odoo must keep pace with changing teams, processes, integrations, and priorities. Reactive support alone cannot protect long-term value.", "AGSuite combines functional assistance, technical resolution, platform monitoring, controlled enhancements, and regular service reviews in one managed model."],
     highlights: [{ value: "01", label: "Responsive helpdesk" }, { value: "02", label: "Proactive monitoring" }, { value: "03", label: "Continuous improvement" }],

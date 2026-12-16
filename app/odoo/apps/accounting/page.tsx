@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import OdooAppTemplate from "@/app/odoo/components/apps/OdooAppProductTemplate";
+import OdooAccountingExperience from "./OdooAccountingExperience";
 
 export const metadata: Metadata = {
   title: "Odoo Accounting Implementation & Consulting",
@@ -59,45 +59,6 @@ const capabilities = [
   },
 ];
 
-const benefits = [
-  {
-    title: "Instant visibility into financial health",
-    description: "Eliminate month-end surprises. Dynamic dashboards and real-time ledgers give leadership continuous clarity on cash position, revenue, and margins.",
-    points: ["Live Balance Sheet & P&L", "Real-time cash flow monitoring", "Audit-ready transaction trails", "Instant drill-down to journal items"],
-    image: "/images/Dashboard/odoo_command_dashboard.webp",
-  },
-  {
-    title: "Faster period closes",
-    description: "Automate repetitive reconciliation, recurring entries, and accruals to cut the monthly financial close from weeks to a few days.",
-    points: ["Rule-based bank matching", "Automated recurring journals", "One-click period locking", "Pre-configured tax filing reports"],
-    image: "/images/people/person_using_odoo.webp",
-  },
-  {
-    title: "Seamless operational-to-financial flow",
-    description: "Every sales shipment, purchase receipt, and inventory change posts automatically into the ledger with less manual data re-entry.",
-    points: ["3-way purchase matching", "Real-time stock valuation", "Sales order to invoice sync", "Elimination of double entries"],
-    image: "/images/Dashboard/odoo_live_operations_dashboard.webp",
-  },
-  {
-    title: "Stronger cash flow & faster collections",
-    description: "Shorten Days Sales Outstanding (DSO) through automated invoice delivery, embedded digital payment links, and scheduled dunning reminders.",
-    points: ["Automated follow-up emails", "Embedded digital pay buttons", "Integrated customer portal", "Real-time aging analysis"],
-    image: "/images/Dashboard/accounting and planing dashboard.webp",
-  },
-  {
-    title: "Built-in statutory compliance & auditability",
-    description: "Ensure stronger compliance controls with local tax rules, e-invoicing mandates, IFRS/GAAP standards, and tamper-evident audit trails.",
-    points: ["Country fiscal localizations", "Automated GST/VAT calculation", "E-way bill & e-invoicing ready", "Immutable audit log tracking"],
-    image: "/images/people/odoo_team_collaboration_customization.webp",
-  },
-  {
-    title: "Enterprise scalability for multi-entity businesses",
-    description: "Easily onboard new branches, global subsidiaries, and regional entities with consolidated reporting and inter-company reconciliation.",
-    points: ["Multi-subsidiary architecture", "Automated inter-company journals", "Consolidated group reporting", "Centralized treasury oversight"],
-    image: "/images/people/people_using_odoo.webp",
-  },
-];
-
 const faqs = [
   {
     q: "What is Odoo Accounting and what features does it include?",
@@ -134,37 +95,5 @@ const faqs = [
 ];
 
 export default function OdooAccountingPage() {
-  return (
-    <OdooAppTemplate
-      appName="Odoo Accounting"
-      appLogo="/images/odoo-apps/accounting.svg"
-      title="Odoo Accounting for Real-Time Finance and Compliance"
-      description="Manage receivables, payables, bank reconciliation, taxes, assets, multi-currency transactions, and financial reporting in a ledger connected to business operations."
-      heroImage="/images/odoo-apps/generated/odoo-accounting-dashboard-hero.webp"
-      transparentHero
-      overviewImage="/images/odoo-apps/generated/odoo-accounting-overview-dashboard.webp"
-      overviewBestFitBelowImage
-      overviewTitle="Financial clarity that keeps pace with your business execution"
-      overviewParagraphs={[
-        "Odoo Accounting bridges the traditional divide between daily business operations and financial bookkeeping. Because it connects natively with Odoo Sales, Purchasing, Inventory, and Subscriptions, transactions post automatically to your chart of accounts without manual re-entry or reconciliation bottlenecks.",
-        "Whether managing complex multi-currency transactions, reconciling thousands of bank statement lines with AI matching, or consolidating multi-company ledgers under statutory compliance frameworks, Odoo Accounting gives finance leaders full auditability and up-to-the-minute operational intelligence.",
-      ]}
-      heroCards={[
-        { value: "Real-time", label: "Ledger accuracy" },
-        { value: "Rules", label: "Bank matching" },
-        { value: "Multi", label: "Currency & company" },
-      ]}
-      capabilities={capabilities}
-      benefits={benefits}
-      engagementPoints={[
-        "Chart of accounts design & review",
-        "Fiscal localization & tax setup",
-        "Historical ledger & data migration",
-        "Bank feeds & payment gateways",
-        "Inventory & sales accounting integration",
-        "Finance team training & go-live support",
-      ]}
-      faqs={faqs}
-    />
-  );
+  return <OdooAccountingExperience capabilities={capabilities} faqs={faqs} />;
 }
