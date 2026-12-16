@@ -4,7 +4,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
-import { comparisonButton, redGradient } from '../netsuite-vs-sap-business-one/buttonStyles';
+import { comparisonButton, redGradient } from '@/app/(netsuite-solutions)/oracle-netsuite-vs-sap-business-one/buttonStyles';
+import { NETSUITE_COMPARISON_PATH } from '@/app/lib/routes';
 import { navItemsNetSuite as navItems } from '@/app/components/navDataNetSuite';
 
 import dynamic from 'next/dynamic';
@@ -61,7 +62,7 @@ const NavbarNetSuite = () => {
     setOpenNavbar(!openNavbar);
   };
 
-  const isComparison = pathname === '/netsuite/netsuite-vs-sap-business-one';
+  const isComparison = pathname === NETSUITE_COMPARISON_PATH;
   const visibleItems = isComparison ? comparisonItems : navItems;
   const desktopMenu = (
     <nav className="hidden lg:flex items-center gap-1">

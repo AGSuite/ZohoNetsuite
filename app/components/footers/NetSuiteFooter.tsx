@@ -1,5 +1,6 @@
 "use client";
 import { usePathname } from "next/navigation";
+import { NETSUITE_COMPARISON_PATH } from "@/app/lib/routes";
 import Link from "next/link";
 import Image from "next/image";
 import LocalizationFooter from "@/app/agsuite-india-localization-for-netsuite/components/LocalizationFooter";
@@ -9,7 +10,7 @@ export default function NetSuiteFooter() {
     const isStudio = pathname?.includes('/studio');
 
     if (isStudio) return null;
-    if (pathname === "/netsuite/netsuite-vs-sap-business-one") return <LocalizationFooter reserveScrollButtonSpace />;
+    if (pathname === NETSUITE_COMPARISON_PATH) return <LocalizationFooter reserveScrollButtonSpace />;
 
     return (
 

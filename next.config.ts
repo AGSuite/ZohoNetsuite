@@ -94,6 +94,11 @@ const nextConfig: NextConfig = {
       { source: '/index.html', destination: '/', permanent: true },
       { source: '/index', destination: '/', permanent: true },
       { source: '/netsuite/solutions', destination: '/netsuite-products', permanent: true },
+      {
+        source: '/netsuite/netsuite-vs-sap-business-one/:path*',
+        destination: '/oracle-netsuite-vs-sap-business-one/:path*',
+        permanent: true,
+      },
       { source: '/default-page', destination: '/netsuite', permanent: true },
       { source: '/default-page.php', destination: '/netsuite', permanent: true },
       { source: '/demo', destination: '/netsuite', permanent: true },

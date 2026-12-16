@@ -3,6 +3,7 @@
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight } from "lucide-react";
+import { NETSUITE_COMPARISON_PATH } from "@/app/lib/routes";
 import { comparisonButton } from "./buttonStyles";
 import styles from "./comparison.module.css";
 
@@ -46,7 +47,7 @@ export default function ComparisonLeadForm() {
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.message || "Unable to submit");
-      router.push("/netsuite/netsuite-vs-sap-business-one/thank-you");
+      router.push(`${NETSUITE_COMPARISON_PATH}/thank-you`);
     } catch (error) {
       setStatus(error instanceof Error ? error.message : "Please try again.");
       setLoading(false);

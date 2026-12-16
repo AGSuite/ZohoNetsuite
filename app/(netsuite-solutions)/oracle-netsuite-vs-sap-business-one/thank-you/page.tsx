@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
+import { NETSUITE_COMPARISON_PATH } from "@/app/lib/routes";
 
-export const metadata: Metadata = { title: "Thank You | NetSuite vs SAP Business One Guide", robots: { index: false, follow: false } };
+export const metadata: Metadata = {
+  title: "Thank You | NetSuite vs SAP Business One Guide",
+  alternates: { canonical: `${NETSUITE_COMPARISON_PATH}/thank-you` },
+  robots: { index: false, follow: false },
+};
 
 export default function ThankYouPage() {
   const guideUrl = process.env.NETSUITE_SAP_COMPARISON_GUIDE_URL;

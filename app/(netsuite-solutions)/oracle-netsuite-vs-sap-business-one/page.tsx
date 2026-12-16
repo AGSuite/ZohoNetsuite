@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { NETSUITE_COMPARISON_PATH } from "@/app/lib/routes";
+import { SITE_URL } from "@/app/lib/seo";
 import { ArrowRight, ChartNoAxesCombined, ClipboardCheck, Workflow } from "lucide-react";
 import ComparisonLeadForm, { GuideHighlightButton } from "./ComparisonLeadForm";
 import ComparisonExplorer from "./ComparisonExplorer";
 import ClientCarousel from "./ClientCarousel";
 import { comparisonButton } from "./buttonStyles";
 
+const comparisonUrl = `${SITE_URL}${NETSUITE_COMPARISON_PATH}`;
+
 export const metadata: Metadata = {
-  title: "Oracle NetSuite vs SAP Business One | AGSuite Technologies",
+  title: "Oracle NetSuite vs SAP Business One",
   description: "Compare Oracle NetSuite and SAP Business One across cloud deployment, financial management, scalability, reporting, and global operations.",
   keywords: ["Oracle NetSuite vs SAP Business One", "NetSuite vs SAP B1", "ERP comparison guide", "Cloud ERP comparison", "NetSuite ERP", "SAP Business One", "ERP consulting"],
-  alternates: { canonical: "https://www.agsuitetech.com/netsuite/netsuite-vs-sap-business-one" },
-  openGraph: { title: "Oracle NetSuite vs SAP Business One", description: "Evaluate two ERP approaches against the requirements that matter to your next stage of growth.", url: "https://www.agsuitetech.com/netsuite/netsuite-vs-sap-business-one", type: "website" },
+  alternates: { canonical: comparisonUrl },
+  openGraph: { title: "Oracle NetSuite vs SAP Business One", description: "Evaluate two ERP approaches against the requirements that matter to your next stage of growth.", url: comparisonUrl, type: "website" },
 };
 
 const testimonials = [
@@ -45,7 +49,7 @@ export default function NetSuiteVsSapPage() {
               Oracle NetSuite vs SAP Business One
             </h1>
             <p className="mt-4 text-lg font-medium leading-snug text-sky-100 sm:text-xl">
-              Discover why Oracle NetSuite stands out as a smarter, more scalable alternative to SAP Business One
+              Discover why Oracle NetSuite stands out as a efficient, more scalable alternative to SAP Business One
             </p>
             <p className="mt-2 max-w-2xl leading-7 text-slate-200">
               Explore the differences between Oracle NetSuite and SAP Business One across growth, operational control, financial visibility, and long-term flexibility.

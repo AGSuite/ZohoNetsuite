@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { NETSUITE_COMPARISON_PATH } from "./lib/routes";
 import { SITE_URL, NETSUITE_PAGES, ZOHO_PAGES, INDUSTRY_PAGES } from "./lib/seo";
 import { getPostsForSitemap } from "../sanity/lib/fetch";
 import { getZohoPostsForSitemap } from "../sanity/lib/zohoFetch";
@@ -96,7 +97,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}/netsuite/netsuite-vs-sap-business-one`,
+      url: `${SITE_URL}${NETSUITE_COMPARISON_PATH}`,
       changeFrequency: "monthly",
       priority: 0.8,
     },
