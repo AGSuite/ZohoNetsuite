@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
+import { comparisonButton } from "./buttonStyles";
 
 export default function ComparisonLeadForm() {
   const router = useRouter();
@@ -37,19 +38,45 @@ export default function ComparisonLeadForm() {
     }
   }
 
+  const field = "mt-1 block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-base font-normal outline-none focus:border-sky-700 focus:ring-1 focus:ring-sky-700";
+
   return (
-    <form onSubmit={submit} className="rounded-[2rem] border border-white/20 bg-white p-5 text-slate-950 shadow-2xl sm:p-6" aria-label="Comparison guide form">
-      <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#ba4b35]">Free guide</p>
-      <h2 className="mt-2 text-2xl font-semibold tracking-tight">Get Your Comparison Guide</h2>
-      <p className="mt-2 text-sm leading-6 text-slate-600">Use your business email and we’ll send the guide after submission.</p>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <label className="text-sm font-semibold">First name<input name="firstName" required autoComplete="given-name" className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#ba4b35]" /></label>
-        <label className="text-sm font-semibold">Last name<input name="lastName" required autoComplete="family-name" className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#ba4b35]" /></label>
+    <form
+      id="guide-form"
+      tabIndex={-1}
+      onSubmit={submit}
+      className="scroll-mt-24 rounded-xl border border-slate-100 bg-[#f6f8fc] p-5 text-slate-950 shadow-xl sm:p-6"
+      aria-labelledby="guide-heading"
+    >
+      <h2 id="guide-heading" className="text-xl font-semibold tracking-tight xl:text-2xl">Get Your Comparison Guide</h2>
+      <p className="mt-1 text-sm leading-5 text-slate-600">Use your business email and we&apos;ll send the guide after submission.</p>
+      <div className="mt-4 grid grid-cols-2 gap-3 text-sm font-medium">
+        <label>First name<input name="firstName" required autoComplete="given-name" className={field} /></label>
+        <label>Last name<input name="lastName" required autoComplete="family-name" className={field} /></label>
+        <label className="col-span-2">
+          Business email
+          <input
+            type="email"
+            name="email"
+            required
+            autoComplete="email"
+            onInput={(event) => {
+              const input = event.currentTarget;
+              const blocked = freeEmailDomains.some((domain) => input.value.toLowerCase().endsWith(`@${domain}`));
+              input.setCustomValidity(blocked ? "Please use your company email address." : "");
+            }}
+            className={field}
+          />
+        </label>
       </div>
-      <label className="mt-4 block text-sm font-semibold">Business email<input type="email" name="email" required onBlur={(event) => { const value = event.currentTarget.value.toLowerCase(); if (freeEmailDomains.some((domain) => value.endsWith(`@${domain}`))) event.currentTarget.setCustomValidity("Please use your company email address."); else event.currentTarget.setCustomValidity(""); }} autoComplete="email" className="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal outline-none focus:border-[#ba4b35]" /></label>
-      <label className="mt-5 flex items-start gap-3 text-sm leading-6 text-slate-600"><input type="checkbox" name="consent" value="yes" required className="mt-1 h-4 w-4 accent-[#ba4b35]" />I accept the <a className="font-semibold text-[#9e3d2c] underline" href="/privacy-policy" target="_blank" rel="noreferrer">Privacy Policy</a>.</label>
-      {status && <p role="alert" className="mt-4 rounded-lg bg-red-50 p-3 text-sm text-red-700">{status}</p>}
-      <button disabled={loading} className="mt-6 w-full rounded-full bg-[#ba4b35] px-5 py-3.5 font-bold text-white transition hover:bg-[#9d3d2d] disabled:cursor-wait disabled:opacity-60">{loading ? "Sending…" : "Get My Comparison Guide"}</button>
+      <label className="mt-3 flex items-center gap-2 text-sm text-slate-600">
+        <input type="checkbox" name="consent" value="yes" required className="size-4 accent-sky-700" />
+        <span>I accept the <a className="font-semibold text-sky-800 underline" href="/privacy-policy" target="_blank" rel="noreferrer">Privacy Policy</a>.</span>
+      </label>
+      {status && <p role="alert" className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-700">{status}</p>}
+      <button disabled={loading} className={`${comparisonButton} mt-4 flex w-full text-sm disabled:cursor-wait disabled:opacity-60`}>
+        {loading ? "Sending..." : "Get Free Guide"}
+      </button>
     </form>
   );
 }

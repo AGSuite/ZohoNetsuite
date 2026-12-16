@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { redGradient } from "@/app/netsuite/netsuite-vs-sap-business-one/buttonStyles";
 
 const ScrollToTopButton = dynamic(
     () => import('./ScrollToTopButton'),
@@ -79,7 +80,7 @@ export default function ClientOverlays() {
             <SmoothScroll />
             <AnchorScrollHandler />
             <SocialSidebar />
-            <ScrollToTopButton />
+            <ScrollToTopButton appearance={pathname === "/netsuite/netsuite-vs-sap-business-one" ? `${redGradient} right-2 p-2.5 hover:brightness-90` : undefined} />
             <CookieConsentBanner />
         </>
     );

@@ -3,6 +3,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import { Menu, X } from 'lucide-react';
+import { comparisonButton, redGradient } from '../netsuite-vs-sap-business-one/buttonStyles';
 import { navItemsNetSuite as navItems } from '@/app/components/navDataNetSuite';
 
 import dynamic from 'next/dynamic';
@@ -10,16 +12,18 @@ import dynamic from 'next/dynamic';
 const DesktopDropdown = dynamic(() => import('./NavbarDropdowns').then(mod => mod.DesktopDropdown));
 const DesktopMegaMenu = dynamic(() => import('./NavbarDropdowns').then(mod => mod.DesktopMegaMenu));
 
-const SECTION_LABELS = ['ERP', 'CRM', 'Commerce'];
+const comparisonOrder = ['Solutions', 'Services', 'About Us'];
+const comparisonItems = navItems
+  .filter(({ title }) => comparisonOrder.includes(title))
+  .sort((a, b) => comparisonOrder.indexOf(a.title) - comparisonOrder.indexOf(b.title));
+const consultationButton = `${comparisonButton} whitespace-nowrap text-sm`;
 
 const NavbarNetSuite = () => {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [openMegaMenu, setOpenMegaMenu] = useState<string | null>('NETSUITE');
   const [openNavbar, setOpenNavbar] = useState(false);
   const [openMobileSection, setOpenMobileSection] = useState<string | null>(null);
-  const [openMobileSolution, setOpenMobileSolution] = useState<string>('NETSUITE');
   const [mounted, setMounted] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isDesktop, setIsDesktop] = useState(false);
   const closeTimeout = useRef<NodeJS.Timeout | null>(null);
@@ -32,7 +36,6 @@ const NavbarNetSuite = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
           setIsScrolled(window.scrollY > 10);
-          setScrolled(window.scrollY > 10);
           ticking = false;
         });
         ticking = true;
@@ -54,25 +57,130 @@ const NavbarNetSuite = () => {
   const isHomePage = pathname === '/' || pathname === '/netsuite';
   const alwaysScrolled = !isHomePage;
 
-  const toggleDropdown = (title: string) => {
-    setOpenDropdown(openDropdown === title ? null : title);
-  };
-
   const toggleNavbar = () => {
     setOpenNavbar(!openNavbar);
   };
 
-  const canonicalize = (label: string) => {
-    if (label.toLowerCase().includes('erp')) return 'ERP';
-    if (label.toLowerCase().includes('crm')) return 'CRM';
-    if (label.toLowerCase().includes('commerce')) return 'Commerce';
-    return label;
-  };
+  const isComparison = pathname === '/netsuite/netsuite-vs-sap-business-one';
+  const visibleItems = isComparison ? comparisonItems : navItems;
+  const desktopMenu = (
+    <nav className="hidden lg:flex items-center gap-1">
+      {visibleItems.map((item) => (
+        <div
+          key={item.title}
+          className="relative dropdown-container"
+          onKeyDown={!isComparison ? undefined : (event) => {
+            if (event.key === 'Escape') {
+              setOpenDropdown(null);
+              event.currentTarget.querySelector('button')?.focus();
+            }
+          }}
+          onBlur={!isComparison ? undefined : (event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) setOpenDropdown(null);
+          }}
+          onMouseEnter={() => {
+            if (closeTimeout.current) clearTimeout(closeTimeout.current);
+            setOpenDropdown(item.title);
+            if (item.title === 'Solutions') setOpenMegaMenu('NETSUITE');
+          }}
+          onMouseLeave={() => {
+            closeTimeout.current = setTimeout(() => {
+              setOpenDropdown(null);
+              setOpenMegaMenu(null);
+            }, 150);
+          }}
+        >
+          <button
+            type="button"
+            aria-expanded={openDropdown === item.title}
+            onClick={!isComparison ? undefined : () => {
+              if (item.title === 'Solutions') setOpenMegaMenu('NETSUITE');
+              setOpenDropdown(item.title);
+            }}
+            className={`flex items-center gap-1.5 whitespace-nowrap py-2 transition-colors ${isComparison
+              ? 'rounded-lg px-3 text-sm font-semibold text-slate-800 hover:bg-red-50 hover:text-red-700 aria-expanded:text-red-700 xl:px-4 xl:text-base'
+              : 'px-4 text-base font-medium text-gray-900 duration-300 hover:text-blue-600'}`}
+          >
+            {item.title}
+            {item.children.length > 0 && (
+              <svg className={`w-4 h-4 transition-transform duration-200 ${openDropdown === item.title ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+              </svg>
+            )}
+          </button>
 
-  const handleMegaMenuClick = (label: string) => {
-    setOpenMegaMenu(label);
-  };
+          {/* Dropdown for non-Solutions */}
+          {isDesktop && item.title !== 'Solutions' && item.children.length > 0 && openDropdown === item.title && (
+            <DesktopDropdown item={item} setOpenDropdown={setOpenDropdown} />
+          )}
 
+          {/* Mega Menu for Solutions */}
+          {isDesktop && item.title === 'Solutions' && openDropdown === 'Solutions' && (
+            <DesktopMegaMenu
+              item={item}
+              openMegaMenu={openMegaMenu}
+              setOpenMegaMenu={setOpenMegaMenu}
+              setOpenDropdown={setOpenDropdown}
+            />
+          )}
+        </div>
+      ))}
+
+    </nav>
+  );
+
+  if (isComparison) {
+    return (
+      <header className="sticky top-0 z-[100] bg-white text-[#102640] shadow-sm [&_.dropdown-container>.fixed]:max-h-[calc(100dvh-5rem)] [&_.dropdown-container>.fixed]:overflow-y-auto">
+        <div className="mx-auto grid h-20 max-w-[1450px] grid-cols-[1fr_auto_auto] items-center gap-3 px-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
+          <Link href="/netsuite" aria-label="AGSuite NetSuite home" className="justify-self-start" onClick={() => setOpenNavbar(false)}>
+            <Image src="/images/logos/agsuite-logo.webp" width={200} height={70} alt="AGSuite Technologies" priority className="h-[70px] w-28 object-contain sm:w-[200px]" />
+          </Link>
+          <div className="hidden items-center gap-4 md:flex xl:gap-8">
+            {desktopMenu}
+            <Link href="/netsuite/free-consultation" className={consultationButton + ' inline-flex'} onClick={() => setOpenNavbar(false)}>
+              Get Free Consultation
+            </Link>
+          </div>
+          <div className="col-start-3 flex items-center justify-end gap-3">
+            <Image
+              src="/images/netsuiteimages/netsuitelogos/netsuiteblack.webp"
+              width={384} height={117}
+              alt="Oracle NetSuite Solution Partner"
+              priority
+              className="h-11 w-24 object-contain min-[375px]:w-28 sm:w-[136px]"
+            />
+            <button type="button" aria-label="Toggle navigation" aria-expanded={openNavbar} aria-controls="comparison-links" onClick={toggleNavbar} className={`${redGradient} rounded-lg p-2 text-white lg:hidden`}>
+              {openNavbar ? <X /> : <Menu />}
+            </button>
+          </div>
+        </div>
+        {openNavbar && (
+          <nav id="comparison-links" aria-label="NetSuite mobile" className="absolute inset-x-0 top-20 max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain bg-white px-5 pb-5 shadow-lg lg:hidden">
+            {comparisonItems.map((item) => (
+              <details key={item.title} className="border-b border-slate-200">
+                <summary className="cursor-pointer py-4 font-semibold">{item.title}</summary>
+                {item.children.map((child) => (
+                  <div key={child.href} className="pl-3">
+                    <Link prefetch={false} href={child.href} className="block py-3 font-medium text-sky-800" onClick={toggleNavbar}>{child.label}</Link>
+                    {child.megaMenu?.categories.map((category) => (
+                      <details key={category.title} className="pl-3">
+                        <summary className="cursor-pointer py-3">{category.title}</summary>
+                        {category.items.map((link) => (
+                          <Link key={link.label} href={link.href} prefetch={false} onClick={toggleNavbar} className="block py-3 pl-4 text-sm text-slate-600">{link.label}</Link>
+                        ))}
+                      </details>
+                    ))}
+                  </div>
+                ))}
+              </details>
+            ))}
+            <Link href="/netsuite/free-consultation" className={consultationButton + ' mt-4 flex md:hidden'} onClick={toggleNavbar}>Get Free Consultation</Link>
+          </nav>
+        )}
+      </header>
+    );
+  }
   const isStudio = pathname.includes('/studio');
 
   if (isStudio) return null;
@@ -123,53 +231,7 @@ const NavbarNetSuite = () => {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-1">
-          {navItems.map((item, index) => (
-            <div
-              key={index}
-              className="relative dropdown-container"
-              onMouseEnter={() => {
-                if (closeTimeout.current) clearTimeout(closeTimeout.current);
-                setOpenDropdown(item.title);
-                if (item.title === 'Solutions') setOpenMegaMenu('NETSUITE');
-              }}
-              onMouseLeave={() => {
-                closeTimeout.current = setTimeout(() => {
-                  setOpenDropdown(null);
-                  setOpenMegaMenu(null);
-                }, 150);
-              }}
-            >
-              <button
-                className={`px-4 py-2 transition-colors duration-300 flex items-center gap-1.5 whitespace-nowrap text-base font-medium ${isScrolled || alwaysScrolled ? 'text-gray-900' : 'text-gray-900'
-                  } hover:text-blue-600`}
-              >
-                {item.title}
-                {item.children.length > 0 && (
-                  <svg className={`w-4 h-4 transition-transform duration-200 ${openDropdown === item.title ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                )}
-              </button>
-
-              {/* Dropdown for non-Solutions */}
-              {isDesktop && item.title !== 'Solutions' && item.children.length > 0 && openDropdown === item.title && (
-                <DesktopDropdown item={item} setOpenDropdown={setOpenDropdown} />
-              )}
-
-              {/* Mega Menu for Solutions */}
-              {isDesktop && item.title === 'Solutions' && openDropdown === 'Solutions' && (
-                <DesktopMegaMenu
-                  item={item}
-                  openMegaMenu={openMegaMenu}
-                  setOpenMegaMenu={setOpenMegaMenu}
-                  setOpenDropdown={setOpenDropdown}
-                />
-              )}
-            </div>
-          ))}
-
-        </nav>
+        {desktopMenu}
 
         {/* Right Buttons */}
         <div className="flex items-center gap-3 sm:gap-4">
@@ -241,7 +303,7 @@ const NavbarNetSuite = () => {
 
                 {openMobileSection === item.title && (
                   <div className="mt-2 space-y-1 pl-4">
-                    {item.children.map((child: any, i: number) => (
+                    {item.children.map((child, i) => (
                       <Link prefetch={false} key={i} href={child.href} className="block py-2 text-sm text-gray-600 font-medium" onClick={() => setOpenNavbar(false)}>{child.label}</Link>
                     ))}
                   </div>

@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function LocalizationFooter() {
+export default function LocalizationFooter({ reserveScrollButtonSpace = false }: { reserveScrollButtonSpace?: boolean }) {
   return (
     <footer className="bg-slate-900 border-t border-slate-800 text-slate-400 py-8 font-['DM_Sans',sans-serif]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -27,7 +27,7 @@ export default function LocalizationFooter() {
           </div>
 
           {/* Legal Links */}
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium">
+          <div className={`flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium ${reserveScrollButtonSpace ? "sm:pr-14" : ""}`}>
             <Link
               href="/terms-of-services-of-agsuite-india-localization-for-netsuite"
               className="text-slate-300 hover:text-blue-400 transition-colors"

@@ -2,12 +2,14 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
+import LocalizationFooter from "@/app/agsuite-india-localization-for-netsuite/components/LocalizationFooter";
 
 export default function NetSuiteFooter() {
     const pathname = usePathname();
     const isStudio = pathname?.includes('/studio');
 
     if (isStudio) return null;
+    if (pathname === "/netsuite/netsuite-vs-sap-business-one") return <LocalizationFooter reserveScrollButtonSpace />;
 
     return (
 
